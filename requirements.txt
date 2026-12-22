@@ -1,6 +1,6 @@
 # Pinned for reproducibility (Python 3.14). All permissively licensed (BSD/MIT/Apache).
 pandas==3.0.6
-numpy==2.5.4
+numpy==2.5.5
 openpyxl==3.1.5
 matplotlib==3.11.2
 geopandas==1.2.0
