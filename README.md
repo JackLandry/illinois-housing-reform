@@ -2,6 +2,8 @@
 
 How many more homes could Illinois finish by 2031 under five proposed housing reforms? This simulation compares each reform with current law across 3,265 census tracts. Change the assumptions or the building market to see how the statewide estimates move.
 
+**[Open the live simulator](https://jacklandry.github.io/illinois-housing-reform/)** · **[Watch the demo](https://drive.google.com/file/d/1sOylMWTn1PdouTLGPLH3YBAJBzf71hYv/view)**
+
 **Try the tool offline.** Download and unzip the repository, then open [app/index.html](app/index.html) in a browser. No installation or account is required. Start on **Compare**, open a reform to change an assumption, then return to Compare and expand **All results in a table** to download the CSV.
 
 [Policy brief](docs/submission/policy_scenario_comparison.pdf) · [Worked examples](docs/scenarios_explained.md) · [Documentation and code map](docs/README.md) · [Tests](#run-and-test-the-app-snapshot) · [Rebuild guide](docs/REBUILD.md)
@@ -12,9 +14,9 @@ See the [submission files and export instructions](docs/submission/README.md).
 
 | Deliverable | Where |
 |---|---|
-| Interactive tool | [`app/index.html`](app/index.html): download the repository and open the file in a browser, or run `sh scripts/run.sh` ([guide](app/README.md)) |
+| Interactive tool | [Open the live simulator](https://jacklandry.github.io/illinois-housing-reform/) or use [`app/index.html`](app/index.html): download the repository and open the file in a browser, or run `sh scripts/run.sh` ([guide](app/README.md)) |
 | Slide deck (PDF, up to 30 slides) | [slides.pdf](docs/submission/slides.pdf) (28 slides) |
-| Demo video (up to 5 minutes) | Recording pending |
+| Demo video (up to 5 minutes) | [Watch the demo](https://drive.google.com/file/d/1sOylMWTn1PdouTLGPLH3YBAJBzf71hYv/view) |
 | Model & Assumptions Overview (up to 25 pages) | [PDF](docs/submission/model_and_assumptions_overview.pdf) (24 pages) or [web version](docs/MODEL_AND_ASSUMPTIONS.md) |
 | Policy Scenario Comparison (up to 4 pages) | [PDF](docs/submission/policy_scenario_comparison.pdf) (4 pages) or [web version](docs/POLICY_SCENARIO_COMPARISON.md) |
 | Source code and license | This repository, under [Apache 2.0](LICENSE); [setup and tests](#run-and-test-the-app-snapshot), [model rebuild](docs/REBUILD.md) |
