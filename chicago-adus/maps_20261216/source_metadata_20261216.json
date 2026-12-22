@@ -1,0 +1,8 @@
+{
+  "snapshot_date": "2026-12-16",
+  "source_url": "https://gisapps.chicago.gov/arcgis/rest/services/ExternalApps/Zoning/MapServer/17",
+  "query": "where=1=1&outFields=*&outSR=4326&f=geojson",
+  "sha256": "2252937741615472e85a8fb48bf9fb3ae66b7243ac391e056e8d8a9ce51cfdf4",
+  "features": 10,
+  "note": "RS ADU areas only. Areas match denominator_sources_20261018/rs_areas_current.geojson."
+}

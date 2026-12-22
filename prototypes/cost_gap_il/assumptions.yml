@@ -1,0 +1,55 @@
+# Assumptions for the Illinois cost-gap prototype (read by cost_gap.R through
+# cost_gap_lib.R::load_assumptions()).
+# Every number the model uses lives here, separate from the mechanics in cost_gap.R.
+# Each entry says where it comes from and whether it is OBSERVED, ESTIMATED or ASSUMED;
+# treat all of them as sensitivity candidates. (This file replaces assumptions.toml; the
+# values are unchanged, only the format moved to YAML so R needs no extra package.)
+
+state_fips: "17"           # Illinois. Quoted so YAML keeps it as text ("17"), not the number 17.
+price_year: 2024           # dollars the comparison is made in
+fhfa_base_year: 2015       # FHFA pooled cross-section is in 2015 dollars; inflated to price_year with FHFA's HPI
+
+house:
+  # FHFA "standardized" property value is for a 2,000 sq ft house, effective age 15, quarter-acre lot.
+  # We price the same house new. (OBSERVED size, from FHFA's definition.)
+  sqft: 2000
+  # FHFA's standardized house is 15 years old (effective age); a new one sells for more.
+  # ASSUMED premium of new over 15-year-old; sensitivity range 0.05-0.20. Source not documented
+  # beyond "assumed"; a 0.05 change in this number moves every FHFA-tier R by about 4.5%.
+  new_vs_age15_premium: 0.10
+  # Fallback (ACS) tier has no size data: Midwest average new single-family home, 2024
+  # (LendingTree analysis of Census Characteristics of New Housing). OBSERVED, read secondhand.
+  acs_fallback_sqft: 2281
+
+cost:
+  # Hard construction cost per sq ft, Midwest average, 2024 dollars. ESTIMATED.
+  # = Census CNH Midwest median sale price per sq ft 2023 ($156.25) x NAHB 2024 construction share of price (0.644),
+  #   inflated ~3% to 2024. Sensitivity range $85-$135.
+  construction_per_sqft: 104.0
+  # Share of hard cost that is labor; used only to scale cost by local construction wages (QCEW NAICS 23).
+  # ASSUMED; source not documented.
+  labor_share: 0.40
+  # Allowance for land with no regulatory scarcity premium, as a share of hard construction cost
+  # (Glaeser & Gyourko-style "basic land"). ASSUMED. Sensitivity range 0.10-0.30.
+  basic_land_share_of_construction: 0.20
+  # NAHB 2024 Cost of Constructing a Home: overhead 5.7% + commission 2.8% + financing 1.5% + marketing 0.8%.
+  # OBSERVED (national builder survey), summed to 10.8%.
+  soft_cost_share_of_price: 0.108
+  # NAHB 2024: builder profit 11.0% of price; treated as the normal margin. OBSERVED (national).
+  profit_share_of_price: 0.110
+
+regimes:
+  # Price-to-cost ratio R cut points. Below `below_cost`: the market does not build.
+  # Above `constrained`: price far exceeds cost, so something other than cost (usually regulation) binds.
+  # ASSUMED; source not documented. The README validation (share of homes built by R bin) is the only check.
+  below_cost: 0.90
+  constrained: 1.25
+
+crosswalk:
+  # Minimum share of a 2020 tract's land area that must be covered by 2010 tracts with FHFA data.
+  # ASSUMED; source not documented.
+  min_coverage: 0.5
+
+scenario_fee:
+  # Illustrative only: the Handbook's fee benchmark ($50,000 per unit, cut by 50%).
+  fee_cut_per_unit: 25000

@@ -1,0 +1,105 @@
+# Parking-requirement scenario. Every number the model uses is here or in prototypes/tod_il/assumptions.yml (rents, costs, yield).
+
+# SCENARIO SCOPE: end every minimum still in force under current state and local rules, statewide.
+# Minimums already removed or reduced stay removed or reduced; they are not restored in the main scenario.
+# THE SWITCH: should those already-removed minimums count as part of the reform being measured?
+#   false  current law (the scenario). Only minimums still in force are ended.
+#   true   put the removed minimums back in the starting point, so the result also includes the effect of removing them:
+#          the state law near transit, plus local repeals in local_rule_now below.
+# Either way, output/removed_minimums*.csv shows both settings and the difference.
+include_removed_minimums: false
+spaces_per_renter_vehicle: 1.25  # CMAP suburban rental sample outside state coverage
+
+coverage_col: transit_share_strict   # share of each tract where state law already bars minimums (in force 2026-06-01)
+
+placement: addresses_sized           # how a city's permits are spread inside it: address growth 2020-2026, weighted by the size of homes built there since 2000.
+                                     # Best of six methods against real permits (test_placement.R)
+
+# Local rules override the survey for eligibility. Zero excludes a place from current law.
+# Positive ratios are for reference only and change no result: parking before reform is spaces_per_renter_vehicle above.
+local_rule_now:
+  "12385": 0                         # Champaign ended minimums citywide 2026-09-01; most of its apartments were already exempt
+  "49867": 1.0                       # Moline, 2026
+  "23620": 1.375                     # Elmhurst 2026-07-20: 1.25 for one bedroom, 1.5 for two
+
+# One block per building size. Permits: 51,403 homes in 1-unit, 6,488 in 2-4 unit and 38,056 in 5+ unit buildings, 2021-2025.
+building_types:
+  one:                               # houses (1 unit)
+    required_chicago: 2              # "2 per single-family home" in web summaries; current code not read
+    required_elsewhere: 2            # all three suburban codes found with a house rule say 2 (docs/illinois_parking_minimums_review.md)
+    parking_responds: 0              # houses keep their old parking: builders are assumed to build the garage and driveway anyway. ASSUMPTION (2026-12-15). Consistent with Census SOC: 97% of Midwest single-family homes sold in 2025 had 2+ car garages
+    parking_limited_share: 0         # one house per lot whatever the parking. ASSUMPTION
+    demolition_share_cost: 0.24      # Chicago 1-4 unit buildings removed 713 homes per 2,979 new (chicago_demolitions.R). Too high for new subdivisions
+    space_uses_land: 0               # lot size stays the same, so no land is saved. ASSUMPTION
+  small:                             # 2-4 units
+    parking_responds: 1
+    required_chicago: 1.0            # same per-unit rule as apartments
+    required_elsewhere: 1.75         # median of the 44 surveyed places with a ratio, used where a place is not in the survey
+    lot_sqft_chicago: 1000           # lot per home, besides parking: three homes on a 3,125 sq ft Chicago lot. ASSUMPTION
+    lot_sqft_elsewhere: 2000         # ASSUMPTION
+    parking_limited_share: 0.5       # carried over from apartments. ASSUMPTION
+    demolition_share_cost: 0.24      # as above
+    space_uses_land: 1
+  large:                             # 5+ units
+    parking_responds: 1
+    required_chicago: 1.0            # about 1 per unit outside the transit areas; not checked against the current code
+    required_elsewhere: 1.75         # as above
+    # Share of projects where parking limits the unit count. JUDGMENT, between two findings on how many projects build only what the rule requires:
+    # about a third (10 of 29 Chicago projects before Jul 2022; 34% of 868 in Seattle) and two-thirds or more (Seattle where 1 per unit was required; 77% in New York).
+    # Building only the minimum does not prove that parking, rather than zoning, capped the homes.
+    parking_limited_share: 0.5
+    demolition_share_cost: 0.006     # Chicago 5+ unit buildings removed 52 homes per 8,908 new (0.58%)
+    space_uses_land: 1
+# Demolition shares apply to homes added because building is cheaper. Homes added on a lot already being built on remove nothing more.
+
+# The state law's own effect, reported separately and never added to the scenario. The 2021-2025 permits used as the baseline
+# predate the law, so its effect is in neither the baseline nor the scenario.
+existing_law:
+  # Chicago minimum near transit before the law, by building size. Apartments: half was automatic from 2015, wider from 2022.
+  # The 2022 cut left out the RS and RT zones where most small buildings go. Most of these ended near CTA rail in July 2025.
+  chicago_required: {one: 2, small: 1.0, large: 0.5}
+  chicago_required_high: {one: 2, small: 1.0, large: 1.0}   # as if Chicago had not cut the apartment minimum
+                                     # elsewhere: same as building_types
+
+curve:
+  # Parking falls by a % of estimated baseline supply, set by the share of commuters who do not drive (remote workers left out).
+  # calibrate_curve.R fits the maximum cut and the midpoint to seven reform cities (reform_cities.csv).
+  # Each city's cut is a difference-in-differences from Sohoni & Lee 2025 Table 3 (control group change removed; none exists for citywide reforms).
+  steepness:                         # JUDGMENT. No city falls in the gap where the jump happens, so the data cannot pin this down
+    central: 0.2
+    sharp: 0.5                       # fits the seven cities best
+    gentle: 0.1
+  cars_per_hh_steepness:             # JUDGMENT, per vehicle per household; exploratory fit is nearly flat and not central
+    central: 2
+    sharp: 4
+    gentle: 1
+
+voluntary:
+  # CHICAGO RULE. Used for Chicago in the existing-law line, and statewide only as a test.
+  # Spaces built without a minimum = share x renter vehicles per household, never above the old requirement.
+  # The share depends on cars per adult in the tract, because living without a car is realistic in Chicago and rarely is elsewhere:
+  #   at or below the cars per adult of the Chicago projects: the share those projects built (calibrate_voluntary.R)
+  #   at full_at cars per adult and above: 1, i.e. one space per renter vehicle
+  #   in between: a straight line
+  central: "Jul 2022-Jul 2025"       # Chicago period that sets the share. Minimum halved, and also a MAXIMUM at half in B, C and D zones
+  low: "After Jul 2025"              # minimums gone near CTA rail outside downtown; only 14 projects
+  full_at: 1.0                       # JUDGMENT: one car per adult = no car-free market. Chicago project tracts reach only about 0.73
+
+space:
+  surface_build_cost: 8000           # VTPI's annual costs imply about $5,000 suburban, $10,000 urban, without land; land is added below
+  garage_build_cost: 35000           # WGI 2024, Chicago: $35,043, without land or soft costs. A 2025 17-city figure is about $52,000 (search summary)
+  house_space_cost: 8000             # driveway or surface space for a house; same figure as above
+  sqft: 330                          # stall plus aisle. VTPI: 250-350; WGI's figures imply 334
+  value_share: 0.5                   # what dropped spaces were worth to residents, as a share of their cost. Builders drop only spaces worth less than
+                                     # they cost, so the share lies between 0 and 1. Replaced an unsupported $50 a month
+
+density_gain_min_hh_per_sqmi: 2000   # JUDGMENT. Below this many households per square mile of land in the tract, parking is assumed not to limit how many homes fit,
+                                     # so dropping spaces only makes building cheaper. Tested at 0 (no cutoff), 1,000 and 4,000.
+
+response: linear  # regional permit elasticities from fees_il/assumptions.yml, census_permits
+building_years: [2021, 2022, 2023, 2024, 2025]   # five years of permits stand in for the next five
+
+# Share of permits finished within five years: prototypes/completion_timing/ (Census Midwest timing x share ever built,
+# Chicago permits 2016-2020; was {one: 0.84, small: 0.65, large: 0.60} with the national share).
+completion_ratio: {one: 0.83, small: 0.73, large: 0.69}
+baseline_permits_per_year: 19189.4   # mean of 95,947 BPS Illinois permits, 2021-25; docs/BASELINE_TREND_METHODS.md

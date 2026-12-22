@@ -1,0 +1,52 @@
+{
+  "created_at_utc": "2026-10-18T20:18:49.994424+00:00",
+  "observation_cutoff": "2026-10-16",
+  "stage_starts": {
+    "Pilot": "2021-05-01",
+    "Expansion": "2026-04-01"
+  },
+  "stock_tax_years": {
+    "Pilot": 2021,
+    "Expansion": 2026
+  },
+  "development_assumption": "Matched construction permit implies construction; units from selected application",
+  "timing_proxy": "Earliest qualifying permit issue linked to selected application",
+  "exposure_convention": "Inclusive days / days in corresponding calendar year; sum across years",
+  "denominator": "Fixed, potentially eligible property-site stock within each stage",
+  "all_selected_address_projects": 378,
+  "all_assumed_adu_units": 448,
+  "inputs": [
+    {
+      "path": "processed_20261018/construction_assumed_projects.csv",
+      "sha256": "a575adbfcd1005b6cf3f85003dd6bf0b9866672f8e06de836a5c686ede23cc08"
+    },
+    {
+      "path": "processed_20261018/denominator_application_crosswalk.csv",
+      "sha256": "fb5a65116ea0979bfcc8f8a7a9b9177dee69361f3443f008c08a607cb4e4d118"
+    },
+    {
+      "path": "processed_20261018/eligible_property_denominators.csv",
+      "sha256": "04a02c6286dbb7fb58d8c938412985c40c7d519e99ef58e4faec15c2b35b8d3b"
+    },
+    {
+      "path": "processed_20261018/eligible_property_denominators_by_zoning.csv",
+      "sha256": "1e3027a24eb3a9d053d8903915ad6a5be234b7b02ec04bda7023cda2d0ba6b0a"
+    },
+    {
+      "path": "processed_20261018/property_eligibility_by_stage.csv",
+      "sha256": "09c4f48341abd5338a2ff3e4d6a5260c653fb462262b0ed3bad61400cc6f4f87"
+    },
+    {
+      "path": "denominator_sources_20261018/property_site_crosswalk_2021.csv",
+      "sha256": "d3f9e87de825f33f83fc54263a551774a6b4a633ba8957fe0283d40adc93a998"
+    },
+    {
+      "path": "denominator_sources_20261018/property_site_crosswalk_2026.csv",
+      "sha256": "073adeaab7d5eb9fa02eac7e5e163599bb97fcb7278b07da008e060bbd7ba512"
+    },
+    {
+      "path": "permit_candidate_metadata_20261018.json",
+      "sha256": "5c5933722b1b9616f624ac37621847be9ac78ca75f5ba591672dff6ad94abf9c"
+    }
+  ]
+}

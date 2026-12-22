@@ -1,0 +1,6 @@
+source("prototypes/missing_middle/illinois/collar_duplex_lib.R")
+stopifnot(collar_pin_digits("08-23-203-020-0000") == "08232030200000")
+stopifnot(collar_duplex_label("WESTLAKE DUPLEX UNIT 5"), !collar_duplex_label("OAK ADDN LOT 4"))
+stopifnot(collar_development_name("DuPage", "WESTLAKE DUPLEX UNIT 5") == "WESTLAKE DUPLEX")
+stopifnot(collar_development_name("Kane", "Slakers 1st Addn : LOT 16 SUBDIVISION: Duplexes") == "SLAKERS 1ST")
+cat("collar duplex tests passed\n")

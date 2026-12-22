@@ -1,0 +1,28 @@
+# Assumptions for the Illinois baseline. Every number the baseline uses lives here;
+# mechanics are in baseline_il.py.
+
+state_fips = "17"
+horizon_years = 5
+
+[acl]
+# Snapshots used, in time order. File names are 17_Illinois_AddressBlockCountList_<MMYYYY>.txt.
+# Dec-to-Dec pairs avoid the seasonal bias of mixing July and December snapshots.
+# The 2020 file (Jun 2022 snapshot) is excluded from annual trends: it was built on a different
+# process and the step to 2023 spans more than a year.
+snapshots = ["122023", "122024", "122025"]
+# Jul-to-Jul pairs are used only to widen the low/high range around the Dec-to-Dec central trend.
+july_snapshots = ["072023", "072024", "072025", "072026"]
+
+# GEOID prefix lengths for gross-change diagnostics: 15 block, 12 block group, 11 tract, 5 county.
+churn_prefix_lengths = [15, 12, 11, 5]
+
+[baseline]
+# Central annual net change = mean of the Dec-to-Dec changes.
+# Low and high = smallest and largest observed annual change (Dec-Dec and Jul-Jul).
+method = "mean_of_observed_annual_net_change"
+
+[acs]
+# ACS 1-year B25001 (total housing units), July 1 reference date. Used only to validate the ACL baseline.
+# ACS 1-year housing units are controlled to Census population-estimate housing units, which build on
+# the 2020 Census plus permits and other administrative inputs, so ACS is a cross-check, not independent evidence.
+years = [2022, 2023, 2024, 2025]

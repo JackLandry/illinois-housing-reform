@@ -1,0 +1,41 @@
+{
+  "years": [2022, 2023, 2024, 2025],
+  "cities": ["Raleigh", "Durham", "Portland", "Minneapolis"],
+  "rates": {
+    "Compact": 3.260358608902,
+    "CompactMixed": 3.286686952885,
+    "Median": 5.985298674685,
+    "Aggregate": 5.3888191079,
+    "Pooled": 1.848100435768,
+    "Intercepts": 4.03424387476,
+    "Multilevel": 2.004691098415,
+    "California": 8.717703263997,
+    "Raleigh": 2.986048607904,
+    "Durham": 5.968520170047,
+    "Portland": 6.741110736512,
+    "Minneapolis": 0.2946632169305,
+    "Seattle": 71.484166522793,
+    "LocalPooled": 4.18723581324,
+    "LocalMixed": 2.543575092303
+  },
+  "factor_error": 1.92012758004,
+  "sigma": 0.9408644102223,
+  "alternate_rates": {
+    "Compact": 3.094299866973,
+    "CompactMixed": 4.228993068008,
+    "Median": 7.767397443063,
+    "Aggregate": 6.162710052256,
+    "Pooled": 1.61831114098,
+    "Intercepts": 5.377894074715,
+    "Multilevel": 2.279600243415,
+    "California": 8.503096321207,
+    "Raleigh": 2.645390083259,
+    "Durham": 5.937349057117,
+    "Portland": 5.957854866619,
+    "Minneapolis": 0.3075725009467,
+    "Bend": 5.346902881205,
+    "Seattle": 68.777366410513,
+    "LocalPooled": 3.750874807572,
+    "LocalMixed": 2.327462853236
+  }
+}

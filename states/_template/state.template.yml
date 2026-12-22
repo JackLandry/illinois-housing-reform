@@ -1,0 +1,16 @@
+# Copy to states/<abbr>/state.yml and fill in. Every key is a STATE-INPUT.
+state_name: Example
+state_abbr: ex
+state_fips: "00"                  # two-digit FIPS
+bps_years: [2021, 2022, 2023, 2024, 2025]
+window_start: 2027
+acs1_years: [2022, 2023, 2024, 2025]  # ACS one-year B25001, scripts/download_data.py acs_b25001
+adu:
+  existing_law_deduction_per_year: 0   # CHECK-LOCAL: ADU permits per year already issued under current law
+  # law_note: One or two sentences on what state law already allows and how it was checked; printed in the summary.
+# Optional, state-specific parking sensitivity cases. Each case sets the current parking minimum
+# for listed Census place keys; keep legal evidence and limitations in LOCAL_INPUTS.md.
+# parking_sensitivities:
+#   - label: Example place has no minimums
+#     place_keys: ["12345"]
+#     required: 0

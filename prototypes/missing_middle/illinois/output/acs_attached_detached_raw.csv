@@ -1,0 +1,30 @@
+reporting_group,type,sample,n,weighted_homes,median_value,median_rooms,median_bedrooms,n_pumas
+Chicago,Detached,All ages,6787,809391,300000,7,3,18
+Rest of Illinois,Detached,All ages,53530,3449221,170000,7,3,28
+"Kane, Kendall, Lake, McHenry and Will",Detached,All ages,17646,1703007,330000,7,3,17
+Chicago,Attached one-unit,All ages,761,94595,350000,6,3,18
+Chicago,Two apartments,All ages,1432,197922,300000,6,3,18
+Suburban Cook,Detached,All ages,14122,1502535,314000,7,3,18
+DuPage,Detached,All ages,6696,591249,400000,8,4,7
+"Kane, Kendall, Lake, McHenry and Will",Attached one-unit,All ages,2268,245260,250000,6,3,17
+DuPage,Attached one-unit,All ages,1147,109786,275000,6,3,7
+Suburban Cook,Attached one-unit,All ages,1675,189758,250000,6,3,18
+Rest of Illinois,Attached one-unit,All ages,1198,102331,200000,6,2,28
+Suburban Cook,Two apartments,All ages,323,43607,300000,6,3,18
+Rest of Illinois,Two apartments,All ages,210,15638,160000,5,2,28
+"Kane, Kendall, Lake, McHenry and Will",Two apartments,All ages,94,12074,250000,5,2,16
+DuPage,Two apartments,All ages,23,1810,200000,4,2,7
+"Kane, Kendall, Lake, McHenry and Will",Detached,Built 2010 or later,1103,120062,420000,8,4,17
+Rest of Illinois,Detached,Built 2010 or later,2505,188311,320000,7,3,28
+DuPage,Attached one-unit,Built 2010 or later,80,6766,400000,6,3,7
+Suburban Cook,Attached one-unit,Built 2010 or later,105,11546,400000,6,3,15
+"Kane, Kendall, Lake, McHenry and Will",Attached one-unit,Built 2010 or later,243,30077,300000,5,3,16
+Suburban Cook,Detached,Built 2010 or later,316,31932,650000,8,4,17
+DuPage,Detached,Built 2010 or later,242,23329,750000,9,4,7
+Chicago,Detached,Built 2010 or later,254,25914,700000,8,4,18
+Rest of Illinois,Attached one-unit,Built 2010 or later,133,12320,260000,6,3,27
+Chicago,Attached one-unit,Built 2010 or later,61,7412,600000,6,3,15
+"Kane, Kendall, Lake, McHenry and Will",Two apartments,Built 2010 or later,3,393,356000,4,2,2
+Chicago,Two apartments,Built 2010 or later,21,3469,625000,5,3,8
+Rest of Illinois,Two apartments,Built 2010 or later,10,719,160000,5,2,8
+Suburban Cook,Two apartments,Built 2010 or later,3,408,400000,8,5,3

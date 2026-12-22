@@ -1,0 +1,47 @@
+# A tibble: 14 × 2
+   Measure                                                                 Count
+   <chr>                                                                   <int>
+ 1 Application records in combined feeds                                    1591
+ 2 Distinct normalized application addresses                                1426
+ 3 Applications in historical Issued/current Pre-Certified subset           1325
+ 4 Applications with a subsequent exact-address, explicit ADU permit cand…   430
+ 5 Distinct permit families associated with those applications               380
+ 6 Distinct addresses with subsequent permit candidates                      378
+ 7 Applications with a one-application/one-permit-family candidate link      332
+ 8 Applications associated with a permit marked complete or an occupancy …    78
+ 9 Distinct linked permit families marked complete or with an occupancy c…    68
+10 Approved-subset applications with subsequent permit candidates            396
+11 Approved-subset applications associated with a completion record           72
+12 Linked permit families currently expired, suspended, canceled or other…   159
+13 Linked permit families with a legalization reference                       22
+14 Address variations requiring manual review                                 11
+# A tibble: 7 × 2
+  Measure                                                                  Count
+  <chr>                                                                    <dbl>
+1 Properties assumed to have constructed ADUs after a matching permit        378
+2 Estimated ADUs using selected application unit counts                      448
+3 Matched application records before removing repeats                        430
+4 Reported ADUs summed across matched applications before removing repeats   506
+5 Properties with differing unit counts across linked applications             3
+6 Properties missing a selected application unit count                         0
+7 Properties flagged for a later ADU removal/deconversion permit               1
+# A tibble: 16 × 4
+   permit_status       permit_milestone       milestone_evidence permit_projects
+   <chr>               <chr>                  <chr>                        <int>
+ 1 ""                  ""                     Permit without co…               1
+ 2 "ACTIVE"            "CERTIFICATE OF OCCUP… Temporary or part…               6
+ 3 "ACTIVE"            "INSPECTIONS"          Inspection stage …             114
+ 4 "ACTIVE"            "INSPECTIONS (CERTIFI… Inspection stage …              21
+ 5 "ACTIVE"            "PERMIT ISSUED (FEE D… Permit fee due                  10
+ 6 "CANCELLED"         "INSPECTIONS"          Inspection stage …               1
+ 7 "COMPLETE"          "CERTIFICATE OF OCCUP… Occupancy certifi…              21
+ 8 "COMPLETE"          "COMPLETE"             Permit marked com…              47
+ 9 "EXPIRED"           "CERTIFICATE OF OCCUP… Temporary or part…               5
+10 "EXPIRED"           "INSPECTIONS"          Inspection stage …              93
+11 "EXPIRED"           "INSPECTIONS (CERTIFI… Inspection stage …              11
+12 "PHASED PERMITTING" "INSPECTIONS (CERTIFI… Inspection stage …               1
+13 "SUSPENDED"         "CERTIFICATE OF OCCUP… Temporary or part…               1
+14 "SUSPENDED"         "INSPECTIONS"          Inspection stage …              43
+15 "SUSPENDED"         "INSPECTIONS (CERTIFI… Inspection stage …               4
+16 "SUSPENDED"         "PERMIT ISSUED (FEE D… Permit fee due                   1
+Saved construction follow-up to chicago-adus/processed_20261018

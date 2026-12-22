@@ -1,0 +1,18 @@
+Illinois Housing Reform Simulation
+Copyright 2026 Jack Landry
+
+This product includes software developed for the Housing Data and Technology
+Innovation Challenge.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+--------------------------------------------------------------------------------
+Third-party attributions
+--------------------------------------------------------------------------------
+
+Housing Challenge Starter Template
+https://github.com/theturnout/housing-challenge-starter-template
+Apache License, Version 2.0. The repository structure, CI workflows and
+document templates began from this template and have been modified.
+
+Data sources are not covered by this license. See docs/DATA_PROVENANCE.md.

@@ -1,0 +1,623 @@
+[
+  {
+    "id": "xbwc-ntpx",
+    "name": "Additional Dwelling Unit Preapproval Applications - Historical",
+    "description": "This dataset has been <a href=\"https://data.cityofchicago.org/stories/s/pkyu-f77p\" target=_blank\">retired</a> and is historical-only. We have launched a <a href=\"https://data.cityofchicago.org/d/j4h8-ug9m\" target=_blank\">new dataset</a> with current data. -- Applications for preapprovals for Additional Dwelling Units (ADUs) received by the Department of Housing pursuant to the December 2020 ADU Ordinance. After issuance of an ADU preapproval, the owner must obtain a building permit from the Department of Buildings before constructing an ADU.\n\nFor a map of the eligible areas, please see https://data.cityofchicago.org/d/n8dk-kjjn.\n\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.",
+    "created_at_utc": "2021-05-04T22:23:02+00:00",
+    "rows_updated_at_utc": "2026-04-02T00:01:41+00:00",
+    "row_count": "1038",
+    "cached_id_non_null_count": "1038",
+    "downloaded_at_utc": "2026-10-18T18:52:18+00:00",
+    "download_url": "https://data.cityofchicago.org/api/views/xbwc-ntpx/rows.csv?accessType=DOWNLOAD",
+    "columns": [
+      {
+        "field_name": "id",
+        "name": "ID",
+        "type": "number",
+        "description": "A unique identifier for the record"
+      },
+      {
+        "field_name": "submission_date",
+        "name": "SUBMISSION_DATE",
+        "type": "calendar_date",
+        "description": "Date when ADU preapplication was electronically submitted"
+      },
+      {
+        "field_name": "status",
+        "name": "STATUS",
+        "type": "text",
+        "description": "Status of ADU preapplication"
+      },
+      {
+        "field_name": "status_updated_date",
+        "name": "STATUS_UPDATED_DATE",
+        "type": "calendar_date",
+        "description": "Date when ADU preapplication status was last updated"
+      },
+      {
+        "field_name": "applicant_name",
+        "name": "APPLICANT_NAME",
+        "type": "text",
+        "description": "Name of ADU preapproval applicant"
+      },
+      {
+        "field_name": "owner_name",
+        "name": "OWNER_NAME",
+        "type": "text",
+        "description": "Name of property owner (if different than  applicant)"
+      },
+      {
+        "field_name": "street_number",
+        "name": "STREET_NUMBER",
+        "type": "number",
+        "description": "Number portion of the property address"
+      },
+      {
+        "field_name": "street_direction",
+        "name": "STREET_DIRECTION",
+        "type": "text",
+        "description": "Direction portion of the property address"
+      },
+      {
+        "field_name": "street_name",
+        "name": "STREET_NAME",
+        "type": "text",
+        "description": "Street name portion of the property address"
+      },
+      {
+        "field_name": "address",
+        "name": "ADDRESS",
+        "type": "text",
+        "description": "Property address"
+      },
+      {
+        "field_name": "comm_area",
+        "name": "COMM_AREA",
+        "type": "number",
+        "description": "The Community Area of the property"
+      },
+      {
+        "field_name": "ward",
+        "name": "WARD",
+        "type": "number",
+        "description": "The Ward (City Council district) of the property"
+      },
+      {
+        "field_name": "adu_zone",
+        "name": "ADU_ZONE",
+        "type": "text",
+        "description": "The Additional Dwelling Unit-Allowed Area that the property is located in (See Section 17-7-0570 of the Zoning Ordinance)"
+      },
+      {
+        "field_name": "zoning",
+        "name": "ZONING",
+        "type": "text",
+        "description": "The zoning district of the property"
+      },
+      {
+        "field_name": "owner_occ",
+        "name": "OWNER_OCC",
+        "type": "checkbox",
+        "description": "Whether the property is owner occupied"
+      },
+      {
+        "field_name": "adu_type",
+        "name": "ADU_TYPE",
+        "type": "text",
+        "description": "The type of ADU"
+      },
+      {
+        "field_name": "existing_bldg",
+        "name": "EXISTING_BLDG",
+        "type": "checkbox",
+        "description": "Whether the preapproval is for an existing building on the lot"
+      },
+      {
+        "field_name": "year_built",
+        "name": "YEAR_BUILT",
+        "type": "number",
+        "description": "Year when the existing building on the lot (if any) was built"
+      },
+      {
+        "field_name": "current_dus",
+        "name": "CURRENT_DUS",
+        "type": "number",
+        "description": "Number of legally-established dwelling units on lot"
+      },
+      {
+        "field_name": "max_adus",
+        "name": "MAX_ADUS",
+        "type": "number",
+        "description": "Maximum number of ADUs allowed"
+      },
+      {
+        "field_name": "new_adus",
+        "name": "NEW_ADUS",
+        "type": "number",
+        "description": "Proposed number of ADUs"
+      },
+      {
+        "field_name": "aff_adus",
+        "name": "AFF_ADUS",
+        "type": "number",
+        "description": "Minimum number of affordable ADUs"
+      },
+      {
+        "field_name": "prev_adus",
+        "name": "PREV_ADUS",
+        "type": "checkbox",
+        "description": "Whether there is a previous ADU application at the address"
+      },
+      {
+        "field_name": "latitude",
+        "name": "LATITUDE",
+        "type": "number",
+        "description": "The latitude of the property"
+      },
+      {
+        "field_name": "longitude",
+        "name": "LONGITUDE",
+        "type": "number",
+        "description": "The longitude of the property"
+      },
+      {
+        "field_name": "location",
+        "name": "LOCATION",
+        "type": "point",
+        "description": "The location of the property in a format that allows for mapping and geographic analysis on this data portal."
+      }
+    ]
+  },
+  {
+    "id": "j4h8-ug9m",
+    "name": "Additional Dwelling Unit Preapproval Applications",
+    "description": "Applications for preapprovals for Additional Dwelling Units (ADUs) received by the Department of Housing pursuant to the December 2020 ADU Ordinance. After issuance of an ADU preapproval, the owner must obtain a building permit from the Department of Buildings before constructing an ADU.\n\nDue to changes in the underlying data, the previous version of <a href=\"https://data.cityofchicago.org/Buildings/Additional-Dwelling-Unit-Preapproval-Applications-/xbwc-ntpx/about_data\" target=\"_blank\" rel=\"noopener noreferrer\">ADU Preapproval Applications Dataset</a> is being retired. The historical dataset is still available for viewing but will no longer be updated. \n\nFor a map of the eligible areas, please see https://data.cityofchicago.org/Buildings/Additional-Dwelling-Unit-Areas-Map/n8dk-kjjn\n\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.",
+    "created_at_utc": "2026-05-13T15:42:14+00:00",
+    "rows_updated_at_utc": "2026-10-17T00:01:45+00:00",
+    "row_count": "553",
+    "cached_id_non_null_count": "553",
+    "downloaded_at_utc": "2026-10-18T18:40:13+00:00",
+    "download_url": "https://data.cityofchicago.org/api/views/j4h8-ug9m/rows.csv?accessType=DOWNLOAD",
+    "columns": [
+      {
+        "field_name": "id",
+        "name": "ID",
+        "type": "number",
+        "description": "Application unique identifier"
+      },
+      {
+        "field_name": "submission_date",
+        "name": "SUBMISSION_DATE",
+        "type": "calendar_date",
+        "description": "Application submissions date"
+      },
+      {
+        "field_name": "status",
+        "name": "STATUS",
+        "type": "text",
+        "description": "Application current status"
+      },
+      {
+        "field_name": "applicant_first_name",
+        "name": "APPLICANT_FIRST_NAME",
+        "type": "text",
+        "description": "Applicant First Name"
+      },
+      {
+        "field_name": "applicant_last_name",
+        "name": "APPLICANT_LAST_NAME",
+        "type": "text",
+        "description": "Applicant Last Name"
+      },
+      {
+        "field_name": "applicant_address",
+        "name": "APPLICANT_ADDRESS",
+        "type": "text",
+        "description": "Applicant Mailing Address. Mailing address of the individual completing the application. The individual applying for the ADU pre-certification is not required to be the owner of the property."
+      },
+      {
+        "field_name": "applicant_unit",
+        "name": "APPLICANT_UNIT",
+        "type": "text",
+        "description": "Applicant Mailing Address Unit"
+      },
+      {
+        "field_name": "applicant_city",
+        "name": "APPLICANT_CITY",
+        "type": "text",
+        "description": "Applicant Mailing Address City"
+      },
+      {
+        "field_name": "applicant_state",
+        "name": "APPLICANT_STATE",
+        "type": "text",
+        "description": "Applicant Mailing Address State"
+      },
+      {
+        "field_name": "applicant_zip",
+        "name": "APPLICANT_ZIP",
+        "type": "text",
+        "description": "Applicant Mailing Address Zip"
+      },
+      {
+        "field_name": "property_owner_first_name",
+        "name": "PROPERTY_OWNER_FIRST_NAME",
+        "type": "text",
+        "description": "Property owner first name if applicant is not the property owner."
+      },
+      {
+        "field_name": "property_owner_last_name",
+        "name": "PROPERTY_OWNER_LAST_NAME",
+        "type": "text",
+        "description": "Property owner last name if applicant is not the property owner."
+      },
+      {
+        "field_name": "address",
+        "name": "ADDRESS",
+        "type": "text",
+        "description": "Project Address"
+      },
+      {
+        "field_name": "street_number",
+        "name": "STREET_NUMBER",
+        "type": "text",
+        "description": "Project Address Street Number"
+      },
+      {
+        "field_name": "street_direction",
+        "name": "STREET_DIRECTION",
+        "type": "text",
+        "description": "Project Address Street Direction"
+      },
+      {
+        "field_name": "street_name",
+        "name": "STREET_NAME",
+        "type": "text",
+        "description": "Project Address Street Name"
+      },
+      {
+        "field_name": "unit",
+        "name": "UNIT",
+        "type": "text",
+        "description": "Project Address Unit"
+      },
+      {
+        "field_name": "zip",
+        "name": "ZIP",
+        "type": "text",
+        "description": "Project Address Zip Code"
+      },
+      {
+        "field_name": "ward",
+        "name": "WARD",
+        "type": "number",
+        "description": "Project Address Ward"
+      },
+      {
+        "field_name": "zoning",
+        "name": "ZONING",
+        "type": "text",
+        "description": "Project Address Zoning Class"
+      },
+      {
+        "field_name": "latitude",
+        "name": "LATITUDE",
+        "type": "number",
+        "description": "The latitude of the property"
+      },
+      {
+        "field_name": "longitude",
+        "name": "LONGITUDE",
+        "type": "number",
+        "description": "The longitude of the property"
+      },
+      {
+        "field_name": "location",
+        "name": "LOCATION",
+        "type": "point",
+        "description": "The location of the property in a format that allows for mapping and other geographic analysis on this data portal."
+      },
+      {
+        "field_name": "coach_house",
+        "name": "COACH_HOUSE",
+        "type": "checkbox",
+        "description": "Indicates whether the application is for a coach house."
+      },
+      {
+        "field_name": "labor_requirement",
+        "name": "LABOR_REQUIREMENT",
+        "type": "checkbox",
+        "description": "Acknowledgement of the labor requirement for coach house applications. Always 'Yes' for coach house applications."
+      },
+      {
+        "field_name": "principal_building_requirement",
+        "name": "PRINCIPAL_BUILDING_REQUIREMENT",
+        "type": "checkbox",
+        "description": "Acknowledgement of the principal building requirement for coach house applications. Always 'Yes' for coach house applications."
+      },
+      {
+        "field_name": "conversion_unit",
+        "name": "CONVERSION_UNIT",
+        "type": "checkbox",
+        "description": "Indicates whether the application is for a conversion unit."
+      },
+      {
+        "field_name": "principal_building_built_year",
+        "name": "PRINCIPAL_BUILDING_BUILT_YEAR",
+        "type": "number",
+        "description": "Year the principal building was built. Only applicable if applying for a conversion unit."
+      },
+      {
+        "field_name": "dwelling_units_in_lot",
+        "name": "DWELLING_UNITS_IN_LOT",
+        "type": "number",
+        "description": "Number of dwelling units that are currently on the lot or will be on the lot once the principal building is constructed. Proposed ADUs are not included in this count."
+      },
+      {
+        "field_name": "max_number_of_adu_allowed",
+        "name": "MAX_NUMBER_OF_ADU_ALLOWED",
+        "type": "number",
+        "description": "Maximum number of conversion units allowed"
+      },
+      {
+        "field_name": "max_number_coach_house_units_allowed",
+        "name": "MAX_NUMBER_COACH_HOUSE_UNITS_ALLOWED",
+        "type": "number",
+        "description": "Maximum number of coach house units allowed. Always 1 if applying for coach house."
+      },
+      {
+        "field_name": "adu_applying_for",
+        "name": "ADU_APPLYING_FOR",
+        "type": "number",
+        "description": "Number of ADUs applying for."
+      },
+      {
+        "field_name": "number_affordable_units_required",
+        "name": "NUMBER_AFFORDABLE_UNITS_REQUIRED",
+        "type": "number",
+        "description": "Number of affordable units required. For property owners adding two or more ADUs, half of the new ADUs (rounding down) must be rented to a tenant making 60% of the Area Median Income (AMI) or less, at a rate considered to be affordable. "
+      },
+      {
+        "field_name": "fee_affordable_units_required",
+        "name": "FEE_AFFORDABLE_UNITS_REQUIRED",
+        "type": "number",
+        "description": "Fee required for affordable units"
+      },
+      {
+        "field_name": "acknowledge_will_require_affordable_adus",
+        "name": "ACKNOWLEDGE_WILL_REQUIRE_AFFORDABLE_ADUS",
+        "type": "checkbox",
+        "description": "Acknowledge that the property will require affordable ADUs."
+      },
+      {
+        "field_name": "alderman",
+        "name": "ALDERMAN",
+        "type": "text",
+        "description": "Name of the Alderman for the WARD at the time of submission."
+      },
+      {
+        "field_name": "proof_of_residency_yn",
+        "name": "PROOF_OF_RESIDENCY_YN",
+        "type": "checkbox",
+        "description": "References if proof of residency documentation was attached to the application"
+      },
+      {
+        "field_name": "recording_deed_yn",
+        "name": "RECORDING_DEED_YN",
+        "type": "checkbox",
+        "description": "References if ADU Affordability Covenant was attached to the application."
+      },
+      {
+        "field_name": "affidavit_yn",
+        "name": "AFFIDAVIT_YN",
+        "type": "checkbox",
+        "description": "References if Annual Affordability Compliance Affidavit was attached to the application."
+      },
+      {
+        "field_name": "property_owner_yn",
+        "name": "PROPERTY_OWNER_YN",
+        "type": "checkbox",
+        "description": "Is the applicant the property owner?"
+      },
+      {
+        "field_name": "submitter_role",
+        "name": "SUBMITTER_ROLE",
+        "type": "text",
+        "description": "If not the property owner, then what is the role of the submitter?"
+      },
+      {
+        "field_name": "property_owner_occupied",
+        "name": "PROPERTY_OWNER_OCCUPIED",
+        "type": "checkbox",
+        "description": "Indicates whether the property is owner-occupied. "
+      },
+      {
+        "field_name": "acknowledge_no_shared",
+        "name": "ACKNOWLEDGE_NO_SHARED",
+        "type": "checkbox",
+        "description": "Acknowledgement that ADUs cannot be used for short-term leases or vacation rentals (e.g., Airbnb). Always 'Yes' unless the application was canceled before submission."
+      },
+      {
+        "field_name": "has_one_applied_previously",
+        "name": "HAS_ONE_APPLIED_PREVIOUSLY",
+        "type": "checkbox",
+        "description": "Indicates whether, to the submitter's knowledge, an ADU application has previously been submitted for this address."
+      },
+      {
+        "field_name": "user_amended_date",
+        "name": "USER_AMENDED_DATE",
+        "type": "calendar_date",
+        "description": "Date when the application was last updated or amended."
+      },
+      {
+        "field_name": "action_date",
+        "name": "ACTION_DATE",
+        "type": "calendar_date",
+        "description": "Date when the current application status was assigned."
+      }
+    ]
+  },
+  {
+    "id": "pzvt-tadb",
+    "name": "Additional Dwelling Unit Preapprovals Issued - Historical",
+    "description": "The dataset on which this filtered view is based is historical-only.\n\nThis filtered view contains applications for preapprovals for Additional Dwelling Units (ADUs) that have been successfully processed and have an \"Issued\" status.\n\nSee the <a href=\"https://data.cityofchicago.org/d/xbwc-ntpx\">full dataset</a> for all applications and more information about the ADU program.",
+    "created_at_utc": "2021-05-27T15:54:59+00:00",
+    "rows_updated_at_utc": "2026-04-02T00:01:41+00:00",
+    "row_count": "816",
+    "cached_id_non_null_count": null,
+    "downloaded_at_utc": "2026-10-18T18:52:21+00:00",
+    "download_url": "https://data.cityofchicago.org/api/views/pzvt-tadb/rows.csv?accessType=DOWNLOAD",
+    "columns": [
+      {
+        "field_name": "id",
+        "name": "ID",
+        "type": "number",
+        "description": "A unique identifier for the record"
+      },
+      {
+        "field_name": "submission_date",
+        "name": "SUBMISSION_DATE",
+        "type": "calendar_date",
+        "description": "Date when ADU preapplication was electronically submitted"
+      },
+      {
+        "field_name": "status",
+        "name": "STATUS",
+        "type": "text",
+        "description": "Status of ADU preapplication"
+      },
+      {
+        "field_name": "status_updated_date",
+        "name": "STATUS_UPDATED_DATE",
+        "type": "calendar_date",
+        "description": "Date when ADU preapplication status was last updated"
+      },
+      {
+        "field_name": "applicant_name",
+        "name": "APPLICANT_NAME",
+        "type": "text",
+        "description": "Name of ADU preapproval applicant"
+      },
+      {
+        "field_name": "owner_name",
+        "name": "OWNER_NAME",
+        "type": "text",
+        "description": "Name of property owner (if different than  applicant)"
+      },
+      {
+        "field_name": "street_number",
+        "name": "STREET_NUMBER",
+        "type": "number",
+        "description": "Number portion of the property address"
+      },
+      {
+        "field_name": "street_direction",
+        "name": "STREET_DIRECTION",
+        "type": "text",
+        "description": "Direction portion of the property address"
+      },
+      {
+        "field_name": "street_name",
+        "name": "STREET_NAME",
+        "type": "text",
+        "description": "Street name portion of the property address"
+      },
+      {
+        "field_name": "address",
+        "name": "ADDRESS",
+        "type": "text",
+        "description": "Property address"
+      },
+      {
+        "field_name": "comm_area",
+        "name": "COMM_AREA",
+        "type": "number",
+        "description": "The Community Area of the property"
+      },
+      {
+        "field_name": "ward",
+        "name": "WARD",
+        "type": "number",
+        "description": "The Ward (City Council district) of the property"
+      },
+      {
+        "field_name": "adu_zone",
+        "name": "ADU_ZONE",
+        "type": "text",
+        "description": "The Additional Dwelling Unit-Allowed Area that the property is located in (See Section 17-7-0570 of the Zoning Ordinance)"
+      },
+      {
+        "field_name": "zoning",
+        "name": "ZONING",
+        "type": "text",
+        "description": "The zoning district of the property"
+      },
+      {
+        "field_name": "owner_occ",
+        "name": "OWNER_OCC",
+        "type": "checkbox",
+        "description": "Whether the property is owner occupied"
+      },
+      {
+        "field_name": "adu_type",
+        "name": "ADU_TYPE",
+        "type": "text",
+        "description": "The type of ADU"
+      },
+      {
+        "field_name": "existing_bldg",
+        "name": "EXISTING_BLDG",
+        "type": "checkbox",
+        "description": "Whether the preapproval is for an existing building on the lot"
+      },
+      {
+        "field_name": "year_built",
+        "name": "YEAR_BUILT",
+        "type": "number",
+        "description": "Year when the existing building on the lot (if any) was built"
+      },
+      {
+        "field_name": "current_dus",
+        "name": "CURRENT_DUS",
+        "type": "number",
+        "description": "Number of legally-established dwelling units on lot"
+      },
+      {
+        "field_name": "max_adus",
+        "name": "MAX_ADUS",
+        "type": "number",
+        "description": "Maximum number of ADUs allowed"
+      },
+      {
+        "field_name": "new_adus",
+        "name": "NEW_ADUS",
+        "type": "number",
+        "description": "Proposed number of ADUs"
+      },
+      {
+        "field_name": "aff_adus",
+        "name": "AFF_ADUS",
+        "type": "number",
+        "description": "Minimum number of affordable ADUs"
+      },
+      {
+        "field_name": "prev_adus",
+        "name": "PREV_ADUS",
+        "type": "checkbox",
+        "description": "Whether there is a previous ADU application at the address"
+      },
+      {
+        "field_name": "latitude",
+        "name": "LATITUDE",
+        "type": "number",
+        "description": "The latitude of the property"
+      },
+      {
+        "field_name": "longitude",
+        "name": "LONGITUDE",
+        "type": "number",
+        "description": "The longitude of the property"
+      }
+    ]
+  }
+]

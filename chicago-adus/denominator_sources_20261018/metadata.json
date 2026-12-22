@@ -1,0 +1,364 @@
+{
+  "sources": {
+    "parcels": {
+      "dataset_id": "nj4t-kc8j",
+      "name": "Assessor - Parcel Universe",
+      "rows_updated_at_utc": "2026-10-15T15:02:43+00:00",
+      "description": "A complete, historic universe of Cook County parcels with attached geographic, governmental, and spatial data.\n\nWhen working with Parcel Index Numbers (PINs) make sure to zero-pad them to 14 digits. Some datasets may lose leading zeros for PINs when downloaded.\n\nAdditional notes:<ul><li>Non-taxing district data is attached via spatial join (st_contains) to each parcel's centroid.</li>\n<li>Tax district data (school district, park district, municipality, etc.) are attached by a parcel's assigned tax code.</li>\n<li>Centroids are based on <a href=\"https://datacatalog.cookcountyil.gov/Property-Taxation/ccgisdata-Parcel-2021/77tz-riq7\">Cook County parcel shapefiles</a>.</li>\n<li>Older properties may be missing coordinates and thus also missing attached spatial data (usually they are missing a parcel boundary in the shapefile).</li>\n<li>Newer properties may be missing a mailing or property address, as they need to be assigned one by the postal service.</li>\n<li>This dataset contains data for the current tax year, which may not yet be complete or final. Assessed values for any given year are subject to change until <a href=\"https://www.cookcountyassessor.com/assessment-calendar-and-deadlines\">review and certification of values by the Cook County Board of Review</a>, though there are a few rare circumstances where values may change for the current or past years after that.</li>\n<li>Rowcount for a given year is final once the Assessor <a href=\"https://www.cookcountyassessor.com/assessment-calendar-and-deadlines\">has certified the assessment roll</a> all townships.</li>\n<li>Data will be updated semi-monthly.</li>\n<li>Depending on the time of year, some third-party and internal data will be missing for the most recent year. Assessments mailed this year represent values from last year, so this isn't an issue. By the time the Data Department models values for this year, those data will have populated.</li>\n<li>Current property class codes, their levels of assessment, and descriptions can be found <a href=\"https://prodassets.cookcountyassessor.com/s3fs-public/form_documents/classcode.pdf\">on the Assessor's website</a>. Note that class codes details can change across time.</li>\n<li>Due to discrepancies between the systems used by the Assessor and Clerk's offices, <i>tax_district_code</i> is not currently up-to-date in this table.</li>\n<li>There are currently two different sources of parcel-level municipality available in this data set, and they will not always agree: tax and spatial records. Tax records from the Cook County Clerk indicate the municipality to which a parcel owner pays taxes, while spatial records, also from the Cook County Clerk, indicate the municipal boundaries within which a parcel lies.</li></ul>\nFor more information on the sourcing of attached data and the preparation of this dataset, see the <a href=\"https://github.com/ccao-data/wiki/blob/master/SOPs/Open-Data.md\">Assessor's Standard Operating Procedures for Open Data</a> on GitHub.\n\n<a href=\"https://datacatalog.cookcountyil.gov/stories/s/gzdr-q7c4\">Read about the Assessor's 2025 Open Data Refresh.</a>",
+      "columns": [
+        {
+          "fieldName": "pin",
+          "description": "Parcel Identification Number (PIN)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "pin10",
+          "description": "Parcel Identification Number (10-digit)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "year",
+          "description": "Tax year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "class",
+          "description": "Property class",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "township_name",
+          "description": "Township name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "township_code",
+          "description": "Township code",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "lon",
+          "description": "Parcel centroid longitude",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "lat",
+          "description": "Parcel centroid latitude",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "cook_municipality_name",
+          "description": "Municipality name per Cook County spatial records",
+          "dataTypeName": "text"
+        }
+      ]
+    },
+    "buildings": {
+      "dataset_id": "x54s-btds",
+      "name": "Assessor - Single and Multi-Family Improvement Characteristics",
+      "rows_updated_at_utc": "2026-10-15T15:41:40+00:00",
+      "description": "Single and multi-family (less than 7 units) property characteristics collected and maintained by the Assessor's Office for all of Cook County, from 1999 to present. The office uses this data primarily for valuation and reporting.\n\nWhen working with Parcel Index Numbers (PINs) make sure to zero-pad them to 14 digits. Some datasets may lose leading zeros for PINs when downloaded.\n\nCurrent property class codes, their levels of assessment, and descriptions can be found <a href=\"https://prodassets.cookcountyassessor.com/s3fs-public/form_documents/classcode.pdf\">on the Assessor's website</a>. Note that class codes details can change across time.\n\nThis data is improvement-level - 'improvements' are individual buildings on a parcel. Each row in a given year corresponds to a building e.g. two rows for the same parcel in one year means a parcel has more than one building.\n\nData will be updated semi-monthly. Rowcount and characteristics for the current year are only final once the Assessor <a href=\"https://www.cookcountyassessor.com/assessment-calendar-and-deadlines\">has certified the assessment roll</a> for all townships.\n\nDepending on the time of year, some third-party and internal data will be missing for the most recent year. Assessments mailed this year represent values from last year, so this isn't an issue. By the time the Data Department models values for this year, those data will have populated.\n\nNOTE: The Assessor's Office has recently changed the way Home Improvement Exemptions (HIEs) are tracked in its data. HIEs \"freeze\" a property's characteristics for a period of time with the intention of encouraging owners to improve their property without fear of assessment increases.\n\nHistorically, the updated, \"improved\" characteristics were saved in a separate file. However, in more recent years, the improved characteristics are saved in the main characteristics file. As such, the records in this data set from before 2021 do NOT include HIE characteristic updates, while those after and including 2021 DO include those updates.\n\nFor more information on HIEs, see the <a href=\"https://github.com/ccao-data/wiki/blob/master/Residential/Home-Improvement-Exemptions.md\">Assessor's Data Department wiki</a>.\n\nFor more information on how this data is used to estimate property values, see the <a href=\"hhttps://github.com/ccao-data/model-res-avm\">Assessor's residential modeling code</a> on GitHub.\n\nTownship codes can be found <a href=\"https://prodassets.cookcountyassessor.com/s3fs-public/page_comm/trimap.pdf\">in the legend of this map</a>.\n\nFor more information on the sourcing of attached data and the preparation of this dataset, see the <a href=\"https://github.com/ccao-data/wiki/blob/master/SOPs/Open-Data.md\">Assessor's Standard Operating Procedures for Open Data</a> on GitHub.\n\n<a href=\"https://datacatalog.cookcountyil.gov/stories/s/gzdr-q7c4\">Read about the Assessor's 2025 Open Data Refresh.</a>",
+      "columns": [
+        {
+          "fieldName": "pin",
+          "description": "Parcel Identification Number (PIN)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "year",
+          "description": "Tax year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "card",
+          "description": "Card number. Each card is an improvement/building on the parcel",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "class",
+          "description": "Property class",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "township_code",
+          "description": "Township code",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tieback_key_pin",
+          "description": "Tieback key PIN. Prorated properties (whose value is split across multiple PINs) have a \"main\" or key PIN",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "pin_is_multicard",
+          "description": "Multicard PIN. Indicates whether the parcel contains more than one building (ADU, coach house, etc.)",
+          "dataTypeName": "checkbox"
+        },
+        {
+          "fieldName": "pin_num_cards",
+          "description": "Number of cards on this parcel. Each card is an improvement/building",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_yrblt",
+          "description": "Year built",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_bldg_sf",
+          "description": "Building square feet. Square footage of the building, as measured from the exterior",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_apts",
+          "description": "Apartments. Number of apartments for class 211 and 212 properties",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_use",
+          "description": "Single vs. multi-family use",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_ncu",
+          "description": "Number of commercial units on the parcel (the vast majority are for properties with class 212)",
+          "dataTypeName": "text"
+        }
+      ]
+    },
+    "condos": {
+      "dataset_id": "3r7i-mrz4",
+      "name": "Assessor - Residential Condominium Unit Characteristics",
+      "rows_updated_at_utc": "2026-10-15T15:23:27+00:00",
+      "description": "Residential condominium unit characteristics collected and maintained by the Assessor's office for all of Cook County, from 1999 to present. The office uses this data primarily for valuation, assessments, and reporting.\n\nWhen working with Parcel Index Numbers (PINs) make sure to zero-pad them to 14 digits. Some datasets may lose leading zeros for PINs when downloaded.\n\nThis data is unit-level. Each 14-digit PIN represents one condominium unit. The first 10 digits of each PIN are the condominium building. Additional notes: <ul><li>The Assessor's Office has historically not tracked any internal, unit-level characteristics for condominiums, including square footage, number of bedrooms, etc. In 2021, the office began to manually compile unit-level data from a variety of sources. The ultimate intention is to gather basic data on all condominium units in the county.</li>\n<li>As such, unit square footage, building total square footage, and unit number of bedrooms are only available on a per-triad basis after 2021. Future data updates will add these features for other areas.</li>\n<li>Condominiums are assessed based on their percentage of ownership. See the link below for more information on how this process works. The percentage of ownership for all units in a building should sum to 1. However, this may not always be the case in this data, since it does not include commercial units.</li>\n<li>Condominium parcels can also be parking areas, storage units, or common areas. Identifying these units can be challenging, and they are not valued using mass appraisal. The Assessor's Office has an ongoing effort to clean up and identify these unit records.</li>\n<li>Current property class codes, their levels of assessment, and descriptions can be found <a href=\"https://prodassets.cookcountyassessor.com/s3fs-public/form_documents/classcode.pdf\">on the Assessor's website</a>. Note that class codes details can change across time.</li>\n<li>Data will be updated semi-monthly.</li>\n<li>Depending on the time of year, some third-party and internal data will be missing for the most recent year. Assessments mailed this year represent values from last year, so this isn't an issue. By the time the Data Department models values for this year, those data will have populated.</li>\n<li>Rowcount and characteristics for the current year are only final once the Assessor <a href=\"https://www.cookcountyassessor.com/assessment-calendar-and-deadlines\">has certified the assessment roll</a> for all townships.</li></ul>For more information on how this data is used to estimate condominium unit values, see the <a href=\"https://github.com/ccao-data/model-condo-avm\">Assessor's condominium modeling code</a> on GitHub.\n\nTownship codes can be found <a href=\"https://prodassets.cookcountyassessor.com/s3fs-public/page_comm/trimap.pdf\">in the legend of this map</a>.\n\nFor more information on the sourcing of attached data and the preparation of this dataset, see the <a href=\"https://github.com/ccao-data/wiki/blob/master/SOPs/Open-Data.md\">Assessor's Standard Operating Procedures for Open Data</a> on GitHub.\n\n<a href=\"https://datacatalog.cookcountyil.gov/stories/s/gzdr-q7c4\">Read about the Assessor's 2025 Open Data Refresh.</a>",
+      "columns": [
+        {
+          "fieldName": "pin",
+          "description": "Parcel Identification Number (PIN). The last 4 digits identify the unit within the building",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "pin10",
+          "description": "Parcel Identification Number (10-digit). Identifies the condominium building",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "year",
+          "description": "Tax year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "class",
+          "description": "Property class",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "township_code",
+          "description": "Township code",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tieback_key_pin",
+          "description": "Tieback key PIN. Prorated properties (whose value is split across multiple PINs) have a \"main\" or key PIN",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_yrblt",
+          "description": "Year built",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_building_non_units",
+          "description": "Total condominium building non-livable parcel count. Includes parking, storage areas, and common areas",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_building_pins",
+          "description": "Total condominium building parcel count. Includes both livable and non-livable parcels",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "is_parking_space",
+          "description": "Parking/garage space or storage unit indicator",
+          "dataTypeName": "checkbox"
+        },
+        {
+          "fieldName": "is_common_area",
+          "description": "Building common area indicator",
+          "dataTypeName": "checkbox"
+        }
+      ]
+    }
+  },
+  "extracts": {
+    "assessor_parcels_2021.csv": {
+      "dataset_id": "nj4t-kc8j",
+      "fields": [
+        "pin",
+        "pin10",
+        "year",
+        "class",
+        "township_code",
+        "township_name",
+        "lat",
+        "lon",
+        "cook_municipality_name"
+      ],
+      "where": "year=2021 AND cook_municipality_name='CITY OF CHICAGO'",
+      "order": "year,pin",
+      "queried_rows": 882758,
+      "retained_rows": 882758,
+      "sha256": "517d05b386218aa5034cc4b55ccf6a8f3353ee48a896d823bad6f309bdd1d288",
+      "local_filter": null
+    },
+    "assessor_buildings_2021.csv": {
+      "dataset_id": "x54s-btds",
+      "fields": [
+        "pin",
+        "year",
+        "card",
+        "class",
+        "township_code",
+        "char_yrblt",
+        "char_bldg_sf",
+        "char_apts",
+        "char_use",
+        "pin_num_cards",
+        "pin_is_multicard",
+        "char_ncu",
+        "tieback_key_pin"
+      ],
+      "where": "year=2021 AND township_code in ('14','16','17','20','39','70','71','72','73','74','75','76','77')",
+      "order": "year,pin,card",
+      "queried_rows": 541464,
+      "retained_rows": 438985,
+      "sha256": "610ee3b567d8b3ef744dfd27a1c35b0fe2c623d865d9c163148c87e4f7a5450e",
+      "local_filter": "PIN in the same-year Chicago parcel universe"
+    },
+    "assessor_condos_2021.csv": {
+      "dataset_id": "3r7i-mrz4",
+      "fields": [
+        "pin",
+        "pin10",
+        "year",
+        "class",
+        "township_code",
+        "char_yrblt",
+        "char_building_pins",
+        "char_building_non_units",
+        "is_parking_space",
+        "is_common_area",
+        "tieback_key_pin"
+      ],
+      "where": "year=2021 AND township_code in ('14','16','17','20','39','70','71','72','73','74','75','76','77')",
+      "order": "year,pin",
+      "queried_rows": 324482,
+      "retained_rows": 286412,
+      "sha256": "4f7a6cb4da60206798ee22dcfd32f4379970f5a81eb46dd9d80b2a2810d46ee6",
+      "local_filter": "PIN in the same-year Chicago parcel universe"
+    },
+    "assessor_parcels_2026.csv": {
+      "dataset_id": "nj4t-kc8j",
+      "fields": [
+        "pin",
+        "pin10",
+        "year",
+        "class",
+        "township_code",
+        "township_name",
+        "lat",
+        "lon",
+        "cook_municipality_name"
+      ],
+      "where": "year=2026 AND cook_municipality_name='CITY OF CHICAGO'",
+      "order": "year,pin",
+      "queried_rows": 881586,
+      "retained_rows": 881586,
+      "sha256": "7996a44dbe44c24bdee5422853624acc4aca44b80265e37cba3890c74d50ce5b",
+      "local_filter": null
+    },
+    "assessor_buildings_2026.csv": {
+      "dataset_id": "x54s-btds",
+      "fields": [
+        "pin",
+        "year",
+        "card",
+        "class",
+        "township_code",
+        "char_yrblt",
+        "char_bldg_sf",
+        "char_apts",
+        "char_use",
+        "pin_num_cards",
+        "pin_is_multicard",
+        "char_ncu",
+        "tieback_key_pin"
+      ],
+      "where": "year=2026 AND township_code in ('14','16','17','20','39','70','71','72','73','74','75','76','77')",
+      "order": "year,pin,card",
+      "queried_rows": 542083,
+      "retained_rows": 439370,
+      "sha256": "c3c09d6e782078f06be4d3a036c6694c64b54ec959b877d6bfeb4f5521708494",
+      "local_filter": "PIN in the same-year Chicago parcel universe"
+    },
+    "assessor_condos_2026.csv": {
+      "dataset_id": "3r7i-mrz4",
+      "fields": [
+        "pin",
+        "pin10",
+        "year",
+        "class",
+        "township_code",
+        "char_yrblt",
+        "char_building_pins",
+        "char_building_non_units",
+        "is_parking_space",
+        "is_common_area",
+        "tieback_key_pin"
+      ],
+      "where": "year=2026 AND township_code in ('14','16','17','20','39','70','71','72','73','74','75','76','77')",
+      "order": "year,pin",
+      "queried_rows": 324532,
+      "retained_rows": 286468,
+      "sha256": "b57ac761a894841d35803662b91a450eff883402b86c47c739397a77f3bb83b3",
+      "local_filter": "PIN in the same-year Chicago parcel universe"
+    },
+    "zoning_current.geojson": {
+      "source_url": "https://gisapps.chicago.gov/arcgis/rest/services/ExternalApps/Zoning/MapServer/15",
+      "where": "1=1",
+      "sha256": "81e3edd9526bd15da657bb475d80f82d1fbcf4c91eea07e91f97617d087505aa",
+      "features": 14997
+    },
+    "rs_areas_current.geojson": {
+      "source_url": "https://gisapps.chicago.gov/arcgis/rest/services/ExternalApps/Zoning/MapServer/17",
+      "where": "1=1",
+      "sha256": "4067b23eafcde6cd331b2025163109e20d0b1d45697b6db204bcc6bfe46fbbc7",
+      "features": 10
+    },
+    "Zoning_asof_29MAY2020.zip": {
+      "source_url": "https://raw.githubusercontent.com/ChicagoCityscape/gis-data/master/zoning_chicago/Zoning_asof_29MAY2020.zip",
+      "sha256": "1cecdb2601f3653bdd900e0c47b848e06d80081a1769ac3487ec23b14b27ce06",
+      "note": "Archived City zoning shapefile distributed by Chicago Cityscape; dates are snapshot dates, not exact ordinance commencement dates"
+    },
+    "Zoning_asof_17DEC2021.zip": {
+      "source_url": "https://raw.githubusercontent.com/ChicagoCityscape/gis-data/master/zoning_chicago/Zoning_asof_17DEC2021.zip",
+      "sha256": "9563c2e64c52b81dcdceac4be65a1ada247bc0f229db223a7034cae4bb428b2d",
+      "note": "Archived City zoning shapefile distributed by Chicago Cityscape; dates are snapshot dates, not exact ordinance commencement dates"
+    },
+    "adu_pilot_areas_20261016.geojson": {
+      "copied_from": "maps_20261016/adu_pilot_areas_20261016.geojson",
+      "sha256": "76efc2d137ea6fef5dc35ee6278f631de36c66eda458366963f3718f7410ead8"
+    },
+    "community_areas_20261016.geojson": {
+      "copied_from": "maps_20261016/community_areas_20261016.geojson",
+      "sha256": "c02c2f68ad7acb4858e964ccad39c5187bc9550ce56f12940e0e0d7af583ad0d"
+    }
+  },
+  "snapshot": "20261018",
+  "years": [
+    2021,
+    2026
+  ],
+  "downloaded_at_utc": "2026-10-18T19:50:06.472725+00:00",
+  "completed_at_utc": "2026-10-18T19:56:35.701766+00:00"
+}

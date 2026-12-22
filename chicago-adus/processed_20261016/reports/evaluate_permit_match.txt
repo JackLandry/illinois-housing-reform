@@ -1,0 +1,120 @@
+ADDRESS MATCH COVERAGE
+adu_records 1589 
+adu_unique_addresses 1434 
+permit_unique_addresses 272188 
+matched_unique_addresses 585 
+adu_records_with_any_address_match 636 
+
+TEXT TERM COUNTS IN PERMITS
+adu 524 
+additional dwelling 92 
+accessory dwelling 24 
+coach house 1834 
+basement apartment 630 
+attic apartment 65 
+dwelling unit 14505 
+convert 10168 
+conversion 4016 
+
+SAMPLE DIRECT ADU-LIKE PERMIT TEXT
+# A tibble: 20 × 8
+   `PERMIT#`  APPLICATION_START_DATE ISSUE_DATE STREET_NUMBER STREET_DIRECTION
+   <chr>      <chr>                  <chr>      <chr>         <chr>           
+ 1 100286453  05/04/2009             05/15/2009 1846          W               
+ 2 100940569  10/06/2021             10/20/2021 1810          N               
+ 3 100960737  08/01/2022             08/09/2022 3910          S               
+ 4 101074748  09/26/2025             10/14/2025 3641          N               
+ 5 101071060  08/01/2025             10/15/2025 2213          W               
+ 6 B101041949 01/11/2024             01/17/2024 7826          S               
+ 7 100725123  07/16/2018             07/26/2018 1449          N               
+ 8 101010757  04/03/2023             11/28/2023 2203          N               
+ 9 101067626  04/07/2025             10/01/2025 7400          S               
+10 101067628  04/07/2025             09/30/2025 7400          S               
+11 100209876  11/02/2007             02/19/2008 451           N               
+12 101063737  12/30/2024             06/05/2025 4145          N               
+13 101074983  10/02/2025             10/20/2025 839           N               
+14 100470056  04/01/2013             06/21/2013 4911          N               
+15 101065389  02/13/2025             04/21/2025 620           N               
+16 B200447672 10/21/2025             10/23/2025 1839          W               
+17 100966522  04/12/2022             08/15/2023 1254          W               
+18 101042373  01/22/2024             10/02/2024 1463          W               
+19 101053143  06/12/2024             09/18/2024 5201          N               
+20 101063496  12/20/2024             05/02/2025 2043          N               
+# ℹ 3 more variables: STREET_NAME <chr>, WORK_TYPE <chr>,
+#   WORK_DESCRIPTION <chr>
+
+Warning message:
+In inner_join(., perm %>% select(address_key, `PERMIT#`, application_start_date,  :
+  Detected an unexpected many-to-many relationship between `x` and `y`.
+ℹ Row 3 of `x` matches multiple rows in `y`.
+ℹ Row 204368 of `y` matches multiple rows in `x`.
+ℹ If a many-to-many relationship is expected, set `relationship =
+  "many-to-many"` to silence this warning.
+DATE-WINDOW MATCH COVERAGE AFTER ADDRESS JOIN
+# A tibble: 1 × 8
+  adu_records_with_address_match joined_rows matched_rows_within_180
+                           <int>       <int>                   <int>
+1                            636        1843                     255
+  matched_rows_within_365 matched_adu_records_within_180
+                    <int>                          <int>
+1                     314                            195
+  matched_adu_records_within_365 matched_adu_records_within_180_adu_like
+                           <int>                                   <int>
+1                            217                                     115
+  matched_adu_records_within_365_adu_like
+                                    <int>
+1                                     132
+
+SAMPLE ADDRESS+DATE MATCHES WITHIN 180 DAYS
+# A tibble: 20 × 9
+       id address    submission_date `PERMIT#` application_start_date issue_date
+    <dbl> <chr>      <date>          <chr>     <date>                 <date>    
+ 1 798582 1242 W Ne… 2025-06-03      101071439 2025-07-08             2025-09-25
+ 2 798582 1242 W Ne… 2025-06-03      B1010712… 2025-07-02             2025-08-11
+ 3 511062 2750 W Fr… 2022-11-22      100994670 2022-11-30             2023-05-13
+ 4 799870 4049 N Br… 2025-06-06      101070318 2025-06-09             2025-10-07
+ 5   7611 2511 W Ai… 2021-05-06      B1009267… 2021-06-14             2021-06-14
+ 6 465673 3929 W Gr… 2022-08-30      100991351 2022-10-05             2022-10-05
+ 7  19238 3250 W Pa… 2021-09-15      100932301 2021-12-14             2021-12-14
+ 8 693709 4015 N Pa… 2024-08-06      101054658 2024-07-13             2024-08-21
+ 9 544328 4043 W Cu… 2023-02-10      101009452 2023-04-06             2023-07-14
+10 603481 2749 N Tr… 2023-08-29      B1010347… 2023-10-10             2023-10-17
+11 603481 2749 N Tr… 2023-08-29      101038901 2023-11-28             2024-02-21
+12 499466 2501 N Ri… 2022-10-25      100998467 2023-01-19             2023-09-18
+13 553758 3657 N Be… 2023-03-09      101011559 2023-04-07             2023-04-12
+14 786857 2522 W Ch… 2025-04-30      101068586 2025-04-30             2025-07-21
+15 565377 1301 W Ne… 2023-04-10      101008372 2023-03-29             2023-06-26
+16 735785 2457 N Mo… 2024-12-30      101064750 2025-01-30             2025-04-01
+17 111910 1244 W Ro… 2021-12-28      B1009566… 2022-01-27             2022-01-27
+18 751475 1940 W Sc… 2025-02-02      101071894 2025-07-17             2025-12-02
+19 564734 2613 W Co… 2023-04-06      101031207 2023-09-12             2023-12-07
+20 766611 943 N Lea… 2025-03-15      B2004414… 2025-09-08             2025-09-22
+# ℹ 3 more variables: WORK_TYPE <chr>, WORK_DESCRIPTION <chr>,
+#   app_to_permit_days <dbl>
+
+SAMPLE ADDRESS+DATE MATCHES WITH ADU-LIKE TEXT
+# A tibble: 20 × 9
+       id address    submission_date `PERMIT#` application_start_date issue_date
+    <dbl> <chr>      <date>          <chr>     <date>                 <date>    
+ 1 511062 2750 W Fr… 2022-11-22      101036640 2023-10-25             2024-02-21
+ 2 511062 2750 W Fr… 2022-11-22      100994670 2022-11-30             2023-05-13
+ 3 799870 4049 N Br… 2025-06-06      101070318 2025-06-09             2025-10-07
+ 4  19238 3250 W Pa… 2021-09-15      100932301 2021-12-14             2021-12-14
+ 5 693709 4015 N Pa… 2024-08-06      101054658 2024-07-13             2024-08-21
+ 6 544328 4043 W Cu… 2023-02-10      101009452 2023-04-06             2023-07-14
+ 7 544328 4043 W Cu… 2023-02-10      101037276 2023-11-20             2024-01-10
+ 8 603481 2749 N Tr… 2023-08-29      101038901 2023-11-28             2024-02-21
+ 9 499466 2501 N Ri… 2022-10-25      100998467 2023-01-19             2023-09-18
+10 786857 2522 W Ch… 2025-04-30      101068586 2025-04-30             2025-07-21
+11 565377 1301 W Ne… 2023-04-10      101008372 2023-03-29             2023-06-26
+12 458847 1812 W Th… 2022-08-23      101002206 2023-02-22             2023-06-01
+13 735785 2457 N Mo… 2024-12-30      101064750 2025-01-30             2025-04-01
+14 751475 1940 W Sc… 2025-02-02      101071894 2025-07-17             2025-12-02
+15 564734 2613 W Co… 2023-04-06      101031207 2023-09-12             2023-12-07
+16 766611 943 N Lea… 2025-03-15      101066425 2025-03-11             2025-07-29
+17 708450 4044 W 21… 2024-10-04      101061376 2024-10-22             2025-01-24
+18 732652 4648 N Pa… 2024-12-18      101071667 2025-07-23             2025-12-08
+19 732652 4648 N Pa… 2024-12-18      101068539 2025-04-30             2025-07-01
+20 512060 2325 W Ri… 2022-11-25      101006346 2023-03-21             2023-05-23
+# ℹ 3 more variables: WORK_TYPE <chr>, WORK_DESCRIPTION <chr>,
+#   app_to_permit_days <dbl>

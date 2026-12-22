@@ -1,0 +1,21 @@
+sample,reporting_group,comparison,n_detached,n_comparison,n_pumas,n_pumas_detached,n_pumas_comparison,n_common_pumas,pct_gap,lo95,hi95,thin_sample,thin_reason
+All ages,Chicago,Attached one-unit vs detached,6787,761,18,18,18,18,-8.250702080620432,-13.170425235091306,-3.0107469396316784,FALSE,
+All ages,Chicago,Two apartments vs detached,6787,1432,18,18,18,18,-5.344467055294244,-15.039365096910675,3.5394057511267483,FALSE,
+All ages,Suburban Cook,Attached one-unit vs detached,14122,1675,18,18,18,18,-20.479978161785617,-25.38206600971572,-14.902216754501104,FALSE,
+All ages,Suburban Cook,Two apartments vs detached,14122,323,18,18,18,18,-10.944068839609677,-21.410208523627283,1.0329171676114983,FALSE,
+All ages,DuPage,Attached one-unit vs detached,6696,1147,7,7,7,7,-17.213928313416638,-25.027264600440077,-10.955352143161944,FALSE,
+All ages,DuPage,Two apartments vs detached,6696,23,7,7,7,7,-13.234172984142056,-38.29956635431212,29.95037058692766,TRUE,fewer than 30 comparison homes
+All ages,"Kane, Kendall, Lake, McHenry and Will",Attached one-unit vs detached,17646,2268,17,17,17,17,-19.102917675026777,-23.320370209402284,-14.697813359177044,FALSE,
+All ages,"Kane, Kendall, Lake, McHenry and Will",Two apartments vs detached,17646,94,17,17,16,16,-0.38810900748502686,-15.264198543757283,19.791707329299733,FALSE,
+All ages,Rest of Illinois,Attached one-unit vs detached,53530,1198,28,28,28,28,-1.8602259395849918,-6.972141722059512,4.780729833520814,FALSE,
+All ages,Rest of Illinois,Two apartments vs detached,53530,210,28,28,28,28,12.61335897694007,-3.0854424107358414,34.75486179457316,FALSE,
+Built 2010 or later,Chicago,Attached one-unit vs detached,254,61,18,18,15,15,10.793309019577247,-23.35882154193127,39.422937822249445,FALSE,
+Built 2010 or later,Chicago,Two apartments vs detached,254,21,18,18,8,8,8.645917399544366,-28.612754737947178,49.837961607634284,TRUE,fewer than 30 comparison homes
+Built 2010 or later,Suburban Cook,Attached one-unit vs detached,316,105,18,17,15,15,2.561204182414323,-21.127168927294868,29.965893464081134,FALSE,
+Built 2010 or later,Suburban Cook,Two apartments vs detached,316,3,18,17,3,2,-5.835703816006643,-84.81063447020577,58.73668031963297,TRUE,fewer than 30 comparison homes; fewer than 5 PUMAs contain both types
+Built 2010 or later,DuPage,Attached one-unit vs detached,242,80,7,7,7,7,-26.967769592812186,-39.970084321585134,-13.095478106516975,FALSE,
+Built 2010 or later,DuPage,Two apartments vs detached,242,0,7,7,0,0,NA,NA,NA,TRUE,fewer than 30 comparison homes; fewer than 5 PUMAs contain both types
+Built 2010 or later,"Kane, Kendall, Lake, McHenry and Will",Attached one-unit vs detached,1103,243,17,17,16,16,-11.585592515872822,-20.18577787596232,-1.1957234593325041,FALSE,
+Built 2010 or later,"Kane, Kendall, Lake, McHenry and Will",Two apartments vs detached,1103,3,17,17,2,2,10.70771534578654,-9.377660973009265,145.72954825217388,TRUE,fewer than 30 comparison homes; fewer than 5 PUMAs contain both types
+Built 2010 or later,Rest of Illinois,Attached one-unit vs detached,2505,133,28,28,27,27,1.064485098236645,-10.156022347453483,14.701542332282116,FALSE,
+Built 2010 or later,Rest of Illinois,Two apartments vs detached,2505,10,28,28,8,8,-77.33098965208742,-97.28018592894605,50.82178138227174,TRUE,fewer than 30 comparison homes

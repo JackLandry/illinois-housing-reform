@@ -1,0 +1,271 @@
+scenario,market,reporting_region,site_type,mechanism,project_size,annual_eligible_opportunities,project_size_share,response_share,annual_projects_full_pace,demolition_share,source
+working_reference,Chicago,Chicago,infill,additional_project,2,31.21281702461546,0.2828282828282828,0.23874954194173148,7.452045767338019,0,Chicago activity association; vacant
+working_reference,Chicago,Chicago,infill,additional_project,3,56.10875441329684,0.5084175084175084,0.23874954194173148,13.395939415095725,0,Chicago activity association; vacant
+working_reference,Chicago,Chicago,infill,additional_project,4,8.546366566263757,0.07744107744107744,0.23874954194173148,2.0404411029616005,0,Chicago activity association; vacant
+working_reference,Chicago,Chicago,infill,additional_project,5,2.9726492404395675,0.02693602693602693,0.23874954194173148,0.7097186445083827,0,Chicago activity association; vacant
+working_reference,Chicago,Chicago,infill,additional_project,6,11.519015806703324,0.10437710437710436,0.23874954194173148,2.750159747469983,0,Chicago activity association; vacant
+working_reference,Chicago,Chicago,infill,planned_switch,2,31.21281702461546,0.2828282828282828,0.9224516951750534,28.7923159755453,0,Chicago fixed-site gain: vacant
+working_reference,Chicago,Chicago,infill,planned_switch,3,56.10875441329684,0.5084175084175084,0.9224516951750534,51.75761562270644,0,Chicago fixed-site gain: vacant
+working_reference,Chicago,Chicago,infill,planned_switch,4,8.546366566263757,0.07744107744107744,0.9224516951750534,7.883610326637403,0,Chicago fixed-site gain: vacant
+working_reference,Chicago,Chicago,infill,planned_switch,5,2.9726492404395675,0.02693602693602693,0.9224516951750534,2.742125331004314,0,Chicago fixed-site gain: vacant
+working_reference,Chicago,Chicago,infill,planned_switch,6,11.519015806703324,0.10437710437710436,0.9224516951750534,10.625735657641716,0,Chicago fixed-site gain: vacant
+working_reference,Chicago,Chicago,residential,additional_project,2,36.85562785477136,0.2828282828282828,0.29863043096994857,11.006212029938412,1,Chicago activity association; single-family
+working_reference,Chicago,Chicago,residential,additional_project,3,66.25237864369613,0.5084175084175084,0.29863043096994857,19.784976387151197,1,Chicago activity association; single-family
+working_reference,Chicago,Chicago,residential,additional_project,4,10.091421912615967,0.07744107744107744,0.29863043096994857,3.013605674864089,1,Chicago activity association; single-family
+working_reference,Chicago,Chicago,residential,additional_project,5,3.51005979569251,0.02693602693602693,0.29863043096994857,1.048210669517944,1,Chicago activity association; single-family
+working_reference,Chicago,Chicago,residential,additional_project,6,13.601481708308476,0.10437710437710436,0.29863043096994857,4.0618163443820325,1,Chicago activity association; single-family
+working_reference,Chicago,Chicago,residential,planned_switch,2,36.85562785477136,0.2828282828282828,0.8106034027670669,29.87529735019436,0,Chicago fixed-site gain: detached
+working_reference,Chicago,Chicago,residential,planned_switch,3,66.25237864369613,0.5084175084175084,0.8106034027670669,53.704403569992245,0,Chicago fixed-site gain: detached
+working_reference,Chicago,Chicago,residential,planned_switch,4,10.091421912615967,0.07744107744107744,0.8106034027670669,8.180140941124646,0,Chicago fixed-site gain: detached
+working_reference,Chicago,Chicago,residential,planned_switch,5,3.51005979569251,0.02693602693602693,0.8106034027670669,2.8452664143042243,0,Chicago fixed-site gain: detached
+working_reference,Chicago,Chicago,residential,planned_switch,6,13.601481708308476,0.10437710437710436,0.8106034027670669,11.02540735542887,0,Chicago fixed-site gain: detached
+working_reference,DuPage,DuPage,greenfield,planned_switch,2,17.19123015309069,0.32004253056884635,0.13324955136203046,2.2907237052607443,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,greenfield,planned_switch,3,7.367670065610296,0.1371610845295056,0.1723783878731029,1.2700270882908211,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,greenfield,planned_switch,4,22.103010196830887,0.41148325358851673,0.11791527759417769,2.606282583026254,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,greenfield,planned_switch,5,1.4468809431172671,0.02693602693602693,0.10258100382632492,0.14842249956214898,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,greenfield,planned_switch,6,5.6066636545794095,0.10437710437710436,0.09147687454615579,0.512880067752452,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,infill,additional_project,2,34.454104663937756,0.3354731993392437,NA,0.6939722962517705,0,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,infill,additional_project,3,19.10210564701311,0.1859936445316215,NA,0.3847533479219,0,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,infill,additional_project,4,39.200333367643445,0.3816863441461801,NA,0.7895705207354323,0,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,infill,additional_project,5,2.2323793666837948,0.021736262067613258,NA,0.044964437483239694,0,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,infill,additional_project,6,7.714078958456959,0.07511054991534148,NA,0.1553764679269424,0,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,infill,planned_switch,2,32.869328658292666,0.32004253056884635,0.13324955136203046,4.379823297288628,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,infill,planned_switch,3,14.086855139268287,0.1371610845295056,0.1723783878731029,2.4282693791090018,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,infill,planned_switch,4,42.260565417804855,0.41148325358851673,0.11791527759417769,4.983166302527366,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,infill,planned_switch,5,2.7664108283834357,0.02693602693602693,0.10258100382632492,0.2837811997715879,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,infill,planned_switch,6,10.719841959985812,0.10437710437710436,0.09147687454615579,0.9806176381282389,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,other,planned_switch,2,91.31835904810468,0.32004253056884635,0.13324955136203046,12.168130374276764,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,other,planned_switch,3,39.136439592044866,0.1371610845295056,0.1723783878731029,6.746276363969771,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,other,planned_switch,4,117.40931877613458,0.41148325358851673,0.11791527759417769,13.844352415631208,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,other,planned_switch,5,7.6857090671716,0.02693602693602693,0.10258100382632492,0.78840775122755,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,other,planned_switch,6,29.782122635289948,0.10437710437710436,0.09147687454615579,2.7243754960266453,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,residential,additional_project,2,52.32978180840578,0.3354731993392437,NA,0.4566230281331934,1,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,residential,additional_project,3,29.012770186293,0.1859936445316215,NA,0.25316174689017185,1,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,residential,additional_project,4,59.53847624119633,0.3816863441461801,NA,0.5195251799678676,1,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,residential,additional_project,5,3.3905952951499136,0.021736262067613258,NA,0.029585903807395956,1,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,residential,additional_project,6,11.716341860753221,0.07511054991534148,NA,0.1022353106437272,1,"Similarity percentile 50, DuPage"
+working_reference,DuPage,DuPage,residential,planned_switch,2,49.92278318227674,0.32004253056884635,0.13324955136203046,6.652188461782295,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,residential,planned_switch,3,21.395478506690033,0.1371610845295056,0.1723783878731029,3.688118092756851,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,residential,planned_switch,4,64.18643552007009,0.41148325358851673,0.11791527759417769,7.568561362129852,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,residential,planned_switch,5,4.201696037489514,0.02693602693602693,0.10258100382632492,0.43101419729876606,0,Matched suburban economics; DuPage
+working_reference,DuPage,DuPage,residential,planned_switch,6,16.281572145271866,0.10437710437710436,0.09147687454615579,1.4893873325472191,0,Matched suburban economics; DuPage
+working_reference,Kane,Kane and Will,greenfield,planned_switch,2,534.321833065103,0.6436020120230647,0.0959357258836605,51.26055291058873,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,greenfield,planned_switch,3,43.796871562713356,0.05275426328057907,0.1830901496269402,8.018775767609071,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,greenfield,planned_switch,4,143.06978043819697,0.17233059338322498,0.2067996654059683,29.586782724324483,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,greenfield,planned_switch,5,22.36243364545777,0.02693602693602693,0.1732111847190116,3.873423624930026,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,greenfield,planned_switch,6,86.65443037614887,0.10437710437710436,0.1178889812346125,10.215602516509849,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,infill,additional_project,2,51.94009252402932,0.49789213179090086,NA,0.2505960045892878,0,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,infill,additional_project,3,8.125077308969587,0.07788611582578897,NA,0.0392011606383813,0,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,infill,additional_project,4,29.979002272375535,0.2873754863538581,NA,0.14464006177029598,0,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,infill,additional_project,5,3.924771974554106,0.03762244135972391,NA,0.018935895720483216,0,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,infill,additional_project,6,10.351026467110621,0.09922382466972818,NA,0.04994072497764326,0,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,infill,planned_switch,2,67.14054293826125,0.6436020120230647,0.0959357258836605,6.441176723005169,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,infill,planned_switch,3,5.503323191660758,0.05275426328057907,0.1830901496269402,1.0076042666065783,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,infill,planned_switch,4,17.977522426091813,0.17233059338322498,0.2067996654059683,3.7177456225440784,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,infill,planned_switch,5,2.809965536620583,0.02693602693602693,0.1732111847190116,0.48671745961764434,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,infill,planned_switch,6,10.88861645440476,0.10437710437710436,0.1178889812346125,1.2836479008642157,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,other,planned_switch,2,29.17584242077597,0.6436020120230647,0.0959357258836605,2.7990056209044374,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,other,planned_switch,3,2.391462493506227,0.05275426328057907,0.1830901496269402,0.4378532257632706,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,other,planned_switch,4,7.812110812120343,0.17233059338322498,0.2067996654059683,1.6155419020608344,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,other,planned_switch,5,1.2210671543070553,0.02693602693602693,0.1732111847190116,0.2115024884189972,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,other,planned_switch,6,4.731635222939839,0.10437710437710436,0.1178889812346125,0.5578076560061862,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,residential,additional_project,2,5.787136610236141,0.49789213179090086,NA,0.011374804449342628,1,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,residential,additional_project,3,0.90529165565085,0.07788611582578897,NA,0.001779380071041706,1,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,residential,additional_project,4,3.3402439841352445,0.2873754863538581,NA,0.006565357739339969,1,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,residential,additional_project,5,0.43729593993816884,0.03762244135972391,NA,8.595193337046837e-4,1,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,residential,additional_project,6,1.15330568950423,0.09922382466972818,NA,0.0022668596876080286,1,"Similarity percentile 50, Kane and Will"
+working_reference,Kane,Kane and Will,residential,planned_switch,2,7.480762455118571,0.6436020120230647,0.0959357258836605,0.7176723762950343,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,residential,planned_switch,3,0.613177250419555,0.05275426328057907,0.1830901496269402,0.1122667145271521,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,residential,planned_switch,4,2.00304568470388,0.17233059338322498,0.2067996654059683,0.41422917738963105,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,residential,planned_switch,5,0.31308481830207763,0.02693602693602693,0.1732111847190116,0.05422979229563935,0,Matched suburban economics; Kane
+working_reference,Kane,Kane and Will,residential,planned_switch,6,1.2132036709205507,0.10437710437710436,0.1178889812346125,0.1430233447949158,0,Matched suburban economics; Kane
+working_reference,Kendall,Lake McHenry Kendall,greenfield,planned_switch,2,85.20700440016203,0.39035928909346634,0.110552693175753,9.41986381387615,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,greenfield,planned_switch,3,24.001973070468175,0.1099603631249201,0.20950952865240532,5.028642064721513,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,greenfield,planned_switch,4,80.40660978606839,0.3683672164684823,0.21959222622852329,17.656666446410924,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,greenfield,planned_switch,5,5.879553093230963,0.02693602693602693,0.1558178923088311,0.9161395707051171,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,greenfield,planned_switch,6,22.783268236269983,0.10437710437710436,0.09796018973567093,2.2318532792236923,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,infill,additional_project,2,30.057305531436704,0.26720618608660507,NA,0.07073328571892677,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,infill,additional_project,3,16.04560680855258,0.14264370418281008,NA,0.03775982147620857,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,infill,additional_project,4,56.339648696901826,0.5008533661812475,NA,0.13258302426389962,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,infill,additional_project,5,2.923257440894146,0.025987441585994944,NA,0.00687924616464651,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,infill,additional_project,6,7.121493180840527,0.06330930196334222,NA,0.016758874523165018,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,infill,planned_switch,2,43.91046701109636,0.39035928909346634,0.110552693175753,4.85442038668176,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,infill,planned_switch,3,12.36914563692855,0.1099603631249201,0.20950952865240532,2.5914538722258564,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,infill,planned_switch,4,41.436637883710645,0.3683672164684823,0.21959222622852329,9.099163560309186,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,infill,planned_switch,5,3.0299612567980008,0.02693602693602693,0.1558178923088311,0.47212217681168145,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,infill,planned_switch,6,11.741099870092253,0.10437710437710436,0.09796018973567093,1.1501603709796984,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,other,planned_switch,2,20.487122731863526,0.39035928909346634,0.110552693175753,2.264906593429703,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,other,planned_switch,3,5.7710204878488804,0.1099603631249201,0.20950952865240532,1.2090837822525933,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,other,planned_switch,4,19.33291863429375,0.3683672164684823,0.21959222622852329,4.2453586423994665,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,other,planned_switch,5,1.41367633655833,0.02693602693602693,0.1558178923088311,0.22027606716938875,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,other,planned_switch,6,5.4779958041635295,0.10437710437710436,0.09796018973567093,0.5366255083470686,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,residential,additional_project,2,12.303026336208887,0.26720618608660507,NA,0.007521774739893311,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,residential,additional_project,3,6.567771783122939,0.14264370418281008,NA,0.004015377887169583,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,residential,additional_project,4,23.060888840012005,0.5008533661812475,NA,0.0140988734329362,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,residential,additional_project,5,1.196544821531785,0.025987441585994944,NA,7.31538758659707e-4,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,residential,additional_project,6,2.914962489414634,0.06330930196334222,NA,0.0017821380383529122,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Kendall,Lake McHenry Kendall,residential,planned_switch,2,17.973388582942867,0.39035928909346634,0.110552693175753,1.987006513338665,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,residential,planned_switch,3,5.062926361392357,0.1099603631249201,0.20950952865240532,1.0607313155771503,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,residential,planned_switch,4,16.960803310664396,0.3683672164684823,0.21959222622852329,3.7244605576129026,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,residential,planned_switch,5,1.2402207210852592,0.02693602693602693,0.1558178923088311,0.19324857875724377,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Kendall,Lake McHenry Kendall,residential,planned_switch,6,4.805855294205379,0.10437710437710436,0.09796018973567093,0.4707824964625376,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,greenfield,planned_switch,2,72.38779813058025,0.39035928909346634,0.110552693175753,8.002666036398386,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,greenfield,planned_switch,3,20.390929050867676,0.1099603631249201,0.20950952865240532,4.2720939342319255,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,greenfield,planned_switch,4,68.30961232040671,0.3683672164684823,0.21959222622852329,15.000259842245473,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,greenfield,planned_switch,5,4.9949872713753365,0.02693602693602693,0.1558178923088311,0.7783083887351443,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,greenfield,planned_switch,6,19.35557567657943,0.10437710437710436,0.09796018973567093,1.8960758657208583,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,infill,additional_project,2,39.040557321381186,0.26720618608660507,NA,0.09187340138493773,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,infill,additional_project,3,20.84117060028763,0.14264370418281008,NA,0.04904513058381842,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,infill,additional_project,4,73.17792614901565,0.5008533661812475,NA,0.17220822249696288,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,infill,additional_project,5,3.7969338125474654,0.025987441585994944,NA,0.008935252161504592,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,infill,additional_project,6,9.249899743995465,0.06330930196334222,NA,0.021767613227311963,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,infill,planned_switch,2,57.03402464210783,0.39035928909346634,0.110552693175753,6.305265026837283,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,infill,planned_switch,3,16.06592243439657,0.1099603631249201,0.20950952865240532,3.3659638365965296,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,infill,planned_switch,4,53.82084015522851,0.3683672164684823,0.21959222622852329,11.81863810717613,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,infill,planned_switch,5,3.935528286255283,0.02693602693602693,0.1558178923088311,0.6132257226860843,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,infill,planned_switch,6,15.250172109239221,0.10437710437710436,0.09796018973567093,1.493909753322711,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,other,planned_switch,2,21.67538061650582,0.39035928909346634,0.110552693175753,2.3962717027642317,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,other,planned_switch,3,6.105741018734033,0.1099603631249201,0.20950952865240532,1.2792109229086244,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,other,planned_switch,4,20.454232412759012,0.3683672164684823,0.21959222622852329,4.49159043131337,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,other,planned_switch,5,1.4956698929612047,0.02693602693602693,0.1558178923088311,0.23305213031098995,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,other,planned_switch,6,5.795720835224668,0.10437710437710436,0.09796018973567093,0.5677499126735897,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,residential,additional_project,2,17.93461982200459,0.26720618608660507,NA,0.010964795706380056,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,residential,additional_project,3,9.574106954589809,0.14264370418281008,NA,0.00585337898823529,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,residential,additional_project,4,33.61679173894776,0.5008533661812475,NA,0.020552498875344865,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,residential,additional_project,5,1.7442518521644936,0.025987441585994944,NA,0.001066393679334822,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,residential,additional_project,6,4.249258890814092,0.06330930196334222,NA,0.002597894803665146,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,Lake,Lake McHenry Kendall,residential,planned_switch,2,26.20053654599973,0.39035928909346634,0.110552693175753,2.8965398778100115,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,residential,planned_switch,3,7.380432829859078,0.1099603631249201,0.20950952865240532,1.5462710034345135,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,residential,planned_switch,4,24.724449980027913,0.3683672164684823,0.21959222622852329,5.429297013390097,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,residential,planned_switch,5,1.8079199800274948,0.02693602693602693,0.1558178923088311,0.28170628075090826,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Lake,Lake McHenry Kendall,residential,planned_switch,6,7.0056899226065426,0.10437710437710436,0.09796018973567093,0.6862787140478147,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Madison and St. Clair,Madison and St Clair,greenfield,planned_switch,2,144.08389030840658,0.6851614738938683,0.0885885847676824,12.764187930243729,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,greenfield,planned_switch,3,20.58341290120094,0.0978802105562669,0.16018980761422968,3.2972529526876317,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,greenfield,planned_switch,4,18.010486288550823,0.08564518423673353,0.17517606627792423,3.1550061397808244,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,greenfield,planned_switch,5,5.664427581338242,0.02693602693602693,0.12891068376561776,0.7302052326511372,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,greenfield,planned_switch,6,21.949656877685687,0.10437710437710436,0.08447804582949078,1.854264119654729,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,infill,planned_switch,2,107.61816837241437,0.6851614738938683,0.08876493669631481,9.552719902950711,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,infill,planned_switch,3,15.374024053202053,0.0978802105562669,0.16056931405130784,2.468596496430961,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,infill,planned_switch,4,13.452271046551797,0.08564518423673353,0.17554885073323243,2.3615307219741055,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,infill,planned_switch,5,4.230836076656378,0.02693602693602693,0.1291793456545623,0.5465366359541864,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,infill,planned_switch,6,16.394489797043466,0.10437710437710436,0.0846372566902903,1.3875846412587132,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,other,planned_switch,2,42.886570647606746,0.6851614738938683,0.08910816379021462,3.8215435616675526,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,other,planned_switch,3,6.126652949658107,0.0978802105562669,0.16130793308725913,0.9882777240523086,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,other,planned_switch,4,5.360821330950843,0.08564518423673353,0.17627438703010592,0.9449754940912765,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,other,planned_switch,5,1.6860168969989358,0.02693602693602693,0.1297022321355844,0.21868015495907367,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,other,planned_switch,6,6.533315475870876,0.10437710437710436,0.08494712277167246,0.554986351834871,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,residential,planned_switch,2,54.73415236993303,0.6851614738938683,0.09093728020299345,4.9773749507379375,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,residential,planned_switch,3,7.819164624276147,0.0978802105562669,0.16524416139050513,1.292071301112816,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,residential,planned_switch,4,6.8417690462416285,0.08564518423673353,0.18014089515916826,1.2324824004622559,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,residential,planned_switch,5,2.1517856136573887,0.02693602693602693,0.13248878442547116,0.28508746029768395,0,Rest of Illinois county_prices
+working_reference,Madison and St. Clair,Madison and St Clair,residential,planned_switch,6,8.338169252922382,0.10437710437710436,0.08659845259176226,0.7220725547512886,0,Rest of Illinois county_prices
+working_reference,McHenry,Lake McHenry Kendall,greenfield,planned_switch,2,115.3932035083456,0.39035928909346634,0.110552693175753,12.757029422025356,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,greenfield,planned_switch,3,32.50512774882974,0.1099603631249201,0.20950952865240532,6.81013399344354,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,greenfield,planned_switch,4,108.89217795857964,0.3683672164684823,0.21959222622852329,23.911875776797036,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,greenfield,planned_switch,5,7.96249640979085,0.02693602693602693,0.1558178923088311,1.240699408090245,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,greenfield,planned_switch,6,30.854673587939544,0.10437710437710436,0.09796018973567093,3.022529678906752,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,infill,additional_project,2,54.319049690836145,0.26720618608660507,NA,0.12782798703443338,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,infill,additional_project,3,28.997346839416643,0.14264370418281008,NA,0.06823890507876926,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,infill,additional_project,4,101.81605180579147,0.5008533661812475,NA,0.23960177919540418,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,infill,additional_project,5,5.282860967858875,0.025987441585994944,NA,0.012432056288681796,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,infill,additional_project,6,12.86984096290474,0.06330930196334222,NA,0.030286352082830096,0,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,infill,planned_switch,2,79.35424674140961,0.39035928909346634,0.110552693175753,8.772825692196054,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,infill,planned_switch,3,22.353308941242144,0.1099603631249201,0.20950952865240532,4.683231220101239,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,infill,planned_switch,4,74.88358495316118,0.3683672164684823,0.21959222622852329,16.44385312783741,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,infill,planned_switch,5,5.47569428328102,0.02693602693602693,0.1558178923088311,0.8532111421483641,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,infill,planned_switch,6,21.218315347713954,0.10437710437710436,0.09796018973567093,2.0785501973333576,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,other,planned_switch,2,31.5539036188428,0.39035928909346634,0.110552693175753,3.4883690252712105,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,other,planned_switch,3,8.888423554603605,0.1099603631249201,0.20950952865240532,1.8622094293879383,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,other,planned_switch,4,29.77621890792208,0.3683672164684823,0.21959222622852329,6.5386261986584575,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,other,planned_switch,5,2.1773192583370067,0.02693602693602693,0.1558178923088311,0.33926529771749975,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,other,planned_switch,6,8.4371121260559,0.10437710437710436,0.09796018973567093,0.826501104689566,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,residential,additional_project,2,21.766971367429463,0.26720618608660507,NA,0.013307803374658408,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,residential,additional_project,3,11.61994589333706,0.14264370418281008,NA,0.007104155767121798,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,residential,additional_project,4,40.800181465164044,0.5008533661812475,NA,0.024944250783608474,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,residential,additional_project,5,2.1169715611739512,0.025987441585994944,NA,0.0012942655553818347,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,residential,additional_project,6,5.157259954608128,0.06330930196334222,NA,0.003153024840682266,1,"Similarity percentile 50, Lake McHenry Kendall"
+working_reference,McHenry,Lake McHenry Kendall,residential,planned_switch,2,31.799186961763045,0.39035928909346634,0.110552693175753,3.5154857594221953,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,residential,planned_switch,3,8.95751745401776,0.1099603631249201,0.20950952865240532,1.8766852596869545,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,residential,planned_switch,4,30.007683470959492,0.3683672164684823,0.21959222622852329,6.589454017348856,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,residential,planned_switch,5,2.1942445856353574,0.02693602693602693,0.1558178923088311,0.3419025665437659,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,McHenry,Lake McHenry Kendall,residential,planned_switch,6,8.50269776933701,0.10437710437710436,0.09796018973567093,0.8329258867493194,0,Matched suburban economics; Kane/Will weighted proxy
+working_reference,Rest of Illinois,Rest of Illinois,greenfield,planned_switch,2,520.3206793768461,0.611889760404612,0.06724298780592831,34.9879170985096,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,greenfield,planned_switch,3,76.27190681628467,0.0896946837540897,0.11128932824796305,8.488249273775555,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,greenfield,planned_switch,4,142.09560721937964,0.16710242452816712,0.12465091841801035,17.712347943060536,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,greenfield,planned_switch,5,22.905060260853027,0.02693602693602693,0.09036892899970247,2.0699057644469336,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,greenfield,planned_switch,6,88.75710851080548,0.10437710437710436,0.060678604834506114,5.385657513580545,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,infill,planned_switch,2,344.03498531051906,0.611889760404612,0.07006638975931555,24.105289371607228,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,infill,planned_switch,3,50.430831180056,0.0896946837540897,0.11759699259595775,5.930514080889041,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,infill,planned_switch,4,93.95332932174817,0.16710242452816712,0.1306108119387108,12.271320627058612,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,infill,planned_switch,5,15.144779715110793,0.02693602693602693,0.0942799091237715,1.4278484552401836,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,infill,planned_switch,6,58.68602139605433,0.10437710437710436,0.06279356178681632,3.685104310555562,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,other,planned_switch,2,155.71562098704806,0.611889760404612,0.06891498839578741,10.731140213365247,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,other,planned_switch,3,22.825783799306244,0.0896946837540897,0.11499901606699112,2.624942677878084,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,other,planned_switch,4,42.52474790007739,0.16710242452816712,0.12819513305299282,5.451465715095398,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,other,planned_switch,5,6.854764424385476,0.02693602693602693,0.09275117242373074,0.6357874370502327,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,other,planned_switch,6,26.562212144493724,0.10437710437710436,0.06199702719473676,1.6467781886745443,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,residential,planned_switch,2,251.65565202530425,0.611889760404612,0.07083377541791432,17.825719938209197,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,residential,planned_switch,3,36.8892823249944,0.0896946837540897,0.11919808307689385,4.397131739221674,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,residential,planned_switch,4,68.72523830409915,0.16710242452816712,0.13229267468995054,9.091845593953517,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,residential,planned_switch,5,11.078144888508456,0.02693602693602693,0.0956282987868365,1.059384149402152,0,Rest of Illinois county_prices
+working_reference,Rest of Illinois,Rest of Illinois,residential,planned_switch,6,42.92781144297027,0.10437710437710436,0.0636533324786457,2.7324982543599976,0,Rest of Illinois county_prices
+working_reference,Suburban Cook,Suburban Cook,greenfield,planned_switch,2,32.7736165458986,0.2614494459154653,0.02426931522462529,0.7953932310034082,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,greenfield,planned_switch,3,32.7736165458986,0.2614494459154653,0.07619436175173057,2.4971647950107,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,greenfield,planned_switch,4,43.34575091554332,0.34578797685593804,0.11513814664705947,4.990749425440739,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,greenfield,planned_switch,5,3.376526635886527,0.02693602693602693,0.12360418684169609,0.41735282917808186,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,greenfield,planned_switch,6,13.084040714060293,0.10437710437710436,0.10892971717099252,1.4252408544363389,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,infill,additional_project,2,17.429660164824266,0.07855036508787396,NA,0.4106067913031182,0,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,infill,additional_project,3,54.72102609886689,0.24661161132239504,NA,1.28911434478886,0,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,infill,additional_project,4,109.36359911372102,0.4928696576106359,NA,2.5763804969687025,0,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,infill,additional_project,5,9.145561840179589,0.04121636421401095,NA,0.21545054615803777,0,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,infill,additional_project,6,31.231676078649844,0.14075200176508432,NA,0.7357537772052175,0,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,infill,planned_switch,2,58.013415819140924,0.2614494459154653,0.02426931522462529,1.4079458757719945,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,infill,planned_switch,3,58.013415819140924,0.2614494459154653,0.07619436175173057,4.420295191377193,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,infill,planned_switch,4,76.72742092208962,0.34578797685593804,0.11513814664705947,8.834253041978213,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,infill,planned_switch,5,5.976876048383611,0.02693602693602693,0.12360418684169609,0.7387669038140661,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,infill,planned_switch,6,23.16039468748649,0.10437710437710436,0.10892971717099252,2.522855242876461,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,other,planned_switch,2,16.967501033159742,0.2614494459154653,0.02426931522462529,0.41178963114790906,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,other,planned_switch,3,16.967501033159742,0.2614494459154653,0.07619436175173057,1.2928279117434356,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,other,planned_switch,4,22.440888463211273,0.34578797685593804,0.11513814664705947,2.5838023067675246,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,other,planned_switch,5,1.7480896288226588,0.02693602693602693,0.12360418684169609,0.2160711970970271,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,other,planned_switch,6,6.7738473116878035,0.10437710437710436,0.10892971717099252,0.7378732718216404,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,residential,additional_project,2,13.906999324073771,0.07855036508787396,NA,0.29849052126085845,1,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,residential,additional_project,3,43.661509505813015,0.24661161132239504,NA,0.9371214039585094,1,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,residential,additional_project,4,87.2604218653811,0.4928696576106359,NA,1.8728992646855362,1,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,residential,additional_project,5,7.297177404889167,0.04121636421401095,NA,0.15662172957381612,1,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,residential,additional_project,6,24.919527633248816,0.14075200176508432,NA,0.534856054817433,1,"Similarity percentile 50, Suburban Cook"
+working_reference,Suburban Cook,Suburban Cook,residential,planned_switch,2,46.28848336425027,0.2614494459154653,0.02426931522462529,1.1233897940368136,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,residential,planned_switch,3,46.28848336425027,0.2614494459154653,0.07619436175173057,3.526921446394647,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,residential,planned_switch,4,61.220252191427775,0.34578797685593804,0.11513814664705947,7.048786374586575,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,residential,planned_switch,5,4.768906013021032,0.02693602693602693,0.12360418684169609,0.5894567498639396,0,Matched suburban economics; Suburban Cook
+working_reference,Suburban Cook,Suburban Cook,residential,planned_switch,6,18.4795108004565,0.10437710437710436,0.10892971717099252,2.012967884952028,0,Matched suburban economics; Suburban Cook
+working_reference,Will,Kane and Will,greenfield,planned_switch,2,537.1629588755832,0.6436020120230647,0.12340768968995358,66.29003974185527,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,greenfield,planned_switch,3,44.029750727506816,0.05275426328057907,0.23274424064792484,10.24767089899099,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,greenfield,planned_switch,4,143.83051904318896,0.17233059338322498,0.23084273541387304,33.202230451926894,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,greenfield,planned_switch,5,22.481340423140427,0.02693602693602693,0.1405212367964185,3.1591057611010114,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,greenfield,planned_switch,6,87.11519413966916,0.10437710437710436,0.08043367140038574,7.006994899410958,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,infill,additional_project,2,102.60915132751401,0.5528498712204307,NA,0.4950596371209136,0,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,infill,additional_project,3,15.862184094682512,0.08546417469168296,NA,0.07653047511126808,0,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,infill,additional_project,4,51.393130885418486,0.27690206403646245,NA,0.24795707202989603,0,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,infill,additional_project,5,4.889922563974057,0.02634651027511264,NA,0.023592469665239698,0,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,infill,additional_project,6,10.84600043663597,0.05843737977631128,NA,0.052328831989223334,0,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,infill,planned_switch,2,119.45278399103773,0.6436020120230647,0.12340768968995358,14.74139209936704,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,infill,planned_switch,3,9.791211802544076,0.05275426328057907,0.23274424064792484,2.2788481560061205,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,infill,planned_switch,4,31.984625221643984,0.17233059338322498,0.23084273541387304,7.383418377351853,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,infill,planned_switch,5,4.999337085743434,0.02693602693602693,0.1405212367964185,0.70251303045087,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,infill,planned_switch,6,19.372431207255808,0.10437710437710436,0.08043367140038574,1.5581957659509915,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,other,planned_switch,2,44.62585175510532,0.6436020120230647,0.12340768968995358,5.5071732655439085,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,other,planned_switch,3,3.657856701238141,0.05275426328057907,0.23274424064792484,0.8513450803285945,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,other,planned_switch,4,11.948998557377928,0.17233059338322498,0.23084273541387304,2.7583395124415437,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,other,planned_switch,5,1.8676808376347713,0.02693602693602693,0.1405212367964185,0.26244882124540897,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,other,planned_switch,6,7.237263245834739,0.10437710437710436,0.08043367140038574,0.5821196537535605,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,residential,additional_project,2,20.908928214682376,0.5528498712204307,NA,0.041097175633745764,1,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,residential,additional_project,3,3.232277669904675,0.08546417469168296,NA,0.006353146451754885,1,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,residential,additional_project,4,10.472509230498334,0.27690206403646245,NA,0.02058405609090909,1,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,residential,additional_project,5,0.9964319804102435,0.02634651027511264,NA,0.0019585193313373743,1,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,residential,additional_project,6,2.210117144641328,0.05843737977631128,NA,0.004344056832176422,1,"Similarity percentile 50, Kane and Will"
+working_reference,Will,Kane and Will,residential,planned_switch,2,24.341198160196107,0.6436020120230647,0.12340768968995358,3.00389102923515,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,residential,planned_switch,3,1.9951801770652549,0.05275426328057907,0.23274424064792484,0.464366695266845,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,residential,planned_switch,4,6.517588578413166,0.17233059338322498,0.23084273541387304,1.5045379757431114,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,residential,planned_switch,5,1.0187276562999852,0.02693602693602693,0.1405212367964185,0.14315287022199066,0,Matched suburban economics; Will
+working_reference,Will,Kane and Will,residential,planned_switch,6,3.947569668162443,0.10437710437710436,0.08043367140038574,0.31751752151910767,0,Matched suburban economics; Will

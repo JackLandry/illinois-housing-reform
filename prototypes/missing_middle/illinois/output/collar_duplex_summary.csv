@@ -1,0 +1,7 @@
+county,market,screened_sales,duplex_labeled_sales,distinct_developments,median_price_duplex_labeled,median_price_other
+DuPage,new construction,1725,0,0,,575201
+DuPage,resale,65367,94,5,253750,353000
+Kane,new construction,4217,0,0,,427490
+Kane,resale,35999,32,22,274000,305000
+Will,new construction,5791,0,0,,496022
+Will,resale,49562,0,0,,296720

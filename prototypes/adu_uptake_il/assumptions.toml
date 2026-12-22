@@ -1,0 +1,92 @@
+# Deprecated three-design inputs. Current Illinois estimates use adu_uptake_benchmarks/fit_challenge.R.
+# Judgment parameters for the Illinois ADU uptake scenarios. Measured inputs come from the California calibration
+# (prototypes/adu_uptake_ca/output), the Chicago analysis (chicago-adus/processed_20261018) and docs/adu_lit_review.md
+# section 4A; the values below are choices.
+
+[model]
+# Clipping affects geographic allocation only. Normalize over Illinois homes after clipping.
+clip_to_california_range = true
+
+# Full-design annual permit events per 10,000 homes. Frozen inputs from
+# ../adu_uptake_benchmarks/README.md, four-year source rates x10.
+# The prior rounded median and California rates remain available for comparison.
+[uptake]
+calibration = "../adu_uptake_benchmarks/output/market_calibration.json"
+chicago_events = 28
+chicago_site_years = 60436
+# Freeze the former clipped median-county projection so new tract weights cannot move it.
+california_per_10000 = 9.361524092369814
+
+[uptake.cities]
+Minneapolis = 0.96
+Raleigh = 4.46
+Portland = 7.51
+Durham = 7.96
+
+# Scenarios are law designs, not discounts on one curve.
+[scenarios.restrictive]
+# Local-option or restrictive rules: Chicago pilot 0.0136%, Evanston and Oak Park about 0.02%, early Seattle about 0.02%.
+# Flat in home value because those places show no clear value gradient at this scale.
+flat_rate_pct = 0.02
+ramp = "flat"
+
+[scenarios.mid]
+# California's 2021 regime, after the 2020 reforms (AB 68, SB 13, AB 881) but before the 2023 fee relief.
+ca_year = 2021
+ramp = "ca_path"
+
+[scenarios.full]
+# California's 2025 regime: statewide by-right approval, fee caps, shot clocks, no owner-occupancy rule.
+ca_year = 2025
+ramp = "ca_path"
+
+[ramp]
+# "flat": half the mature rate in year 1, then the full rate (Chicago's pilot never ramped).
+# "ca_path": California's year effects 2018 to the regime year, relative to that year (tract model), then flat.
+year1 = 0.05          # model year 1 for the CA-shaped ramps (CA 2016 was about 5% of 2023; lit review, unverified)
+flat_year1 = 0.50
+horizon_years = 10
+
+[completion]
+# Equal city weight on observed finalizations in the issue year through year +4.
+# Regenerate the counts with calibrate_completions.R. Leave later/unknown outcomes unallocated.
+cohorts = "completion_cohorts.json"
+
+[legal_places]
+# Places where ADUs are already legal, from CMAP's May 2023 list (docs/adu_lit_review.md; list is partial and dated).
+# Value is the 5-digit Census place FIPS (state 17).
+chicago = "14000"
+
+[legal_places.others]
+Antioch = "01595"
+"Bull Valley" = "09531"
+Evanston = "24582"
+Homewood = "35879"
+"Lake Bluff" = "40910"
+Northbrook = "53481"
+"Oak Park" = "54885"
+"Park Forest" = "57732"
+"South Elgin" = "70720"
+Wilmette = "82075"
+Woodstock = "83349"
+
+[baseline]
+# Observed annual ADU rate where ADUs are already legal, as % of single-family homes. No baseline is assumed elsewhere
+# (informal and pre-existing units are not measured).
+# Chicago April 2026 expansion splits 111,293 eligible sites (of 275,167 total assessor SF sites) by restriction tier:
+# - Unrestricted (52,086 sites = 18.93%): Zones 1, 6, 7 and citywide RT/RM and B/C -> North+Northwest pilot rate (0.444/1,000/yr).
+# - Restricted (59,207 sites = 21.52%): RS1-RS3 in Zones 2-5, 8-10 (owner-occupancy, caps, adjustments) -> Owner+Cap pilot rate (0.021/1,000/yr).
+chicago_unrestricted_share = 0.1893
+chicago_unrestricted_pct = 0.0444
+chicago_restricted_share = 0.2152
+chicago_restricted_pct = 0.0021
+# Most CMAP-list suburbs heavily restrict ADUs (owner-occupancy, family-only, conversion-only, or special use),
+# so very few are built at baseline; modeled at Chicago's restricted pilot rate rather than as broadly legalized.
+others_pct = 0.0021
+
+[baseline.place_pct]
+# Suburbs with verified or reported broader local ADU activity:
+# Evanston: citywide R1-R6, no owner-occupancy or lot-size minimum (28 SF ADUs in 2021-25 = 0.439/1,000 ACS SF homes/yr).
+# Oak Park: detached/attached/internal ADUs (17 reported since 2017 across ~10,673 SF homes; rough cumulative count).
+Evanston = 0.0439
+"Oak Park" = 0.018

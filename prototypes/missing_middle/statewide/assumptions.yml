@@ -1,0 +1,92 @@
+# Working, conditional Illinois Missing Middle scenario.
+# Source status is explicit: observed counts are not proof of zoning eligibility or causality.
+
+baseline:
+  start_year: 2027
+  years: 5
+  gross_permits: 95947
+  completions: 92763
+  net_finished: 85118.33333333333  # ACS B25001 (5,503,532 - 5,452,461) * 5 / 3
+  one_unit_permits: 51403
+  source: docs/MODEL_AND_ASSUMPTIONS.md, section 4
+
+historical_opportunities:
+  one_unit_permits: 51404
+  source: prototypes/missing_middle/illinois/places.csv
+  source_status: observed Census BPS place totals, including estimates and attached townhouses
+  scale_to_baseline: true
+
+scenario:
+  eligibility_share: 0.75
+  eligibility_sensitivity: [0.50, 0.75, 1.00]
+  # Shared statewide in Option B, including Chicago.
+  suburban_uptake: 0.50
+  suburban_uptake_sensitivity: [0.25, 0.50, 0.75]
+  coverage_case: average
+  coverage_cases: [matched, average, available]
+  construction_cost_per_incremental_sqft: 104
+  construction_cost_sensitivity: [79, 104, 154]
+  compact_price_discount: 0.00
+  price_discount_sensitivity: [0.00, 0.10, 0.20]
+  suburban_building_form: separate lots
+  building_forms: [separate lots, stacked]
+  five_six_project_share: 0.1313131313131313
+  five_six_project_share_sensitivity: [0.00, 0.0656565656565657, 0.1313131313131313]
+  five_six_split:
+    five: 0.20512820512820512
+    six: 0.7948717948717948
+  chicago_size_transfer: 1.00
+  chicago_size_transfer_sensitivity: [0.00, 0.50, 1.00]
+  chicago_activity_transfer: 0.50
+  chicago_activity_transfer_sensitivity: [0.00, 0.50, 1.00]
+  suburban_activity_transfer: 0.50
+  suburban_activity_transfer_sensitivity: [0.00, 0.50, 1.00]
+  subdivision_response: 1
+  subdivision_cases: [0, 0.5, 1]
+  similarity_percentile: 50
+  similarity_cases: [0, 50, 90, 95]
+  rest_method: county_prices
+  rest_cases: [county_prices, no_response, flat_one_percent, donor_prices, exclude_above_grid]
+  minimum_county_filings: 20
+  additional_project_demolition_share: 1.00
+  additional_project_demolition_sensitivity: [0.50, 1.00]
+  new_project_size: switching mix
+  new_project_size_sensitivity: [two homes, regional mix, switching mix]
+  timing_case: standard_multi
+  timing_cases: [standard_multi, small_building, duplex_townhouse]
+  demolition_timing: permit_year
+  demolition_timing_cases: [permit_year, completion_year]
+
+response:
+  schedule_source: prototypes/tod_il/assumptions.yml
+  schedule_case: upzonings
+  schedule_status: estimated from two published upzoning series; one series' fifth year is assumed
+  # Builder switching starts at the configured uptake share and rises proportionally.
+  # At the 50% central starting share, this is 50%, 60%, 70%, 80%, 90%.
+  builder_switch_multipliers: [1.0, 1.2, 1.4, 1.6, 1.8]
+
+references:
+  site_categories: prototypes/missing_middle/illinois/places.csv
+  county_site_revisions: prototypes/missing_middle/illinois/collar_update.csv
+  chicago_size_effect: prototypes/missing_middle/anchor_sizes.csv
+  chicago_activity: prototypes/missing_middle/frequency_estimates.csv
+  chicago_project_mix: prototypes/missing_middle/frequency_mix.csv
+  regional_project_mix: prototypes/missing_middle/local_validation.csv
+  suburban_feasibility: prototypes/missing_middle/suburban_choices.csv
+  suburban_coverage: prototypes/missing_middle/suburban_inputs.csv
+  suburban_activity: prototypes/missing_middle/local_scenarios.csv
+  attached_home_value_check: prototypes/missing_middle/illinois/output/acs_attached_detached_gap.csv
+  county_new_home_values: prototypes/new_construction_values_il/output/by_county.csv
+  completion_rates: prototypes/completion_timing/output/completion_rates.csv
+
+status:
+  zoning_eligibility: assumed; no statewide measure in the available inputs
+  builder_uptake: assumed; share of chosen alternatives, statewide in Option B
+  # The following transfer and compact-price settings describe comparison workflows.
+  chicago_transfer: estimated local associations transferred without a causal design
+  suburban_feasibility: estimated from a selected matched-lot sample
+  rest_of_state_response: assumed transfer of Kane and Will economics adjusted by local home prices
+  price_discount: assumed sensitivity; no verified duplex-side sale-price comparison
+  county_values: observed broad residence prices used as relative revenue proxies
+  demolitions: assumed for incremental replacement projects; existing baseline demolitions cancel
+  outcome: net permits and net homes completed by the end of 2031, relative to current-law baseline

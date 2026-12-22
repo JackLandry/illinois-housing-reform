@@ -1,0 +1,22 @@
+metric,category,n,notes
+Parcel polygons returned,All,391,Current parcel layer; legal-description match.
+Footprint polygons in parcel bounding rectangle,All,199,Bounding rectangle used to limit the county footprint query.
+Residential footprint polygons in bounding rectangle,All,198,County cartographic class; not independently verified as a dwelling.
+Residential footprints with positive parcel overlap,All,194,Intersections with positive area greater than one square foot.
+Residential parcels with a material footprint candidate,All,305,Largest material residential overlap selected per parcel as a review candidate.
+Parcels without a material residential footprint candidate,All,86,Not proof of a missing building; could reflect incomplete coverage or common land.
+Residential parcels with multiple intersecting footprints,All,8,Smaller structures may be garages or other outbuildings.
+Residential footprints with FirstYear populated,All,194,FirstYear meaning is not documented in the service metadata.
+Residential footprints with FirstYear missing,All,0,Year coverage is unresolved.
+Residential footprints with LastYear populated,All,0,LastYear meaning is not documented in the service metadata.
+Parcel use code,0030,16,Kane County current parcel-layer attribute.
+Parcel use code,0040,374,Kane County current parcel-layer attribute.
+Parcel use code,0060,1,Kane County current parcel-layer attribute.
+Residential footprint material parcel links,Material overlap with one parcel,114,Screening relation only; not a verified duplex or townhouse classification.
+Residential footprint material parcel links,Material overlap with three or more parcels,31,Screening relation only; not a verified duplex or townhouse classification.
+Residential footprint material parcel links,Material overlap with two parcels,49,Screening relation only; not a verified duplex or townhouse classification.
+Residential footprint FirstYear field,2019,6,Field meaning is unverified; not used as construction year.
+Residential footprint FirstYear field,2020,39,Field meaning is unverified; not used as construction year.
+Residential footprint FirstYear field,2021,40,Field meaning is unverified; not used as construction year.
+Residential footprint FirstYear field,2022,55,Field meaning is unverified; not used as construction year.
+Residential footprint FirstYear field,2023,54,Field meaning is unverified; not used as construction year.

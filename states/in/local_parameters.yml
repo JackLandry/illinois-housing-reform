@@ -1,0 +1,21 @@
+# Indiana-specific replacements for selected Illinois-derived inputs.
+# Values not listed here continue to use the shared Illinois defaults.
+borrowed:
+  fees:
+    # Use county ACS new-build medians only where Indiana data are available; other states must opt in after local review.
+    use_county_new_build_values: true
+    # Indianapolis metro 2024 average from Berkadia's 2025 forecast; 2024 is a
+    # projected figure in the report, not an observed statewide rate.
+    cap_rate: 0.056
+    # Indiana Constitution Article 10, Section 1 caps tax liability on other
+    # residential property at 2% of gross assessed value. This is a conservative
+    # upper-bound assumption, not a measured effective apartment tax rate.
+    property_tax_rate: 0.02
+    tax_load_tests: [0.01]
+    # Single: $393,500 / $218,200. Apartment ratio:
+    # ($1,457 / $1,062) x (1 - 5% vacancy) x (1 - 24% expenses) / (5.6% cap + 2% tax).
+    # ACS 2020-24. Vacancy and operating expenses remain borrowed assumptions.
+    value_ratio: {single: 1.803, multi: 13.033}
+    # County 25th and 75th percentiles; descriptive spreads, not confidence intervals.
+    value_ratio_low: {single: 1.46, multi: 10.545}
+    value_ratio_high: {single: 1.92, multi: 13.49}

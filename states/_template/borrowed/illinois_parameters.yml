@@ -1,0 +1,37 @@
+# BORROWED-FROM-ILLINOIS: every number here was measured or chosen for the Illinois model and is reused for other
+# states until a local value exists. Each carries its origin so a reader can judge whether it travels.
+# "observed" = measured from data; "estimated" = fitted; "assumed" = a modeling choice.
+timing:
+  # Census Midwest build times and Chicago share ever built (prototypes/completion_timing/output/completion_rates.csv).
+  # Build times are regional (Midwest); the share ever built is Chicago-only, so it is the weaker transfer. Estimated.
+  one:   {months: 9.1,  ever_completed: 0.9772423025435074}
+  multi: {months: 17.2, ever_completed: 0.965860891754888}
+  # Mayer and Somerville (2000): pace rises evenly to full over six quarters. Assumed from the literature, national.
+  fee_ramp: [0.4167, 0.9583, 1, 1, 1]
+adu:
+  # Mean share of a permit cohort finished k years later in Austin, Minneapolis, Portland and Seattle
+  # (prototypes/adu_uptake_il/completion_cohorts.json, mean of finals_by_lag / permits). Observed there, borrowed here.
+  completion_by_lag: [0.20934548, 0.48914787, 0.15917845, 0.05797640, 0.03136565]
+  donor_panel: states/_template/borrowed/adu_donor_panel.csv   # Bend, Chicago, Durham, Minneapolis, Portland, Raleigh tract permits
+  pooled_donors: prototypes/adu_uptake_benchmarks/pooled_donors.tsv.gz   # 299 more markets; the same file the Illinois model uses
+  california_weight_cap: 0.5   # California rows jointly carry at most half the weight (modeling choice)
+  features: [log_value, owner_share, share_sf_detached, share_ba_plus, median_yr_built, share_no_vehicle]
+fees:
+  fee_per_unit: 50000          # Challenge convention
+  cut_share: 0.5               # Challenge convention
+  demand_elasticity: 0.8       # price feedback; assumed (Illinois fee model)
+  cap_rate: 0.0575             # Northmarq Chicago 4Q 2024; assumed statewide proxy. Tested 5% and 7%.
+  property_tax_rate: 0.022     # Illinois apartment tax load; Indiana can override locally.
+  cap_tests: [0.05, 0.07]
+  # New-construction value divided by the ACS county median (single) or by 12 x ACS county median gross rent (multi).
+  # Estimated as the median across 98 Illinois counties of fees_il/output/by_county.csv values over ACS 2020-24 values
+  # (single: IQR 1.43-1.84; multi: IQR 9.67-11.47). Illinois sale values come from MyDec transactions, so this ratio
+  # carries Illinois price-formation; a state with its own new-construction sales data should replace it.
+  value_ratio: {single: 1.653, multi: 10.479}
+  value_ratio_low:  {single: 1.431, multi: 9.666}
+  value_ratio_high: {single: 1.838, multi: 11.474}
+  # Existing homes torn down per extra home, "Other Illinois" (prototypes/fees_il/output/demolition_rates.csv), derived
+  # from Chicago demolition rates plus an open-land share. Estimated; Chicago-based.
+  demolition: {single: 0.141, multi: 0.0447}
+  # Illinois elasticities for comparison and fallback (fees_il/assumptions.yml, "Other" region). Estimated from Baum-Snow and Han.
+  elasticity_other_il: {linear: 2.3925669301338734, quadratic: 2.332372418670617, weak: 1.2785176}

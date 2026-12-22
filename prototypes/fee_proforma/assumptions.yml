@@ -1,0 +1,33 @@
+# Assumptions for the development-fee pro forma. Every number lives here, not in the code.
+# Treat all of them as sensitivity candidates.
+
+fees:
+  # Challenge spec, "Shared Modeling Assumptions": development fees total $50,000 per unit across all major categories.
+  total_per_unit: 50000
+  # Challenge scenario 5: reduce total fees by 50% across all major fee categories.
+  cut_share: 0.50
+
+for_sale:
+  # Same cost structure as prototypes/cost_gap_il/assumptions.yml, so the baseline reproduces that model.
+  # Assumption: the $50,000 of fees is already inside that model's hard cost plus land allowance
+  # (NAHB's "construction cost" includes permits and impact fees). The pro forma carves it out as its own line.
+  soft_cost_share_of_price: 0.108   # NAHB 2024: overhead 5.7 + commission 2.8 + financing 1.5 + marketing 0.8
+  profit_share_of_price: 0.110      # NAHB 2024 builder profit; treated as the normal margin
+
+rental:
+  # PLACEHOLDERS for an illustrative new apartment unit in a small elevator or walk-up building.
+  # Not yet sourced from Illinois data. See docs/DEFERRED.md ("Extend the fee model beyond single-family homes").
+  unit_sqft: 850
+  hard_cost_per_sqft: 200
+  land_per_unit: 30000
+  soft_cost_share_of_hard_and_fees: 0.18   # design, financing carry, contingency, developer overhead
+  vacancy: 0.05
+  opex_share_of_income: 0.38               # operating expenses incl. taxes, as a share of effective gross income
+  required_yield_on_cost: 0.065            # NOI / total development cost needed to attract capital
+  reference_rent_per_month: 2500           # rent used to show yield on cost; replace with local rents
+
+sensitivity:
+  cut_share: [0.25, 0.50, 0.75]
+  cost_factor: [0.90, 1.00, 1.10]          # scales the non-fee hard cost plus land
+  rental_hard_cost_per_sqft: [150, 200, 250]
+  rental_required_yield: [0.055, 0.065, 0.075]

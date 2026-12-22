@@ -1,0 +1,8 @@
+PASS: snapshot row counts, unique permit numbers, hash and revision-parent coverage
+PASS: application keys, candidate-pair uniqueness, exact-address and subsequent-date rules
+PASS: ambiguity flags, completion flags, year totals and milestone reconciliation
+PASS: fixed follow-up denominators and legacy source coverage
+PASS: one counted property, application quantity selection, source fields and unit totals
+PASS: inclusion without completion evidence; ADU removal scopes excluded while coach-house conversion retained
+Primary estimate: 448 ADUs assumed constructed at 378 properties
+Results: 430 application records; 380 permit families; 78 application records / 68 families with completion evidence

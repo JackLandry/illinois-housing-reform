@@ -1,0 +1,13 @@
+{
+  "dataset": "ydr8-5enu",
+  "retrieved_at": "2026-10-28T12:23:27.304142-05:00",
+  "incomplete_source": "processed_20261028/incomplete_linked_permits.csv",
+  "root_permits": 313,
+  "root_permits_found": 313,
+  "missing_root_permits": [],
+  "addresses": 311,
+  "address_records": 1176,
+  "reference_records": 131,
+  "total_records": 1177,
+  "sha256": "b7ec01eca8691e2c846e60b2c7fdaef524430414326b260f07fc6c56a9364507"
+}

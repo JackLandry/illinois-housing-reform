@@ -1,0 +1,21 @@
+{
+  "method": "PIN10 groups condominium units; explicit assessor tieback links merge prorated property PIN10s. Site ID is smallest PIN10 in each connected component. No merges based only on addresses or proximity.",
+  "years": [
+    {
+      "year": 2021,
+      "tax_pin10s": 605526,
+      "property_sites": 600137,
+      "tieback_edges_collapsed": 5389,
+      "tiebacks_to_missing_city_pin10": 9,
+      "sites_with_multiple_pin10s": 5145
+    },
+    {
+      "year": 2026,
+      "tax_pin10s": 604843,
+      "property_sites": 599241,
+      "tieback_edges_collapsed": 5602,
+      "tiebacks_to_missing_city_pin10": 5,
+      "sites_with_multiple_pin10s": 5325
+    }
+  ]
+}
