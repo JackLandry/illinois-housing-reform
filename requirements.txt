@@ -1,5 +1,5 @@
 # Pinned for reproducibility (Python 3.14). All permissively licensed (BSD/MIT/Apache).
-pandas==3.0.6
+pandas==3.1.2
 numpy==2.5.4
 openpyxl==3.1.5
 matplotlib==3.11.2
