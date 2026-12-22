@@ -47,7 +47,7 @@ jobs:
           sudo apt-get install -y libgdal-dev libgeos-dev libproj-dev libudunits2-dev
 
       - name: Cache R packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ${{ env.R_LIBS_USER }}
           key: r-${{ runner.os }}-4.5.2-${{ hashFiles('scripts/r-snapshot-date.txt', 'scripts/r-packages.csv') }}
