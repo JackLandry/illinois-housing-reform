@@ -1,0 +1,22 @@
+[
+  {
+    "city": "Austin",
+    "permits": 1402,
+    "finals_by_lag": [199, 863, 218, 45, 9]
+  },
+  {
+    "city": "Minneapolis",
+    "permits": 140,
+    "finals_by_lag": [43, 43, 20, 14, 9]
+  },
+  {
+    "city": "Portland",
+    "permits": 846,
+    "finals_by_lag": [219, 473, 102, 16, 10]
+  },
+  {
+    "city": "Seattle",
+    "permits": 1607,
+    "finals_by_lag": [208, 763, 350, 130, 69]
+  }
+]

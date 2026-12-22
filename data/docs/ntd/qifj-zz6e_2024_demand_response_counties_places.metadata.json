@@ -1,0 +1,1098 @@
+{
+  "id" : "qifj-zz6e",
+  "name" : "2024 NTD Annual Data - Demand Response Geographic Area Coverage (Counties and Places)",
+  "assetType" : "dataset",
+  "attribution" : "Federal Transit Administration",
+  "attributionLink" : "https://www.transit.dot.gov/ntd/ntd-data",
+  "averageRating" : 0,
+  "category" : "Public Transit",
+  "createdAt" : 1757344910,
+  "description" : "This dataset details places and counties served by Demand Response (DR) modes for each applicable agency and type of service (TOS) reported to the National Transit Database for the 2024 report year.\n\nNTD Data Tables organize and summarize data from the 2024 National Transit Database in a manner that is more useful for quick reference and summary analysis.\n\nThis data is a part of new reporting requirements as of 2023. Other datasets describing aspects of Demand Response Geographical Area Coverage can be found at the following links:\nPassenger Eligibility and Requirements: https://data.transportation.gov/Public-Transit/2024-NTD-Annual-Data-Demand-Response-Geographic-Ar/i3pw-uwab/about_data\nService Schedules: https://data.transportation.gov/Public-Transit/2024-NTD-Annual-Data-Demand-Response-Geographic-Ar/uk25-sge7/about_data\n\nIf you have any other questions about this table, please contact the NTD Help Desk at NTDHelp@dot.gov.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "domainCName" : "data.transportation.gov",
+  "downloadCount" : 2360,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "USGOV_WORKS",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41608076,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1757345628,
+  "publicationGroup" : 20085365,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1762181656,
+  "rowsUpdatedBy" : "wjqh-6sh7",
+  "tableId" : 20085365,
+  "totalTimesRated" : 0,
+  "viewCount" : 37792,
+  "viewLastModified" : 1788397708,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1778621547,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 7467398,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1778621396,
+    "targetAudience" : "public",
+    "workflowId" : 568,
+    "reviewer" : {
+      "id" : "ua8u-nz9s",
+      "displayName" : "Adam Zuiderveld"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1778621547,
+      "failureCount" : 0,
+      "startedAt" : 1778621547,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "rqx6-65ta",
+      "displayName" : "Tracey Chung"
+    }
+  }, {
+    "message" : "The `strict_permissions` flag must be on to enable internal approvals.",
+    "state" : "unsubmittable",
+    "targetAudience" : "internal",
+    "workflowId" : 5258
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 616950795,
+    "name" : "NTD ID",
+    "dataTypeName" : "text",
+    "description" : "FTA assigns each reporter a unique five-digit NTD Identification Number. The first digit of the NTD ID corresponds to the FTA Region where the reporter is located (e.g., 9#### indicates Region IX). The code will have a four-to-five digit prefix for any entity submitting the report on behalf of the reporter. For example, State Departments of Transportation (usually indicated as #R##) submit on behalf of their subrecipients.",
+    "fieldName" : "ntd_id",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541617,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "99473",
+      "null" : "0",
+      "top" : [ {
+        "item" : "50113",
+        "count" : "865"
+      }, {
+        "item" : "70133",
+        "count" : "824"
+      }, {
+        "item" : "50182",
+        "count" : "756"
+      }, {
+        "item" : "30080",
+        "count" : "436"
+      }, {
+        "item" : "30206",
+        "count" : "408"
+      }, {
+        "item" : "20080",
+        "count" : "363"
+      }, {
+        "item" : "90157",
+        "count" : "279"
+      }, {
+        "item" : "10174",
+        "count" : "270"
+      }, {
+        "item" : "66176",
+        "count" : "247"
+      }, {
+        "item" : "30202",
+        "count" : "239"
+      }, {
+        "item" : "30030",
+        "count" : "225"
+      }, {
+        "item" : "60172",
+        "count" : "221"
+      }, {
+        "item" : "00015",
+        "count" : "219"
+      }, {
+        "item" : "30019",
+        "count" : "199"
+      }, {
+        "item" : "30034",
+        "count" : "188"
+      }, {
+        "item" : "80171",
+        "count" : "185"
+      }, {
+        "item" : "66170",
+        "count" : "184"
+      }, {
+        "item" : "00008",
+        "count" : "168"
+      }, {
+        "item" : "30075",
+        "count" : "164"
+      }, {
+        "item" : "70240",
+        "count" : "162"
+      } ],
+      "smallest" : "00001",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 616950794,
+    "name" : "Agency",
+    "dataTypeName" : "text",
+    "description" : "The agency name is the full legal name of the agency. If reporting is required under an FTA grant program, this must reflect the legal name of the funding recipient.",
+    "fieldName" : "reporter_name",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541616,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "Zia Therapy Center, Inc.",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Pace, the Suburban Bus Division of the Regional Transportation Authority",
+        "count" : "1621"
+      }, {
+        "item" : "OATS, Inc.",
+        "count" : "824"
+      }, {
+        "item" : "Arlington County, Virginia",
+        "count" : "436"
+      }, {
+        "item" : "Susquehanna Regional Transportation Authority",
+        "count" : "408"
+      }, {
+        "item" : "New Jersey Transit Corporation",
+        "count" : "363"
+      }, {
+        "item" : "Access Services",
+        "count" : "279"
+      }, {
+        "item" : "Vermont Association for the Blind and Visually Impaired",
+        "count" : "270"
+      }, {
+        "item" : "United Keetoowah Band of Cherokee Indians in Oklahoma",
+        "count" : "247"
+      }, {
+        "item" : "South Central Transit Authority",
+        "count" : "239"
+      }, {
+        "item" : "Washington Metropolitan Area Transit Authority",
+        "count" : "225"
+      }, {
+        "item" : "KI BOIS Community Action Foundation, Inc.",
+        "count" : "221"
+      }, {
+        "item" : "Snoqualmie Indian Tribe",
+        "count" : "219"
+      }, {
+        "item" : "Southeastern Pennsylvania Transportation Authority",
+        "count" : "199"
+      }, {
+        "item" : "Maryland Transit Administration",
+        "count" : "188"
+      }, {
+        "item" : "Community Coordinated Transportation Systems",
+        "count" : "185"
+      }, {
+        "item" : "Muscogee (Creek) Nation",
+        "count" : "184"
+      }, {
+        "item" : "Tri-County Metropolitan Transportation District of Oregon",
+        "count" : "168"
+      }, {
+        "item" : "Delaware Transit Corporation",
+        "count" : "164"
+      }, {
+        "item" : "Regional Transit Authority",
+        "count" : "162"
+      }, {
+        "item" : "Metropolitan Council",
+        "count" : "158"
+      } ],
+      "smallest" : "10-15 Regional Transit Agency",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : { }
+  }, {
+    "id" : 616950793,
+    "name" : "Reporter Type",
+    "dataTypeName" : "text",
+    "description" : "Reporter Type will be based on where they operate and the reporting requirements associated with their agency. Much more discussion is provided in the NTD Data Publications Guide.  Agencies that receive Chapter 53 funds and own, operate, or manage capital assets in public transportation are also required to file an annual report, even if they do not receive §5307 or §5311 funds. Agencies that do not receive or benefit from FTA funding may elect to submit their data to the NTD as Voluntary Reporter but are still assigned a reporter type. ",
+    "fieldName" : "reportertypeshort",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541615,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "Rural Reporter",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Rural Reporter",
+        "count" : "15382"
+      }, {
+        "item" : "Full Reporter",
+        "count" : "14205"
+      }, {
+        "item" : "Reduced Reporter",
+        "count" : "7208"
+      } ],
+      "smallest" : "Full Reporter",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : { }
+  }, {
+    "id" : 616950792,
+    "name" : "Mode",
+    "dataTypeName" : "text",
+    "description" : "A system for carrying transit passengers described by specific right-of-way (ROW), technology, and operational features ",
+    "fieldName" : "mode_code",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541614,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "DR",
+      "null" : "0",
+      "top" : [ {
+        "item" : "DR",
+        "count" : "36795"
+      } ],
+      "smallest" : "DR",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : { }
+  }, {
+    "id" : 616950791,
+    "name" : "TOS",
+    "dataTypeName" : "text",
+    "description" : "Modes of public transit that are purchased by the transit agency but reported by a separate entity.",
+    "fieldName" : "service_type_code",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541613,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "TX",
+      "null" : "0",
+      "top" : [ {
+        "item" : "DO",
+        "count" : "25475"
+      }, {
+        "item" : "PT",
+        "count" : "8182"
+      }, {
+        "item" : "TX",
+        "count" : "2346"
+      }, {
+        "item" : "TN",
+        "count" : "792"
+      } ],
+      "smallest" : "DO",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : { }
+  }, {
+    "id" : 616950790,
+    "name" : "Place Geo ID",
+    "dataTypeName" : "text",
+    "description" : "A unique identifier for a place. A place will have the same Place Geo ID regardless of how many counties it lies in.",
+    "fieldName" : "place_geo_id",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541612,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "7878300",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1703012",
+        "count" : "32"
+      }, {
+        "item" : "1703883",
+        "count" : "28"
+      }, {
+        "item" : "4159000",
+        "count" : "27"
+      }, {
+        "item" : "4819000",
+        "count" : "25"
+      }, {
+        "item" : "1704013",
+        "count" : "24"
+      }, {
+        "item" : "4075000",
+        "count" : "24"
+      }, {
+        "item" : "1742795",
+        "count" : "24"
+      }, {
+        "item" : "3719000",
+        "count" : "24"
+      }, {
+        "item" : "4140550",
+        "count" : "21"
+      }, {
+        "item" : "1757732",
+        "count" : "20"
+      }, {
+        "item" : "1756640",
+        "count" : "20"
+      }, {
+        "item" : "3731400",
+        "count" : "20"
+      }, {
+        "item" : "1727442",
+        "count" : "18"
+      }, {
+        "item" : "1768003",
+        "count" : "18"
+      }, {
+        "item" : "1775484",
+        "count" : "18"
+      }, {
+        "item" : "1723074",
+        "count" : "16"
+      }, {
+        "item" : "1709447",
+        "count" : "16"
+      }, {
+        "item" : "4055000",
+        "count" : "16"
+      }, {
+        "item" : "1772520",
+        "count" : "16"
+      }, {
+        "item" : "1707133",
+        "count" : "16"
+      } ],
+      "smallest" : "0100460",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 616950789,
+    "name" : "Place Name",
+    "dataTypeName" : "text",
+    "description" : "The name of the Census-designated place (CDP) that is served by transit.",
+    "fieldName" : "place_name",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541611,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "Zwingle city",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Aurora city",
+        "count" : "49"
+      }, {
+        "item" : "Portland city",
+        "count" : "35"
+      }, {
+        "item" : "Durham city",
+        "count" : "30"
+      }, {
+        "item" : "Barrington Hills village",
+        "count" : "28"
+      }, {
+        "item" : "Elgin city",
+        "count" : "28"
+      }, {
+        "item" : "Dallas city",
+        "count" : "26"
+      }, {
+        "item" : "Bartlett village",
+        "count" : "25"
+      }, {
+        "item" : "Columbus city",
+        "count" : "24"
+      }, {
+        "item" : "Tulsa city",
+        "count" : "24"
+      }, {
+        "item" : "Lemont village",
+        "count" : "24"
+      }, {
+        "item" : "Auburn city",
+        "count" : "21"
+      }, {
+        "item" : "Lake Oswego city",
+        "count" : "21"
+      }, {
+        "item" : "High Point city",
+        "count" : "20"
+      }, {
+        "item" : "Orland Park village",
+        "count" : "20"
+      }, {
+        "item" : "Park Forest village",
+        "count" : "20"
+      }, {
+        "item" : "Spring Hill city",
+        "count" : "19"
+      }, {
+        "item" : "Salem city",
+        "count" : "19"
+      }, {
+        "item" : "St. Charles city",
+        "count" : "19"
+      }, {
+        "item" : "Four Corners CDP",
+        "count" : "19"
+      }, {
+        "item" : "Springfield city",
+        "count" : "19"
+      } ],
+      "smallest" : "Aaronsburg CDP",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : { }
+  }, {
+    "id" : 616950788,
+    "name" : "Level of Service",
+    "dataTypeName" : "text",
+    "description" : "The level at which the Census-designated place is served: Wholly Served or Partially Served.",
+    "fieldName" : "geo_service_level_desc",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541610,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "Wholly Served",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Wholly Served",
+        "count" : "30061"
+      }, {
+        "item" : "Partially  Served",
+        "count" : "6734"
+      } ],
+      "smallest" : "Partially  Served",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : { }
+  }, {
+    "id" : 616950787,
+    "name" : "County Geo ID",
+    "dataTypeName" : "text",
+    "description" : "A unique identifier for a county.",
+    "fieldName" : "county_geo_id",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541609,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "78030",
+      "null" : "0",
+      "top" : [ {
+        "item" : "17031",
+        "count" : "639"
+      }, {
+        "item" : "06037",
+        "count" : "498"
+      }, {
+        "item" : "24033",
+        "count" : "331"
+      }, {
+        "item" : "17097",
+        "count" : "313"
+      }, {
+        "item" : "51059",
+        "count" : "272"
+      }, {
+        "item" : "17043",
+        "count" : "271"
+      }, {
+        "item" : "17197",
+        "count" : "262"
+      }, {
+        "item" : "53061",
+        "count" : "229"
+      }, {
+        "item" : "53033",
+        "count" : "198"
+      }, {
+        "item" : "29189",
+        "count" : "190"
+      }, {
+        "item" : "39035",
+        "count" : "189"
+      }, {
+        "item" : "21111",
+        "count" : "183"
+      }, {
+        "item" : "24031",
+        "count" : "181"
+      }, {
+        "item" : "17089",
+        "count" : "180"
+      }, {
+        "item" : "42011",
+        "count" : "174"
+      }, {
+        "item" : "36103",
+        "count" : "171"
+      }, {
+        "item" : "24005",
+        "count" : "162"
+      }, {
+        "item" : "41067",
+        "count" : "159"
+      }, {
+        "item" : "17111",
+        "count" : "152"
+      }, {
+        "item" : "06059",
+        "count" : "135"
+      } ],
+      "smallest" : "01001",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 616950786,
+    "name" : "County Name",
+    "dataTypeName" : "text",
+    "description" : "The name of the county in which the served place is located.",
+    "fieldName" : "county_name",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541608,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "Ziebach County",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Cook County",
+        "count" : "645"
+      }, {
+        "item" : "Washington County",
+        "count" : "523"
+      }, {
+        "item" : "Los Angeles County",
+        "count" : "498"
+      }, {
+        "item" : "Jefferson County",
+        "count" : "455"
+      }, {
+        "item" : "Lake County",
+        "count" : "442"
+      }, {
+        "item" : "Montgomery County",
+        "count" : "406"
+      }, {
+        "item" : "Prince George's County",
+        "count" : "331"
+      }, {
+        "item" : "Orange County",
+        "count" : "295"
+      }, {
+        "item" : "Fairfax County",
+        "count" : "272"
+      }, {
+        "item" : "DuPage County",
+        "count" : "271"
+      }, {
+        "item" : "Will County",
+        "count" : "262"
+      }, {
+        "item" : "Franklin County",
+        "count" : "250"
+      }, {
+        "item" : "Snohomish County",
+        "count" : "229"
+      }, {
+        "item" : "St. Louis County",
+        "count" : "223"
+      }, {
+        "item" : "King County",
+        "count" : "199"
+      }, {
+        "item" : "Cuyahoga County",
+        "count" : "189"
+      }, {
+        "item" : "Jackson County",
+        "count" : "185"
+      }, {
+        "item" : "Kane County",
+        "count" : "180"
+      }, {
+        "item" : "Lincoln County",
+        "count" : "180"
+      }, {
+        "item" : "Suffolk County",
+        "count" : "180"
+      } ],
+      "smallest" : "Abbeville County",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : { }
+  }, {
+    "id" : 616950785,
+    "name" : "State Name",
+    "dataTypeName" : "text",
+    "description" : "The name of the state in which the served place/county combination is located. Note that a place may lie in two states, but a county does not. Therefore, a place/county combination is unique to a given state.",
+    "fieldName" : "county_state_name",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161541607,
+    "cachedContents" : {
+      "non_null" : "36795",
+      "largest" : "Wyoming",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Illinois",
+        "count" : "3050"
+      }, {
+        "item" : "Pennsylvania",
+        "count" : "2329"
+      }, {
+        "item" : "Texas",
+        "count" : "1983"
+      }, {
+        "item" : "Kansas",
+        "count" : "1762"
+      }, {
+        "item" : "California",
+        "count" : "1759"
+      }, {
+        "item" : "Oklahoma",
+        "count" : "1723"
+      }, {
+        "item" : "Ohio",
+        "count" : "1464"
+      }, {
+        "item" : "Iowa",
+        "count" : "1283"
+      }, {
+        "item" : "Missouri",
+        "count" : "1271"
+      }, {
+        "item" : "Washington",
+        "count" : "1239"
+      }, {
+        "item" : "Florida",
+        "count" : "1205"
+      }, {
+        "item" : "Maryland",
+        "count" : "1054"
+      }, {
+        "item" : "North Carolina",
+        "count" : "1043"
+      }, {
+        "item" : "New York",
+        "count" : "947"
+      }, {
+        "item" : "New Jersey",
+        "count" : "855"
+      }, {
+        "item" : "Michigan",
+        "count" : "769"
+      }, {
+        "item" : "Nebraska",
+        "count" : "768"
+      }, {
+        "item" : "Minnesota",
+        "count" : "728"
+      }, {
+        "item" : "Georgia",
+        "count" : "693"
+      }, {
+        "item" : "Alabama",
+        "count" : "689"
+      } ],
+      "smallest" : "Alabama",
+      "count" : "36795",
+      "cardinality" : "36795"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain U.S. Government",
+    "termsLink" : "https://www.usa.gov/government-works"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Common Core" : {
+        "Contact Email" : "NTDHelp@dot.gov",
+        "Update Frequency\t" : "R/P1Y",
+        "Contact Name" : "NTD Program Support",
+        "License" : "http://www.usa.gov/publicdomain/label/1.0/",
+        "Program Code" : "021:000",
+        "Publisher" : "Federal Transit Administration",
+        "Bureau Code" : "021:36",
+        "Public Access Level" : "public"
+      },
+      "Common Core 3" : {
+        "Contact Email" : "NTDHelp@dot.gov",
+        "Rights" : "public",
+        "Contact Name" : "NTD Program Support",
+        "Program Code" : "021:000",
+        "Publisher" : "Federal Transit Administration",
+        "Bureau Code" : "021:36"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "cvni-9g72",
+    "createdAt" : 1709228343,
+    "displayName" : "FTA-NTD Data Team",
+    "screenName" : "FTA-NTD Data Team",
+    "type" : "team",
+    "members" : [ {
+      "id" : "pte6-s9dk",
+      "createdAt" : 1716577537,
+      "displayName" : "a.phillips.ctr",
+      "screenName" : "a.phillips.ctr",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wjqh-6sh7",
+      "createdAt" : 1683740401,
+      "displayName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "screenName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "bnfr-p7th",
+      "createdAt" : 1717160775,
+      "displayName" : "Balakrishna Kolasani",
+      "screenName" : "Balakrishna Kolasani",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ib8z-c8q7",
+      "createdAt" : 1771593611,
+      "displayName" : "Bailey Krouse",
+      "screenName" : "Bailey Krouse",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ffmf-p2ua",
+      "createdAt" : 1589982645,
+      "displayName" : "Carl Eason",
+      "screenName" : "Carl Eason",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rgry-k9x7",
+      "createdAt" : 1680197265,
+      "displayName" : "Champlin, Chelsea (FTA)",
+      "screenName" : "Champlin, Chelsea (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "6qyz-3fwg",
+      "createdAt" : 1595956497,
+      "displayName" : "Florence Iglesias",
+      "screenName" : "Florence Iglesias",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "sgq7-emmi",
+      "createdAt" : 1769454350,
+      "displayName" : "Geoffrey Fouad",
+      "screenName" : "Geoffrey Fouad",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dgh7-evqj",
+      "createdAt" : 1776429496,
+      "displayName" : "Hailey Sparks",
+      "screenName" : "Hailey Sparks",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "84x7-3b3t",
+      "createdAt" : 1694606629,
+      "displayName" : "Chekired, Hayet CTR (FTA)",
+      "screenName" : "Chekired, Hayet CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "qhh4-z94p",
+      "createdAt" : 1713898982,
+      "displayName" : "Janice Holcombe",
+      "screenName" : "Janice Holcombe",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wgmx-gj5u",
+      "createdAt" : 1566248956,
+      "displayName" : "Joseph Eldredge",
+      "screenName" : "Joseph Eldredge",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rx4j-3g9k",
+      "createdAt" : 1686768218,
+      "displayName" : "Joe Gallagher",
+      "screenName" : "Joe Gallagher",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "yhkk-phq8",
+      "createdAt" : 1712164051,
+      "displayName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "screenName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dj7g-6u44",
+      "createdAt" : 1781206209,
+      "displayName" : "Praneeth Chandra Movva",
+      "screenName" : "Praneeth Chandra Movva",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "mn7p-43dn",
+      "createdAt" : 1562336333,
+      "displayName" : "Schrecongost, Todd CTR (FTA)",
+      "screenName" : "Schrecongost, Todd CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "gbdg-6v2w",
+      "createdAt" : 1743023675,
+      "displayName" : "Thomas Montenegro",
+      "screenName" : "Thomas Montenegro",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    } ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "cvni-9g72",
+    "createdAt" : 1709228343,
+    "displayName" : "FTA-NTD Data Team",
+    "screenName" : "FTA-NTD Data Team",
+    "type" : "team",
+    "members" : [ {
+      "id" : "pte6-s9dk",
+      "createdAt" : 1716577537,
+      "displayName" : "a.phillips.ctr",
+      "screenName" : "a.phillips.ctr",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wjqh-6sh7",
+      "createdAt" : 1683740401,
+      "displayName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "screenName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "bnfr-p7th",
+      "createdAt" : 1717160775,
+      "displayName" : "Balakrishna Kolasani",
+      "screenName" : "Balakrishna Kolasani",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ib8z-c8q7",
+      "createdAt" : 1771593611,
+      "displayName" : "Bailey Krouse",
+      "screenName" : "Bailey Krouse",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ffmf-p2ua",
+      "createdAt" : 1589982645,
+      "displayName" : "Carl Eason",
+      "screenName" : "Carl Eason",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rgry-k9x7",
+      "createdAt" : 1680197265,
+      "displayName" : "Champlin, Chelsea (FTA)",
+      "screenName" : "Champlin, Chelsea (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "6qyz-3fwg",
+      "createdAt" : 1595956497,
+      "displayName" : "Florence Iglesias",
+      "screenName" : "Florence Iglesias",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "sgq7-emmi",
+      "createdAt" : 1769454350,
+      "displayName" : "Geoffrey Fouad",
+      "screenName" : "Geoffrey Fouad",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dgh7-evqj",
+      "createdAt" : 1776429496,
+      "displayName" : "Hailey Sparks",
+      "screenName" : "Hailey Sparks",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "84x7-3b3t",
+      "createdAt" : 1694606629,
+      "displayName" : "Chekired, Hayet CTR (FTA)",
+      "screenName" : "Chekired, Hayet CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "qhh4-z94p",
+      "createdAt" : 1713898982,
+      "displayName" : "Janice Holcombe",
+      "screenName" : "Janice Holcombe",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wgmx-gj5u",
+      "createdAt" : 1566248956,
+      "displayName" : "Joseph Eldredge",
+      "screenName" : "Joseph Eldredge",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rx4j-3g9k",
+      "createdAt" : 1686768218,
+      "displayName" : "Joe Gallagher",
+      "screenName" : "Joe Gallagher",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "yhkk-phq8",
+      "createdAt" : 1712164051,
+      "displayName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "screenName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dj7g-6u44",
+      "createdAt" : 1781206209,
+      "displayName" : "Praneeth Chandra Movva",
+      "screenName" : "Praneeth Chandra Movva",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "mn7p-43dn",
+      "createdAt" : 1562336333,
+      "displayName" : "Schrecongost, Todd CTR (FTA)",
+      "screenName" : "Schrecongost, Todd CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "gbdg-6v2w",
+      "createdAt" : 1743023675,
+      "displayName" : "Thomas Montenegro",
+      "screenName" : "Thomas Montenegro",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    } ]
+  },
+  "tags" : [ "public transit", "demand response", "geographic", "county", "geospatial" ],
+  "flags" : [ "default", "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

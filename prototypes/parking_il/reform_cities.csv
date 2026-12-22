@@ -1,0 +1,10 @@
+city,not_driving_pct,parking_before,parking_after,control_before,control_after,remote_pct,use,note
+Grand Rapids,20,127.2,123.4,123.7,109.2,8.8,TRUE,downtown
+Buffalo,22,107.9,92.3,,,5.5,TRUE,citywide
+Honolulu,25,88.6,75.0,78.0,105.8,6.4,TRUE,near transit
+Hartford,27,109.8,103.0,,,6.4,TRUE,citywide
+Cincinnati,35,83.5,25.0,159.6,120.5,9.2,TRUE,downtown; only 10 projects
+Champaign,51,117.1,44.7,140.5,124.9,9.0,TRUE,downtown and campus
+Somerville,58,100.2,32.4,80.5,38.0,18.8,TRUE,near transit; maximums added the same year
+San Francisco,65,45.0,30.3,,,18.0,FALSE,parking already far below the minimum before reform
+Washington,75,266.9,239.0,185.1,149.2,NA,FALSE,old minimum of 0.25 per unit did not bind

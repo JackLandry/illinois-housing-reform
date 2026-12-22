@@ -1,0 +1,114 @@
+# Assumptions for the Transit-Oriented Density (TOD) tract-level pro-forma screen.
+# Sources documented inline and in prototypes/tod_il/README.md.
+
+transit:
+  # Default coverage from prototypes/parking_demand/pop_act_coverage.R:
+  # "strict_with_bus_hubs" = 1/2 mi from rail or >=30-deg bus-bus hub, 1/8 mi from >=4 tph (<=15 min) peak bus corridor.
+  coverage_col: "strict_with_bus_hubs"
+  min_tract_share: 0.10
+
+rental:
+  unit_sqft: 850
+  # Realistic Illinois multifamily permit + impact + utility connection fees (~$2k-$5k Chicago, ~$3k-$8k suburbs).
+  # Replaces the $25k Challenge Scenario 5 placeholder.
+  # SOURCE STATUS (ASSUMED values below): fees_per_unit has the range comment above but no cited document; soft_cost_share_of_hard_and_fees,
+  # vacancy, non_tax_opex_share, tax_rate_floor/cap, required_yield_on_cost, near_cost_threshold: source not documented.
+  fees_per_unit: 5000
+  parking_cost_per_unit: 0 # People Over Parking Act preempts minimums near transit
+  soft_cost_share_of_hard_and_fees: 0.18
+  vacancy: 0.05
+  # Non-tax operating expense share of Effective Gross Income (insurance, R&M, management, utilities).
+  # Property taxes are modeled separately per tract from ACS B25103 / B25077.
+  non_tax_opex_share: 0.24
+  tax_non_homestead_mult: 1.15 # Adjusts owner-occupied B25103 for absence of homeowner exemption on Class 3/rental
+  tax_rate_floor: 0.010
+  tax_rate_cap: 0.045
+  required_yield_on_cost: 0.065
+  near_cost_threshold: 0.85
+
+  # Regional new-build rent premiums calibrated from ACS 2020-24 B25111 (2020+ median gross rent / overall median):
+  # Cook = 1.22, Collar = 1.13, Downstate = 1.27 (fallback 1.22).
+  rent_premium_by_region:
+    "Cook (incl. Chicago)": 1.22
+    "Collar Counties": 1.13
+    "Downstate": 1.27
+
+  # Teardown / infill acquisition parameters:
+  # In built-up transit tracts, acquiring an existing structure + demolition (~$35k/lot) sets an acquisition floor
+  # above raw vacant land (FHFA land_qacre_2024).
+  # SOURCE STATUS: the $35k demolition cost, 0.75 value share, and the land floor/cap per unit are ASSUMED; source not documented.
+  teardown_median_val_share: 0.75
+  teardown_demo_per_qacre: 35000
+  land_floor_per_unit: 15000
+  land_cap_per_unit: 110000
+
+  # Multiple building typologies (RSMeans-indexed Chicago/Midwest hard cost ranges):
+  # - 3-story walk-up (wood-frame/masonry, no elevator, no podium): $200-$290/sq ft in Chicago -> ~$195 Midwest base (~$224 at Cook labor_factor 1.15).
+  # - 5-over-1 podium (5 stories wood over 1-story concrete podium, elevator): $280-$400+/sq ft in Chicago -> ~$275 Midwest base (~$316 at Cook labor_factor 1.15).
+  typologies:
+    walkup_3story:
+      hard_cost_per_sqft: 195
+      units_per_qacre: 8 # ~32 units/acre
+    podium_5over1:
+      hard_cost_per_sqft: 275
+      units_per_qacre: 20 # ~80 units/acre
+
+sensitivity:
+  # Multipliers on the calibrated regional rent premiums and base hard costs
+  rent_premium_mult: [0.92, 1.00, 1.08]
+  hard_cost_mult: [0.90, 1.00, 1.10]
+  required_yield_on_cost: [0.060, 0.065, 0.070]
+
+extrapolation:
+  # Extra homes permitted over five years, as a share of 2020 homes in the transit buffer.
+  # One rate for every eligible tract: the by-right gap between apartment-zoned and restricted Chicago transit tracts
+  # (output/chicago_uplift_gaps.csv, feasibility "all", by-right only). It does not vary with the pro-forma result,
+  # because the by-right gap is about the same in "pencils" and "infeasible" tracts.
+  # Central value, then the ends of the 95% range. It compares places; it is not a measured reform effect.
+  uplift_5yr: 0.0075
+  uplift_grid: [0.0040, 0.0075, 0.0116]
+  # Share of permits finished within five years: prototypes/completion_timing/ (Census Midwest timing x share ever built,
+  # Chicago permits 2016-2020; was 0.60 with the national share). All new transit homes are treated as multi-unit (assumption).
+  completion_ratio: 0.69
+  # How fast builders respond. Each case gives the extra permits in years 1-5 as a share of the full yearly pace the
+  # model estimates. The model's own output assumes the full pace from day one ("immediate").
+  # Central "upzonings" (estimated from charts, since 2026-12-17): the average of two measured permit series after large
+  # upzonings, read from published figures (docs/transit_response_timing.md):
+  #   Auckland attached homes, Greenaway-McGrevy and Phillips (2023) fig. 6, each year / 2021: 7, 28, 43, 68, 100%
+  #   Sao Paulo, Anagol, Ferreira and Rexer (NBER w29440) fig. 4, each year / year four: 0, 41, 57, 100%; year five is
+  #   ASSUMED to stay at the year-four level (the series ends there).
+  # The straight line remains as a historical comparison. The app's faster year-three case is an assumed path, not observed:
+  # half pace in year one, three-quarters in year two, full pace from year three. Each year's permits then finish after the
+  # Census Midwest build time for 2+ unit buildings (prototypes/completion_timing/timing_lib.R).
+  ramp_case: "upzonings"
+  ramp_cases:
+    slow: [0, 0.125, 0.25, 0.375, 0.5]
+    linear: [0, 0.25, 0.5, 0.75, 1]
+    auckland: [0.0667, 0.2833, 0.4333, 0.6778, 1]
+    upzonings: [0.0333, 0.3467, 0.5017, 0.8389, 1]
+    sao_paulo: [0, 0.41, 0.57, 1, 1]
+    fast: [0.5, 0.625, 0.75, 0.875, 1]
+    quick3: [0.5, 0.75, 1, 1, 1]
+    immediate: [1, 1, 1, 1, 1]
+  # By-right homes permitted per 2020 home in restricted Chicago transit tracts (output/chicago_calibration_summary.csv, 2016
+  # zoning, missing-rent tracts left out). Needed because restricted places lose homes to teardowns too: net gain is
+  # (restricted rate + uplift) x (1 - demolition share under apartment zoning) - restricted rate x (1 - demolition share now).
+  restricted_rate_5yr: 0.0046
+  # Demolition shares come from output/chicago_demolition_cases.csv (chicago_demolitions.R). Central case, then the ones tested.
+  demolition_case: "fixed_mix"
+  demolition_cases: ["as_observed", "fixed_mix", "homes_only"]
+  # Moderate comparison and stronger headline, in square feet of lot area per home.
+  moderate_target: "1,000-1,350"
+  strong_target: "400-700"
+  # Tested range (since 2026-12-18). Two assumptions move together; timing stays central. Not a confidence interval.
+  #   chicago_high: JUDGMENT. A real reform adds this many times the gain implied by comparing existing zoning. Land zoned
+  #     for apartments long ago may already be built out, while newly upzoned land is not. Checked against Auckland below.
+  #     The low end is the bottom of the 95% range of the Chicago density effect.
+  #   outside_low/high: JUDGMENT. Gain outside Chicago as a multiple of what the Chicago effect implies there (central 1).
+  range: {chicago_high: 2, outside_low: 0.5, outside_high: 1.5}
+  # Auckland 2016 upzoning: 21,808 extra permits over five years, 4.11% of the region's homes (Greenaway-McGrevy and
+  # Phillips 2023, introduction and section 5.3 read). Gross of demolitions. Used only as a check on the high end.
+  auckland_share_of_homes: 0.0411
+  baseline_permits_per_year: 19189.4   # 95,947 BPS Illinois permits in 2021-25, averaged over five years; matches parking_il
+  transit_defs: ["strict", "loose", "rail_corr"]
+  teardown_existing_units_grid: [1, 2, 3]

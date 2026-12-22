@@ -1,0 +1,5 @@
+sample,group,lots,assessed,recent,recent_single,recent_multi,permit,both
+all,single,7709,7700,33,33,0,9,9
+all,duplex,327,323,5,5,0,3,3
+"within 200m, 7000-12000 sqft",single,447,447,3,3,0,3,3
+"within 200m, 7000-12000 sqft",duplex,207,205,3,3,0,2,2

@@ -1,0 +1,1656 @@
+{
+  "id" : "npsm-38gk",
+  "name" : "2024 NTD Annual Data - Service Data and Operating Expenses by Mode (Time Series 2.1)",
+  "assetType" : "dataset",
+  "attribution" : "Federal Transit Administration",
+  "attributionLink" : "https://www.transit.dot.gov/ntd/ntd-data",
+  "averageRating" : 0,
+  "category" : "Public Transit",
+  "createdAt" : 1757514072,
+  "description" : "This dataset details service data and operating expenses, broken out by agency and mode, reported to the National Transit Database for the 2024 report year.\n\nNTD Data Tables organize and summarize data from the 2024 National Transit Database in a manner that is more useful for quick reference and summary analysis.\n\nIf you have any other questions about this table, please contact the NTD Help Desk at NTDHelp@dot.gov.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "domainCName" : "data.transportation.gov",
+  "downloadCount" : 2113,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "USGOV_WORKS",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41611703,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1757515278,
+  "publicationGroup" : 20087407,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1762440131,
+  "rowsUpdatedBy" : "wjqh-6sh7",
+  "tableId" : 20087407,
+  "totalTimesRated" : 0,
+  "viewCount" : 2352,
+  "viewLastModified" : 1788396979,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1778621549,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 7467400,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1778621401,
+    "targetAudience" : "public",
+    "workflowId" : 568,
+    "reviewer" : {
+      "id" : "ua8u-nz9s",
+      "displayName" : "Adam Zuiderveld"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1778621549,
+      "failureCount" : 0,
+      "startedAt" : 1778621549,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "rqx6-65ta",
+      "displayName" : "Tracey Chung"
+    }
+  }, {
+    "message" : "The `strict_permissions` flag must be on to enable internal approvals.",
+    "state" : "unsubmittable",
+    "targetAudience" : "internal",
+    "workflowId" : 5258
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 617062032,
+    "name" : "State NTD ID",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "state_ntd_id",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591591,
+    "cachedContents" : {
+      "non_null" : "170368",
+      "largest" : "9R08",
+      "null" : "239404",
+      "top" : [ {
+        "item" : "9R02",
+        "count" : "9306"
+      }, {
+        "item" : "7R02",
+        "count" : "8921"
+      }, {
+        "item" : "4R06",
+        "count" : "8382"
+      }, {
+        "item" : "5R03",
+        "count" : "7909"
+      }, {
+        "item" : "4R03",
+        "count" : "7909"
+      }, {
+        "item" : "0R02",
+        "count" : "6754"
+      }, {
+        "item" : "8R01",
+        "count" : "6259"
+      }, {
+        "item" : "0R03",
+        "count" : "6083"
+      }, {
+        "item" : "7R04",
+        "count" : "6006"
+      }, {
+        "item" : "2R02",
+        "count" : "5973"
+      }, {
+        "item" : "5R06",
+        "count" : "5907"
+      }, {
+        "item" : "5R04",
+        "count" : "5720"
+      }, {
+        "item" : "5R01",
+        "count" : "5170"
+      }, {
+        "item" : "5R02",
+        "count" : "5060"
+      }, {
+        "item" : "5R05",
+        "count" : "4972"
+      }, {
+        "item" : "8R02",
+        "count" : "4257"
+      }, {
+        "item" : "6R05",
+        "count" : "4125"
+      }, {
+        "item" : "6R02",
+        "count" : "3531"
+      }, {
+        "item" : "8R05",
+        "count" : "3124"
+      }, {
+        "item" : "4R04",
+        "count" : "3113"
+      } ],
+      "smallest" : "0R01",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062042,
+    "name" : "NTD ID",
+    "dataTypeName" : "text",
+    "description" : "The five-digit number that is unique to each transit system reporting to the NTD. The first digit represents the FTA Region number, with \"0\" for Region 10.  The remaining four digits are assigned sequentially. Note the four digit prefix before the NTD ID for Rural Reporters is the reporting ID of the State DOT in which the rural public transit operator is based.",
+    "fieldName" : "ntd_id",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591601,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "99475",
+      "null" : "0",
+      "top" : [ {
+        "item" : "00001",
+        "count" : "1089"
+      }, {
+        "item" : "10003",
+        "count" : "968"
+      }, {
+        "item" : "60008",
+        "count" : "913"
+      }, {
+        "item" : "20080",
+        "count" : "880"
+      }, {
+        "item" : "80001",
+        "count" : "880"
+      }, {
+        "item" : "30034",
+        "count" : "858"
+      }, {
+        "item" : "60056",
+        "count" : "836"
+      }, {
+        "item" : "30019",
+        "count" : "748"
+      }, {
+        "item" : "40034",
+        "count" : "715"
+      }, {
+        "item" : "90036",
+        "count" : "704"
+      }, {
+        "item" : "90154",
+        "count" : "704"
+      }, {
+        "item" : "50015",
+        "count" : "693"
+      }, {
+        "item" : "50113",
+        "count" : "693"
+      }, {
+        "item" : "00008",
+        "count" : "682"
+      }, {
+        "item" : "30083",
+        "count" : "682"
+      }, {
+        "item" : "70005",
+        "count" : "671"
+      }, {
+        "item" : "60017",
+        "count" : "671"
+      }, {
+        "item" : "90015",
+        "count" : "671"
+      }, {
+        "item" : "00007",
+        "count" : "660"
+      }, {
+        "item" : "90196",
+        "count" : "649"
+      } ],
+      "smallest" : "00001",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 617062033,
+    "name" : "Agency Name",
+    "dataTypeName" : "text",
+    "description" : "The transit agency's name.",
+    "fieldName" : "agency_name",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591592,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "Zuni Pueblo",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Los Angeles County",
+        "count" : "1188"
+      }, {
+        "item" : "King County",
+        "count" : "1089"
+      }, {
+        "item" : "Regional Transit Service",
+        "count" : "1056"
+      }, {
+        "item" : "Massachusetts Bay Transportation Authority",
+        "count" : "968"
+      }, {
+        "item" : "Pace, the Suburban Bus Division of the Regional Transportation Authority",
+        "count" : "946"
+      }, {
+        "item" : "Metropolitan Transit Authority of Harris County, Texas",
+        "count" : "913"
+      }, {
+        "item" : "Utah Transit Authority",
+        "count" : "880"
+      }, {
+        "item" : "New Jersey Transit Corporation",
+        "count" : "880"
+      }, {
+        "item" : "Maryland Transit Administration",
+        "count" : "858"
+      }, {
+        "item" : "Dallas Area Rapid Transit",
+        "count" : "836"
+      }, {
+        "item" : "Southern Nevada Transit Coalition",
+        "count" : "770"
+      }, {
+        "item" : "Southeastern Pennsylvania Transportation Authority",
+        "count" : "748"
+      }, {
+        "item" : "County of Miami-Dade",
+        "count" : "715"
+      }, {
+        "item" : "Orange County Transportation Authority",
+        "count" : "704"
+      }, {
+        "item" : "Los Angeles County Metropolitan Transportation Authority",
+        "count" : "704"
+      }, {
+        "item" : "The Greater Cleveland Regional Transit Authority",
+        "count" : "693"
+      }, {
+        "item" : "Tri-County Metropolitan Transportation District of Oregon",
+        "count" : "682"
+      }, {
+        "item" : "Transportation District Commission of Hampton Roads",
+        "count" : "682"
+      }, {
+        "item" : "City and County of San Francisco",
+        "count" : "671"
+      }, {
+        "item" : "Central Oklahoma Transportation and Parking Authority",
+        "count" : "671"
+      } ],
+      "smallest" : "10-15 Regional Transit Agency",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062034,
+    "name" : "Agency Status",
+    "dataTypeName" : "text",
+    "description" : "Designates agencies as active or inactive based on whether or not they submitted a report in the most recent report year.",
+    "fieldName" : "agency_status",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591593,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "Inactive",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Active",
+        "count" : "392953"
+      }, {
+        "item" : "Inactive",
+        "count" : "16819"
+      } ],
+      "smallest" : "Active",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062043,
+    "name" : "Last Active Report Year",
+    "dataTypeName" : "text",
+    "description" : "The most recent report year the reporter filed an annual report for.\t\t\t\t",
+    "fieldName" : "last_active_report_year",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591602,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "2024",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024",
+        "count" : "392953"
+      }, {
+        "item" : "2023",
+        "count" : "3795"
+      }, {
+        "item" : "2022",
+        "count" : "3058"
+      }, {
+        "item" : "2021",
+        "count" : "2354"
+      }, {
+        "item" : "2017",
+        "count" : "1892"
+      }, {
+        "item" : "2019",
+        "count" : "1705"
+      }, {
+        "item" : "2018",
+        "count" : "1606"
+      }, {
+        "item" : "2020",
+        "count" : "1144"
+      }, {
+        "item" : "2016",
+        "count" : "726"
+      }, {
+        "item" : "2015",
+        "count" : "539"
+      } ],
+      "smallest" : "2015",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 617062035,
+    "name" : "Reporter Type",
+    "dataTypeName" : "text",
+    "description" : "The type of NTD report that the agency completed this year.",
+    "fieldName" : "reporter_type",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591594,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "Separate Service",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Rural Reporter",
+        "count" : "162800"
+      }, {
+        "item" : "Full Reporter",
+        "count" : "147147"
+      }, {
+        "item" : "Reduced Reporter",
+        "count" : "96987"
+      }, {
+        "item" : "Reduced Asset Reporter",
+        "count" : "1661"
+      }, {
+        "item" : "Building Reporter",
+        "count" : "682"
+      }, {
+        "item" : "Separate Service",
+        "count" : "374"
+      }, {
+        "item" : "Planning Reporter",
+        "count" : "121"
+      } ],
+      "smallest" : "Building Reporter",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062036,
+    "name" : "Reporting Module",
+    "dataTypeName" : "text",
+    "description" : "A general classification that determines which, if any, FTA formula programs will use the NTD data.",
+    "fieldName" : "reporting_module",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591595,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "Urban",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Urban",
+        "count" : "229867"
+      }, {
+        "item" : "Rural",
+        "count" : "162800"
+      }, {
+        "item" : "Tribe",
+        "count" : "15444"
+      }, {
+        "item" : "Asset",
+        "count" : "1661"
+      } ],
+      "smallest" : "Asset",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062051,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "description" : "The city in which the agency is headquartered.",
+    "fieldName" : "city",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591610,
+    "cachedContents" : {
+      "non_null" : "409068",
+      "largest" : "Zuni",
+      "null" : "704",
+      "top" : [ {
+        "item" : "Auburn",
+        "count" : "1782"
+      }, {
+        "item" : "Portland",
+        "count" : "1771"
+      }, {
+        "item" : "Jackson",
+        "count" : "1771"
+      }, {
+        "item" : "Seattle",
+        "count" : "1771"
+      }, {
+        "item" : "Rochester",
+        "count" : "1694"
+      }, {
+        "item" : "Burlington",
+        "count" : "1650"
+      }, {
+        "item" : "Madison",
+        "count" : "1430"
+      }, {
+        "item" : "Washington",
+        "count" : "1386"
+      }, {
+        "item" : "Alhambra",
+        "count" : "1386"
+      }, {
+        "item" : "Franklin",
+        "count" : "1375"
+      }, {
+        "item" : "Columbus",
+        "count" : "1353"
+      }, {
+        "item" : "Houston",
+        "count" : "1353"
+      }, {
+        "item" : "Richmond",
+        "count" : "1287"
+      }, {
+        "item" : "Los Angeles",
+        "count" : "1287"
+      }, {
+        "item" : "San Francisco",
+        "count" : "1210"
+      }, {
+        "item" : "Oakland",
+        "count" : "1166"
+      }, {
+        "item" : "New York",
+        "count" : "1155"
+      }, {
+        "item" : "Sacramento",
+        "count" : "1144"
+      }, {
+        "item" : "Dover",
+        "count" : "1133"
+      }, {
+        "item" : "Boston",
+        "count" : "1133"
+      } ],
+      "smallest" : "Abbeville",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062050,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "description" : "The state in which the agency is headquartered.",
+    "fieldName" : "state",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591609,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "WY",
+      "null" : "0",
+      "top" : [ {
+        "item" : "CA",
+        "count" : "46761"
+      }, {
+        "item" : "TX",
+        "count" : "18744"
+      }, {
+        "item" : "NC",
+        "count" : "17567"
+      }, {
+        "item" : "WA",
+        "count" : "16357"
+      }, {
+        "item" : "FL",
+        "count" : "15873"
+      }, {
+        "item" : "NY",
+        "count" : "14806"
+      }, {
+        "item" : "MI",
+        "count" : "14245"
+      }, {
+        "item" : "GA",
+        "count" : "12760"
+      }, {
+        "item" : "WI",
+        "count" : "12375"
+      }, {
+        "item" : "OH",
+        "count" : "11913"
+      }, {
+        "item" : "OR",
+        "count" : "11891"
+      }, {
+        "item" : "KS",
+        "count" : "11374"
+      }, {
+        "item" : "PA",
+        "count" : "11286"
+      }, {
+        "item" : "IL",
+        "count" : "10802"
+      }, {
+        "item" : "IN",
+        "count" : "10142"
+      }, {
+        "item" : "MN",
+        "count" : "9691"
+      }, {
+        "item" : "CO",
+        "count" : "9361"
+      }, {
+        "item" : "VA",
+        "count" : "8008"
+      }, {
+        "item" : "PR",
+        "count" : "7799"
+      }, {
+        "item" : "NE",
+        "count" : "7260"
+      } ],
+      "smallest" : "AK",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062044,
+    "name" : "Census Year",
+    "dataTypeName" : "text",
+    "description" : "The most recent census year from which the UZA and population data is derived\t.",
+    "fieldName" : "census_year",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591603,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "2020",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2020",
+        "count" : "346896"
+      }, {
+        "item" : "?",
+        "count" : "56507"
+      }, {
+        "item" : "2010",
+        "count" : "6182"
+      }, {
+        "item" : "2000",
+        "count" : "187"
+      } ],
+      "smallest" : "?",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 617062037,
+    "name" : "Primary UZA Name",
+    "dataTypeName" : "text",
+    "description" : "The name of the urbanized area the area the agency primarily serves.",
+    "fieldName" : "primary_uza_name",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591596,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "Yuma, AZ--CA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "N/A",
+        "count" : "56507"
+      }, {
+        "item" : "Los Angeles--Long Beach--Anaheim, CA",
+        "count" : "13101"
+      }, {
+        "item" : "California Non-UZA",
+        "count" : "9064"
+      }, {
+        "item" : "Kansas Non-UZA",
+        "count" : "8558"
+      }, {
+        "item" : "North Carolina Non-UZA",
+        "count" : "8316"
+      }, {
+        "item" : "New York--Jersey City--Newark, NY--NJ",
+        "count" : "7315"
+      }, {
+        "item" : "Wisconsin Non-UZA",
+        "count" : "6820"
+      }, {
+        "item" : "Oregon Non-UZA",
+        "count" : "6468"
+      }, {
+        "item" : "Georgia Non-UZA",
+        "count" : "6149"
+      }, {
+        "item" : "Minnesota Non-UZA",
+        "count" : "5819"
+      }, {
+        "item" : "Nebraska Non-UZA",
+        "count" : "5742"
+      }, {
+        "item" : "Illinois Non-UZA",
+        "count" : "5126"
+      }, {
+        "item" : "Montana Non-UZA",
+        "count" : "4862"
+      }, {
+        "item" : "San Juan, PR",
+        "count" : "4686"
+      }, {
+        "item" : "Oklahoma Non-UZA",
+        "count" : "3773"
+      }, {
+        "item" : "Miami--Fort Lauderdale, FL",
+        "count" : "3718"
+      }, {
+        "item" : "Seattle--Tacoma, WA",
+        "count" : "3619"
+      }, {
+        "item" : "San Francisco--Oakland, CA",
+        "count" : "3542"
+      }, {
+        "item" : "Louisiana Non-UZA",
+        "count" : "3487"
+      }, {
+        "item" : "Arizona Non-UZA",
+        "count" : "3102"
+      } ],
+      "smallest" : "Abilene, TX",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062045,
+    "name" : "UACE Code",
+    "dataTypeName" : "text",
+    "description" : "An area defined by the U.S. Census Bureau that includes:  • One or more incorporated cities, villages, and towns (central place) • The adjacent densely settled surrounding territory (urban fringe) that together has a minimum of 50,000 persons  The urban fringe generally consists of contiguous territory having a density of at least 1,000 persons per square mile. Urbanized areas do not conform to congressional districts or any other political boundaries. ",
+    "fieldName" : "uace_code",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591604,
+    "cachedContents" : {
+      "non_null" : "409552",
+      "largest" : "99999",
+      "null" : "220",
+      "top" : [ {
+        "item" : "-9999",
+        "count" : "56507"
+      }, {
+        "item" : "51445",
+        "count" : "13255"
+      }, {
+        "item" : "00006",
+        "count" : "9064"
+      }, {
+        "item" : "00020",
+        "count" : "8558"
+      }, {
+        "item" : "00037",
+        "count" : "8316"
+      }, {
+        "item" : "63217",
+        "count" : "7711"
+      }, {
+        "item" : "00055",
+        "count" : "6820"
+      }, {
+        "item" : "00041",
+        "count" : "6468"
+      }, {
+        "item" : "00013",
+        "count" : "6149"
+      }, {
+        "item" : "00027",
+        "count" : "5819"
+      }, {
+        "item" : "00031",
+        "count" : "5742"
+      }, {
+        "item" : "00017",
+        "count" : "5126"
+      }, {
+        "item" : "00030",
+        "count" : "4862"
+      }, {
+        "item" : "79093",
+        "count" : "4686"
+      }, {
+        "item" : "56602",
+        "count" : "3817"
+      }, {
+        "item" : "00040",
+        "count" : "3773"
+      }, {
+        "item" : "80389",
+        "count" : "3630"
+      }, {
+        "item" : "78904",
+        "count" : "3542"
+      }, {
+        "item" : "00022",
+        "count" : "3487"
+      }, {
+        "item" : "09271",
+        "count" : "3190"
+      } ],
+      "smallest" : "00001",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 617062038,
+    "name" : "UZA Area SQ Miles",
+    "dataTypeName" : "number",
+    "description" : "The square mileage of the urbanized area the agency primarily serves.",
+    "fieldName" : "uza_area_sq_miles",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161591597,
+    "cachedContents" : {
+      "non_null" : "409552",
+      "largest" : "3450.20",
+      "null" : "220",
+      "top" : [ {
+        "item" : "0.00",
+        "count" : "177551"
+      }, {
+        "item" : "1636.83",
+        "count" : "13101"
+      }, {
+        "item" : "3248.12",
+        "count" : "7315"
+      }, {
+        "item" : "763.60",
+        "count" : "4686"
+      }, {
+        "item" : "1244.18",
+        "count" : "3718"
+      }, {
+        "item" : "982.52",
+        "count" : "3619"
+      }, {
+        "item" : "513.80",
+        "count" : "3542"
+      }, {
+        "item" : "1746.90",
+        "count" : "3091"
+      }, {
+        "item" : "1655.89",
+        "count" : "2904"
+      }, {
+        "item" : "2337.89",
+        "count" : "2761"
+      }, {
+        "item" : "1294.51",
+        "count" : "2728"
+      }, {
+        "item" : "467.58",
+        "count" : "2717"
+      }, {
+        "item" : "1898.19",
+        "count" : "2486"
+      }, {
+        "item" : "519.30",
+        "count" : "2376"
+      }, {
+        "item" : "2553.04",
+        "count" : "2376"
+      }, {
+        "item" : "654.93",
+        "count" : "2167"
+      }, {
+        "item" : "714.10",
+        "count" : "1804"
+      }, {
+        "item" : "906.64",
+        "count" : "1793"
+      }, {
+        "item" : "1014.79",
+        "count" : "1672"
+      }, {
+        "item" : "1752.69",
+        "count" : "1529"
+      } ],
+      "smallest" : "0.00",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 617062039,
+    "name" : "UZA Population",
+    "dataTypeName" : "number",
+    "description" : "The population of the urbanized area the agency primarily serves.",
+    "fieldName" : "uza_population",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161591598,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "19426449",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "57211"
+      }, {
+        "item" : "12237376",
+        "count" : "13101"
+      }, {
+        "item" : "4357850",
+        "count" : "8954"
+      }, {
+        "item" : "1388420",
+        "count" : "8558"
+      }, {
+        "item" : "4506122",
+        "count" : "8316"
+      }, {
+        "item" : "19426449",
+        "count" : "7315"
+      }, {
+        "item" : "2782206",
+        "count" : "6820"
+      }, {
+        "item" : "1553447",
+        "count" : "6468"
+      }, {
+        "item" : "3592882",
+        "count" : "6149"
+      }, {
+        "item" : "2336986",
+        "count" : "5819"
+      }, {
+        "item" : "846992",
+        "count" : "5742"
+      }, {
+        "item" : "2638201",
+        "count" : "5126"
+      }, {
+        "item" : "688772",
+        "count" : "4862"
+      }, {
+        "item" : "1844410",
+        "count" : "4686"
+      }, {
+        "item" : "1994607",
+        "count" : "3762"
+      }, {
+        "item" : "6077522",
+        "count" : "3718"
+      }, {
+        "item" : "3544011",
+        "count" : "3619"
+      }, {
+        "item" : "3515933",
+        "count" : "3542"
+      }, {
+        "item" : "1763723",
+        "count" : "3487"
+      }, {
+        "item" : "1296856",
+        "count" : "3102"
+      } ],
+      "smallest" : "0",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 617062049,
+    "name" : "Mode Status",
+    "dataTypeName" : "text",
+    "description" : "Mode Status falls into one of three categories, Operating, Separate, or Discontinued.",
+    "fieldName" : "mode_status",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591608,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "Separate",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Operating",
+        "count" : "360459"
+      }, {
+        "item" : "Discontinued",
+        "count" : "46002"
+      }, {
+        "item" : "Separate",
+        "count" : "3311"
+      } ],
+      "smallest" : "Discontinued",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062048,
+    "name" : "Mode",
+    "dataTypeName" : "text",
+    "description" : "A system for carrying transit passengers described by specific right-of-way (ROW), technology and operational features.",
+    "fieldName" : "mode",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591607,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "YR",
+      "null" : "0",
+      "top" : [ {
+        "item" : "DR",
+        "count" : "222585"
+      }, {
+        "item" : "MB",
+        "count" : "136202"
+      }, {
+        "item" : "CB",
+        "count" : "20130"
+      }, {
+        "item" : "VP",
+        "count" : "12265"
+      }, {
+        "item" : "FB",
+        "count" : "4290"
+      }, {
+        "item" : "CR",
+        "count" : "3157"
+      }, {
+        "item" : "LR",
+        "count" : "2640"
+      }, {
+        "item" : "SR",
+        "count" : "2475"
+      }, {
+        "item" : "HR",
+        "count" : "1672"
+      }, {
+        "item" : "RB",
+        "count" : "1595"
+      }, {
+        "item" : "MG",
+        "count" : "704"
+      }, {
+        "item" : "YR",
+        "count" : "638"
+      }, {
+        "item" : "TB",
+        "count" : "528"
+      }, {
+        "item" : "IP",
+        "count" : "330"
+      }, {
+        "item" : "TR",
+        "count" : "220"
+      }, {
+        "item" : "PB",
+        "count" : "110"
+      }, {
+        "item" : "CC",
+        "count" : "110"
+      }, {
+        "item" : "AR",
+        "count" : "110"
+      }, {
+        "item" : "OR",
+        "count" : "11"
+      } ],
+      "smallest" : "AR",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062047,
+    "name" : "Type of Service",
+    "dataTypeName" : "text",
+    "description" : "Describes how public transportation services are provided by the transit agency: directly operated (DO) or purchased transportation (PT) services.",
+    "fieldName" : "type_of_service",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591606,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "TX",
+      "null" : "0",
+      "top" : [ {
+        "item" : "DO",
+        "count" : "284922"
+      }, {
+        "item" : "PT",
+        "count" : "112629"
+      }, {
+        "item" : "TX",
+        "count" : "11517"
+      }, {
+        "item" : "TN",
+        "count" : "704"
+      } ],
+      "smallest" : "DO",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062040,
+    "name" : "Field",
+    "dataTypeName" : "text",
+    "description" : "The type of data represented in the Value column. Fares represents the amount of funds earned, expended on operations, or expended on capital that was funded by passenger fares. Operating Expenses represents all expenses associated with vehicle operations, revenue and non-revenue service, vehicle maintenance, and facility maintenance. Passenger Miles represents the cumulative sum of the distances ridden by each passenger. Unlinked Passenger Trips represents the number of passengers who board public transportation vehicles. Passengers are counted each time they board a vehicle no matter how many vehicles they use to travel from their origin to their destination. Vehicle Revenue Hours represents the hours that vehicles/passenger cars travel while in revenue service plus deadhead hours. VRH includes revenue service, deadhead, and layover/recovery time. VRH excludes hours for charter service, school bus service, operator training, and vehicle maintenance testing. Vehicle Revenue Miles represents the miles that vehicles/passenger cars travel while in revenue service, including revenue service and excluding deadhead, operator training, maintenance testing, and school bus and charter services. Vehicles Operating in Maximum Service represents the maximum number of trains actually operated to provide service during the year.",
+    "fieldName" : "field",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591599,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "Vehicles Operated in Maximum Service",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Fares",
+        "count" : "37252"
+      }, {
+        "item" : "Operating Expenses",
+        "count" : "37252"
+      }, {
+        "item" : "Operating Expenses - Facility Maintenance",
+        "count" : "37252"
+      }, {
+        "item" : "Operating Expenses - General Administration",
+        "count" : "37252"
+      }, {
+        "item" : "Operating Expenses - Vehicle Maintenance",
+        "count" : "37252"
+      }, {
+        "item" : "Operating Expenses - Vehicle Operations",
+        "count" : "37252"
+      }, {
+        "item" : "Passenger Miles Traveled",
+        "count" : "37252"
+      }, {
+        "item" : "Unlinked Passenger Trips",
+        "count" : "37252"
+      }, {
+        "item" : "Vehicle Revenue Hours",
+        "count" : "37252"
+      }, {
+        "item" : "Vehicle Revenue Miles",
+        "count" : "37252"
+      }, {
+        "item" : "Vehicles Operated in Maximum Service",
+        "count" : "37252"
+      } ],
+      "smallest" : "Fares",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : { }
+  }, {
+    "id" : 617062046,
+    "name" : "Report Year",
+    "dataTypeName" : "text",
+    "description" : "The year in which the data was reported.",
+    "fieldName" : "report_year",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161591605,
+    "cachedContents" : {
+      "non_null" : "409772",
+      "largest" : "2024",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024",
+        "count" : "41580"
+      }, {
+        "item" : "2017",
+        "count" : "41338"
+      }, {
+        "item" : "2021",
+        "count" : "41327"
+      }, {
+        "item" : "2020",
+        "count" : "41294"
+      }, {
+        "item" : "2018",
+        "count" : "41063"
+      }, {
+        "item" : "2016",
+        "count" : "41052"
+      }, {
+        "item" : "2023",
+        "count" : "40975"
+      }, {
+        "item" : "2022",
+        "count" : "40898"
+      }, {
+        "item" : "2019",
+        "count" : "40843"
+      }, {
+        "item" : "2015",
+        "count" : "39402"
+      } ],
+      "smallest" : "2015",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 617062041,
+    "name" : "Value",
+    "dataTypeName" : "number",
+    "description" : "The amount of the data represented in the Field column for the given Report Year.",
+    "fieldName" : "value",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161591600,
+    "cachedContents" : {
+      "non_null" : "282738",
+      "largest" : "11009026066",
+      "null" : "127034",
+      "top" : [ {
+        "item" : "2",
+        "count" : "3504"
+      }, {
+        "item" : "3",
+        "count" : "2716"
+      }, {
+        "item" : "4",
+        "count" : "2432"
+      }, {
+        "item" : "1",
+        "count" : "2249"
+      }, {
+        "item" : "5",
+        "count" : "2221"
+      }, {
+        "item" : "6",
+        "count" : "1901"
+      }, {
+        "item" : "8",
+        "count" : "1604"
+      }, {
+        "item" : "7",
+        "count" : "1599"
+      }, {
+        "item" : "10",
+        "count" : "1235"
+      }, {
+        "item" : "9",
+        "count" : "1198"
+      }, {
+        "item" : "12",
+        "count" : "907"
+      }, {
+        "item" : "11",
+        "count" : "886"
+      }, {
+        "item" : "15",
+        "count" : "723"
+      }, {
+        "item" : "13",
+        "count" : "692"
+      }, {
+        "item" : "14",
+        "count" : "680"
+      }, {
+        "item" : "0",
+        "count" : "670"
+      }, {
+        "item" : "16",
+        "count" : "619"
+      }, {
+        "item" : "18",
+        "count" : "543"
+      }, {
+        "item" : "17",
+        "count" : "513"
+      }, {
+        "item" : "19",
+        "count" : "493"
+      } ],
+      "smallest" : "0",
+      "count" : "409772",
+      "cardinality" : "409772"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain U.S. Government",
+    "termsLink" : "https://www.usa.gov/government-works"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Common Core" : {
+        "Contact Email" : "NTDHelp@dot.gov",
+        "Update Frequency\t" : "R/P1Y",
+        "Contact Name" : "NTD Program Support",
+        "License" : "http://www.usa.gov/publicdomain/label/1.0/",
+        "Program Code" : "021:000",
+        "Publisher" : "Federal Transit Administration",
+        "Bureau Code" : "021:36",
+        "Public Access Level" : "public"
+      },
+      "Common Core 3" : {
+        "Contact Email" : "NTDHelp@dot.gov",
+        "Rights" : "public",
+        "Contact Name" : "NTD Program Support",
+        "Program Code" : "021:000",
+        "Publisher" : "Federal Transit Administration",
+        "Bureau Code" : "021:36"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "cvni-9g72",
+    "createdAt" : 1709228343,
+    "displayName" : "FTA-NTD Data Team",
+    "screenName" : "FTA-NTD Data Team",
+    "type" : "team",
+    "members" : [ {
+      "id" : "pte6-s9dk",
+      "createdAt" : 1716577537,
+      "displayName" : "a.phillips.ctr",
+      "screenName" : "a.phillips.ctr",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wjqh-6sh7",
+      "createdAt" : 1683740401,
+      "displayName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "screenName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "bnfr-p7th",
+      "createdAt" : 1717160775,
+      "displayName" : "Balakrishna Kolasani",
+      "screenName" : "Balakrishna Kolasani",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ib8z-c8q7",
+      "createdAt" : 1771593611,
+      "displayName" : "Bailey Krouse",
+      "screenName" : "Bailey Krouse",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ffmf-p2ua",
+      "createdAt" : 1589982645,
+      "displayName" : "Carl Eason",
+      "screenName" : "Carl Eason",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rgry-k9x7",
+      "createdAt" : 1680197265,
+      "displayName" : "Champlin, Chelsea (FTA)",
+      "screenName" : "Champlin, Chelsea (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "6qyz-3fwg",
+      "createdAt" : 1595956497,
+      "displayName" : "Florence Iglesias",
+      "screenName" : "Florence Iglesias",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "sgq7-emmi",
+      "createdAt" : 1769454350,
+      "displayName" : "Geoffrey Fouad",
+      "screenName" : "Geoffrey Fouad",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dgh7-evqj",
+      "createdAt" : 1776429496,
+      "displayName" : "Hailey Sparks",
+      "screenName" : "Hailey Sparks",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "84x7-3b3t",
+      "createdAt" : 1694606629,
+      "displayName" : "Chekired, Hayet CTR (FTA)",
+      "screenName" : "Chekired, Hayet CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "qhh4-z94p",
+      "createdAt" : 1713898982,
+      "displayName" : "Janice Holcombe",
+      "screenName" : "Janice Holcombe",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wgmx-gj5u",
+      "createdAt" : 1566248956,
+      "displayName" : "Joseph Eldredge",
+      "screenName" : "Joseph Eldredge",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rx4j-3g9k",
+      "createdAt" : 1686768218,
+      "displayName" : "Joe Gallagher",
+      "screenName" : "Joe Gallagher",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "yhkk-phq8",
+      "createdAt" : 1712164051,
+      "displayName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "screenName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dj7g-6u44",
+      "createdAt" : 1781206209,
+      "displayName" : "Praneeth Chandra Movva",
+      "screenName" : "Praneeth Chandra Movva",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "mn7p-43dn",
+      "createdAt" : 1562336333,
+      "displayName" : "Schrecongost, Todd CTR (FTA)",
+      "screenName" : "Schrecongost, Todd CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "gbdg-6v2w",
+      "createdAt" : 1743023675,
+      "displayName" : "Thomas Montenegro",
+      "screenName" : "Thomas Montenegro",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    } ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "cvni-9g72",
+    "createdAt" : 1709228343,
+    "displayName" : "FTA-NTD Data Team",
+    "screenName" : "FTA-NTD Data Team",
+    "type" : "team",
+    "members" : [ {
+      "id" : "pte6-s9dk",
+      "createdAt" : 1716577537,
+      "displayName" : "a.phillips.ctr",
+      "screenName" : "a.phillips.ctr",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wjqh-6sh7",
+      "createdAt" : 1683740401,
+      "displayName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "screenName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "bnfr-p7th",
+      "createdAt" : 1717160775,
+      "displayName" : "Balakrishna Kolasani",
+      "screenName" : "Balakrishna Kolasani",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ib8z-c8q7",
+      "createdAt" : 1771593611,
+      "displayName" : "Bailey Krouse",
+      "screenName" : "Bailey Krouse",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ffmf-p2ua",
+      "createdAt" : 1589982645,
+      "displayName" : "Carl Eason",
+      "screenName" : "Carl Eason",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rgry-k9x7",
+      "createdAt" : 1680197265,
+      "displayName" : "Champlin, Chelsea (FTA)",
+      "screenName" : "Champlin, Chelsea (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "6qyz-3fwg",
+      "createdAt" : 1595956497,
+      "displayName" : "Florence Iglesias",
+      "screenName" : "Florence Iglesias",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "sgq7-emmi",
+      "createdAt" : 1769454350,
+      "displayName" : "Geoffrey Fouad",
+      "screenName" : "Geoffrey Fouad",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dgh7-evqj",
+      "createdAt" : 1776429496,
+      "displayName" : "Hailey Sparks",
+      "screenName" : "Hailey Sparks",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "84x7-3b3t",
+      "createdAt" : 1694606629,
+      "displayName" : "Chekired, Hayet CTR (FTA)",
+      "screenName" : "Chekired, Hayet CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "qhh4-z94p",
+      "createdAt" : 1713898982,
+      "displayName" : "Janice Holcombe",
+      "screenName" : "Janice Holcombe",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wgmx-gj5u",
+      "createdAt" : 1566248956,
+      "displayName" : "Joseph Eldredge",
+      "screenName" : "Joseph Eldredge",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rx4j-3g9k",
+      "createdAt" : 1686768218,
+      "displayName" : "Joe Gallagher",
+      "screenName" : "Joe Gallagher",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "yhkk-phq8",
+      "createdAt" : 1712164051,
+      "displayName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "screenName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dj7g-6u44",
+      "createdAt" : 1781206209,
+      "displayName" : "Praneeth Chandra Movva",
+      "screenName" : "Praneeth Chandra Movva",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "mn7p-43dn",
+      "createdAt" : 1562336333,
+      "displayName" : "Schrecongost, Todd CTR (FTA)",
+      "screenName" : "Schrecongost, Todd CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "gbdg-6v2w",
+      "createdAt" : 1743023675,
+      "displayName" : "Thomas Montenegro",
+      "screenName" : "Thomas Montenegro",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    } ]
+  },
+  "tags" : [ "public transit", "operating expenses", "fares", "unlinked passenger trips", "passenger miles traveled", "vehicle revenue miles", "vehicles operated in maximum service" ],
+  "flags" : [ "default", "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

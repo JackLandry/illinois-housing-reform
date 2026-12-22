@@ -1,0 +1,2438 @@
+{
+  "retrieved_at_utc": "2026-10-18T22:44:32.499801+00:00",
+  "resources": [
+    {
+      "id": "ydr8-5enu",
+      "name": "Building Permits",
+      "description": "This dataset includes information about building permits issued by the City of Chicago from 2006 to the present, excluding permits that have been voided or revoked after issuance. Most types of permits are issued subject to payment of the applicable permit fee. Work under a permit may not begin until the applicable permit fee is paid. \n\nFor more information about building permits, see http://www.chicago.gov/permit.",
+      "rows_updated_at": 1792239497,
+      "columns": [
+        {
+          "name": "ID",
+          "field": "id",
+          "description": "Unique database record identifier",
+          "datatype": "text"
+        },
+        {
+          "name": "PERMIT#",
+          "field": "permit_",
+          "description": "Tracking number assigned at beginning of permit application process",
+          "datatype": "text"
+        },
+        {
+          "name": "PERMIT_STATUS",
+          "field": "permit_status",
+          "description": "Current status of permit (not available for all permit types).",
+          "datatype": "text"
+        },
+        {
+          "name": "PERMIT_MILESTONE",
+          "field": "permit_milestone",
+          "description": "Current milestone of permit (not available for all permit types).",
+          "datatype": "text"
+        },
+        {
+          "name": "PERMIT_TYPE",
+          "field": "permit_type",
+          "description": "Type of permit",
+          "datatype": "text"
+        },
+        {
+          "name": "REVIEW_TYPE",
+          "field": "review_type",
+          "description": "Process used to review permit application",
+          "datatype": "text"
+        },
+        {
+          "name": "APPLICATION_START_DATE",
+          "field": "application_start_date",
+          "description": "Date when City began reviewing permit application",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "ISSUE_DATE",
+          "field": "issue_date",
+          "description": "For most permit types, date when City determined permit was ready to issue, subject to payment of permit fees; For Express Permit Program, date when permit issued based on full payment of applicable permit fee",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "PROCESSING_TIME",
+          "field": "processing_time",
+          "description": "Number of days between APPLICATION_START_DATE and ISSUE_DATE",
+          "datatype": "number"
+        },
+        {
+          "name": "STREET_NUMBER",
+          "field": "street_number",
+          "description": "Address number - for buildings with address ranges, primary address is used",
+          "datatype": "number"
+        },
+        {
+          "name": "STREET_DIRECTION",
+          "field": "street_direction",
+          "description": "Street direction",
+          "datatype": "text"
+        },
+        {
+          "name": "STREET_NAME",
+          "field": "street_name",
+          "description": "Street name",
+          "datatype": "text"
+        },
+        {
+          "name": "WORK_TYPE",
+          "field": "work_type",
+          "description": "Classification of activity authorized by permit (not available for all permit types).",
+          "datatype": "text"
+        },
+        {
+          "name": "WORK_DESCRIPTION",
+          "field": "work_description",
+          "description": "Description of work authorized by the permit",
+          "datatype": "text"
+        },
+        {
+          "name": "PERMIT_CONDITION",
+          "field": "permit_condition",
+          "description": "Conditions or comments added by reviewing department(s)",
+          "datatype": "text"
+        },
+        {
+          "name": "BUILDING_FEE_PAID",
+          "field": "building_fee_paid",
+          "description": "Amount of building permit fees received",
+          "datatype": "number"
+        },
+        {
+          "name": "ZONING_FEE_PAID",
+          "field": "zoning_fee_paid",
+          "description": "Amount of zoning review fees received",
+          "datatype": "number"
+        },
+        {
+          "name": "OTHER_FEE_PAID",
+          "field": "other_fee_paid",
+          "description": "Amount of other permit-related fees received",
+          "datatype": "number"
+        },
+        {
+          "name": "SUBTOTAL_PAID",
+          "field": "subtotal_paid",
+          "description": "Sum of BUILDING_FEE_PAID, ZONING_FEE_PAID and OTHER_FEE_PAID",
+          "datatype": "number"
+        },
+        {
+          "name": "BUILDING_FEE_UNPAID",
+          "field": "building_fee_unpaid",
+          "description": "Amount of building permit fees due",
+          "datatype": "number"
+        },
+        {
+          "name": "ZONING_FEE_UNPAID",
+          "field": "zoning_fee_unpaid",
+          "description": "Amount of zoning review fees due",
+          "datatype": "number"
+        },
+        {
+          "name": "OTHER_FEE_UNPAID",
+          "field": "other_fee_unpaid",
+          "description": "Amount of other permit-related fees due",
+          "datatype": "number"
+        },
+        {
+          "name": "SUBTOTAL_UNPAID",
+          "field": "subtotal_unpaid",
+          "description": "Sum of BUILDING_FEE_UNPAID, ZONING_FEE_UNPAID and OTHER_FEE_UNPAID",
+          "datatype": "number"
+        },
+        {
+          "name": "BUILDING_FEE_WAIVED",
+          "field": "building_fee_waived",
+          "description": "Amount of building permit fees waived",
+          "datatype": "number"
+        },
+        {
+          "name": "BUILDING_FEE_SUBTOTAL",
+          "field": "building_fee_subtotal",
+          "description": "Sum of BUILDING_FEE_PAID, BUILDING_FEE_UNPAID and BUILDING_FEE_WAIVED",
+          "datatype": "number"
+        },
+        {
+          "name": "ZONING_FEE_SUBTOTAL",
+          "field": "zoning_fee_subtotal",
+          "description": "Sum of ZONING_FEE_PAID, ZONING _FEE_UNPAID and ZONING _FEE_WAIVED",
+          "datatype": "number"
+        },
+        {
+          "name": "OTHER_FEE_SUBTOTAL",
+          "field": "other_fee_subtotal",
+          "description": "Sum of OTHER_FEE_PAID, OTHER _FEE_UNPAID and OTHER _FEE_WAIVED",
+          "datatype": "number"
+        },
+        {
+          "name": "ZONING_FEE_WAIVED",
+          "field": "zoning_fee_waived",
+          "description": "Amount of zoning review fees waived",
+          "datatype": "number"
+        },
+        {
+          "name": "OTHER_FEE_WAIVED",
+          "field": "other_fee_waived",
+          "description": "Amount of other permit-related fees waived",
+          "datatype": "number"
+        },
+        {
+          "name": "SUBTOTAL_WAIVED",
+          "field": "subtotal_waived",
+          "description": "Sum of BUILDING_FEE_WAIVED, ZONING_FEE_WAIVED and OTHER_FEE_WAIVED",
+          "datatype": "number"
+        },
+        {
+          "name": "TOTAL_FEE",
+          "field": "total_fee",
+          "description": "Sum of SUBTOTAL_PAID, SUBTOTAL_UNPAID and SUBTOTAL_WAIVED",
+          "datatype": "number"
+        },
+        {
+          "name": "CONTACT_1_TYPE",
+          "field": "contact_1_type",
+          "description": "Contact 1's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_1_NAME",
+          "field": "contact_1_name",
+          "description": "Contact 1's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_1_CITY",
+          "field": "contact_1_city",
+          "description": "Contact 1's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_1_STATE",
+          "field": "contact_1_state",
+          "description": "Contact 1's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_1_ZIPCODE",
+          "field": "contact_1_zipcode",
+          "description": "Contact 1's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_2_TYPE",
+          "field": "contact_2_type",
+          "description": "Contact 2's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_2_NAME",
+          "field": "contact_2_name",
+          "description": "Contact 2's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_2_CITY",
+          "field": "contact_2_city",
+          "description": "Contact 2's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_2_STATE",
+          "field": "contact_2_state",
+          "description": "Contact 2's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_2_ZIPCODE",
+          "field": "contact_2_zipcode",
+          "description": "Contact 2's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_3_TYPE",
+          "field": "contact_3_type",
+          "description": "Contact 3's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_3_NAME",
+          "field": "contact_3_name",
+          "description": "Contact 3's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_3_CITY",
+          "field": "contact_3_city",
+          "description": "Contact 3's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_3_STATE",
+          "field": "contact_3_state",
+          "description": "Contact 3's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_3_ZIPCODE",
+          "field": "contact_3_zipcode",
+          "description": "Contact 3's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_4_TYPE",
+          "field": "contact_4_type",
+          "description": "Contact 4's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_4_NAME",
+          "field": "contact_4_name",
+          "description": "Contact 4's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_4_CITY",
+          "field": "contact_4_city",
+          "description": "Contact 4's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_4_STATE",
+          "field": "contact_4_state",
+          "description": "Contact 4's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_4_ZIPCODE",
+          "field": "contact_4_zipcode",
+          "description": "Contact 4's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_5_TYPE",
+          "field": "contact_5_type",
+          "description": "Contact 5's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_5_NAME",
+          "field": "contact_5_name",
+          "description": "Contact 5's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_5_CITY",
+          "field": "contact_5_city",
+          "description": "Contact 5's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_5_STATE",
+          "field": "contact_5_state",
+          "description": "Contact 5's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_5_ZIPCODE",
+          "field": "contact_5_zipcode",
+          "description": "Contact 5's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_6_TYPE",
+          "field": "contact_6_type",
+          "description": "Contact 6's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_6_NAME",
+          "field": "contact_6_name",
+          "description": "Contact 6's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_6_CITY",
+          "field": "contact_6_city",
+          "description": "Contact 6's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_6_STATE",
+          "field": "contact_6_state",
+          "description": "Contact 6's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_6_ZIPCODE",
+          "field": "contact_6_zipcode",
+          "description": "Contact 6's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_7_TYPE",
+          "field": "contact_7_type",
+          "description": "Contact 7's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_7_NAME",
+          "field": "contact_7_name",
+          "description": "Contact 7's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_7_CITY",
+          "field": "contact_7_city",
+          "description": "Contact 7's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_7_STATE",
+          "field": "contact_7_state",
+          "description": "Contact 7's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_7_ZIPCODE",
+          "field": "contact_7_zipcode",
+          "description": "Contact 7's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_8_TYPE",
+          "field": "contact_8_type",
+          "description": "Contact 8's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_8_NAME",
+          "field": "contact_8_name",
+          "description": "Contact 8's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_8_CITY",
+          "field": "contact_8_city",
+          "description": "Contact 8's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_8_STATE",
+          "field": "contact_8_state",
+          "description": "Contact 8's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_8_ZIPCODE",
+          "field": "contact_8_zipcode",
+          "description": "Contact 8's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_9_TYPE",
+          "field": "contact_9_type",
+          "description": "Contact 9's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_9_NAME",
+          "field": "contact_9_name",
+          "description": "Contact 9's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_9_CITY",
+          "field": "contact_9_city",
+          "description": "Contact 9's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_9_STATE",
+          "field": "contact_9_state",
+          "description": "Contact 9's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_9_ZIPCODE",
+          "field": "contact_9_zipcode",
+          "description": "Contact 9's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_10_TYPE",
+          "field": "contact_10_type",
+          "description": "Contact 10's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_10_NAME",
+          "field": "contact_10_name",
+          "description": "Contact 10's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_10_CITY",
+          "field": "contact_10_city",
+          "description": "Contact 10's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_10_STATE",
+          "field": "contact_10_state",
+          "description": "Contact 10's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_10_ZIPCODE",
+          "field": "contact_10_zipcode",
+          "description": "Contact 10's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_11_TYPE",
+          "field": "contact_11_type",
+          "description": "Contact 11's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_11_NAME",
+          "field": "contact_11_name",
+          "description": "Contact 11's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_11_CITY",
+          "field": "contact_11_city",
+          "description": "Contact 11's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_11_STATE",
+          "field": "contact_11_state",
+          "description": "Contact 11's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_11_ZIPCODE",
+          "field": "contact_11_zipcode",
+          "description": "Contact 11's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_12_TYPE",
+          "field": "contact_12_type",
+          "description": "Contact 12's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_12_NAME",
+          "field": "contact_12_name",
+          "description": "Contact 12's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_12_CITY",
+          "field": "contact_12_city",
+          "description": "Contact 12's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_12_STATE",
+          "field": "contact_12_state",
+          "description": "Contact 12's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_12_ZIPCODE",
+          "field": "contact_12_zipcode",
+          "description": "Contact 12's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_13_TYPE",
+          "field": "contact_13_type",
+          "description": "Contact 13's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_13_NAME",
+          "field": "contact_13_name",
+          "description": "Contact 13's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_13_CITY",
+          "field": "contact_13_city",
+          "description": "Contact 13's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_13_STATE",
+          "field": "contact_13_state",
+          "description": "Contact 13's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_13_ZIPCODE",
+          "field": "contact_13_zipcode",
+          "description": "Contact 13's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_14_TYPE",
+          "field": "contact_14_type",
+          "description": "Contact 14's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_14_NAME",
+          "field": "contact_14_name",
+          "description": "Contact 14's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_14_CITY",
+          "field": "contact_14_city",
+          "description": "Contact 14's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_14_STATE",
+          "field": "contact_14_state",
+          "description": "Contact 14's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_14_ZIPCODE",
+          "field": "contact_14_zipcode",
+          "description": "Contact 14's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_15_TYPE",
+          "field": "contact_15_type",
+          "description": "Contact 15's relationship to permit",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_15_NAME",
+          "field": "contact_15_name",
+          "description": "Contact 15's full name",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_15_CITY",
+          "field": "contact_15_city",
+          "description": "Contact 15's primary address city",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_15_STATE",
+          "field": "contact_15_state",
+          "description": "Contact 15's primary address state",
+          "datatype": "text"
+        },
+        {
+          "name": "CONTACT_15_ZIPCODE",
+          "field": "contact_15_zipcode",
+          "description": "Contact 15's primary address ZIP code",
+          "datatype": "text"
+        },
+        {
+          "name": "REPORTED_COST",
+          "field": "reported_cost",
+          "description": "Estimated cost of work provided by applicant (not available for all permits)",
+          "datatype": "number"
+        },
+        {
+          "name": "PIN_LIST",
+          "field": "pin_list",
+          "description": "Property index number(s) (PINs) disclosed by applicant and verified by city staff as part of permit application review (not available for all permits); PINs are assigned to parcels of land for property tax purposes. This column replaces columns PIN1 through PIN10, which will be removed soon, no earlier than 6/1/2024.",
+          "datatype": "text"
+        },
+        {
+          "name": "COMMUNITY_AREA",
+          "field": "community_area",
+          "description": "The Chicago community area of the property's primary address. The community area map is available in a separate dataset.",
+          "datatype": "number"
+        },
+        {
+          "name": "CENSUS_TRACT",
+          "field": "census_tract",
+          "description": "The census tract of the property's primary address. The census tract map is available in a separate dataset.",
+          "datatype": "number"
+        },
+        {
+          "name": "WARD",
+          "field": "ward",
+          "description": "The ward (city council district) of the property's primary address at the time of permit issuance. The ward map is available in a separate dataset.",
+          "datatype": "number"
+        },
+        {
+          "name": "XCOORDINATE",
+          "field": "xcoordinate",
+          "description": "The east-west coordinate of the property's primary address, defined in feet, based on NAD 83 - State Plane Eastern IL",
+          "datatype": "number"
+        },
+        {
+          "name": "YCOORDINATE",
+          "field": "ycoordinate",
+          "description": "The north-south coordinate of the property's primary address, defined in feet, based on NAD 83 - State Plane Eastern IL",
+          "datatype": "number"
+        },
+        {
+          "name": "LATITUDE",
+          "field": "latitude",
+          "description": "The latitude of the property's primary address",
+          "datatype": "number"
+        },
+        {
+          "name": "LONGITUDE",
+          "field": "longitude",
+          "description": "The longitude of the property's primary address",
+          "datatype": "number"
+        },
+        {
+          "name": "LOCATION",
+          "field": "location",
+          "description": "The location of the property's primary address in a format that allows for creation of maps and other geographic operations on this data portal",
+          "datatype": "point"
+        }
+      ],
+      "metadata": {
+        "rdfSubject": "0",
+        "custom_fields": {
+          "Metadata": {
+            "Time Period": "2006 to present",
+            "Changes and Other Historical Information Useful to Understanding This Dataset": "https://www.google.com/search?q=site:data.cityofchicago.org/stories+\"Related+dataset+ID+s\"+\"ydr8-5enu\"",
+            "Frequency": "Data are updated daily",
+            "Data Owner": "Department of Buildings"
+          }
+        },
+        "filterCondition": {
+          "metadata": {
+            "advanced": true,
+            "unifiedVersion": 2
+          },
+          "children": [
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "226331": 1450514
+                },
+                "operator": "EQUALS"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "226331": 1449867
+                },
+                "includeAuto": 20,
+                "operator": "EQUALS"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "226331": 1449868
+                },
+                "operator": "EQUALS"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "226331": 1449873
+                },
+                "operator": "BETWEEN"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "226331": 1449874
+                },
+                "includeAuto": 20,
+                "operator": "EQUALS"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "226331": 1449875
+                },
+                "operator": "CONTAINS_INSENSITIVE"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "226331": 1449876
+                },
+                "includeAuto": 20,
+                "operator": "EQUALS"
+              },
+              "type": "operator",
+              "value": "OR"
+            }
+          ],
+          "type": "operator",
+          "value": "AND"
+        },
+        "rowIdentifier": 619130113,
+        "rowLabel": "Building Permit",
+        "availableDisplayTypes": [
+          "table",
+          "fatrow",
+          "page"
+        ],
+        "renderTypeConfig": {
+          "visible": {
+            "table": true
+          }
+        }
+      },
+      "view_type": "tabular"
+    },
+    {
+      "id": "22u3-xenr",
+      "name": "Building Violations",
+      "description": "Violations issued by the Department of Buildings from 2006 to the present.  Lenders and title companies, please note: These data are historical in nature and should not be relied upon for real estate transactions. For transactional purposes such as closings, please consult the title commitment for outstanding enforcement actions in the Circuit Court of Cook County or the Chicago Department of Administrative Hearings. Violations are always associated to an inspection and there can be multiple violation records to one inspection record. Related Applications: Building Data Warehouse http://www.cityofchicago.org/city/en/depts/bldgs/provdrs/inspect/svcs/building_violationsonline.html. The information presented on this website is informational only and does not necessarily reflect the current condition of the building or property. The dataset contains cases where a respondent has been found to be liable as well as cases where the respondent has been found to be not liable.",
+      "rows_updated_at": 1792306249,
+      "columns": [
+        {
+          "name": "ID",
+          "field": "id",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "VIOLATION LAST MODIFIED DATE",
+          "field": "violation_last_modified_date",
+          "description": null,
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "VIOLATION DATE",
+          "field": "violation_date",
+          "description": "The date the violation was cited.",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "VIOLATION CODE",
+          "field": "violation_code",
+          "description": "The Violation Code. See Violation Description for the description of what the code means.",
+          "datatype": "text"
+        },
+        {
+          "name": "VIOLATION STATUS",
+          "field": "violation_status",
+          "description": "Complied = Violations have been addressed;\nOpen = Violations are open;\nNo Entry = Inspector could not gain access to the premise to conduct an inspection.",
+          "datatype": "text"
+        },
+        {
+          "name": "VIOLATION STATUS DATE",
+          "field": "violation_status_date",
+          "description": null,
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "VIOLATION DESCRIPTION",
+          "field": "violation_description",
+          "description": "The description of the violation corresponding to the Violation Code value.",
+          "datatype": "text"
+        },
+        {
+          "name": "VIOLATION LOCATION",
+          "field": "violation_location",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "VIOLATION INSPECTOR COMMENTS",
+          "field": "violation_inspector_comments",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "VIOLATION ORDINANCE",
+          "field": "violation_ordinance",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "INSPECTOR ID",
+          "field": "inspector_id",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "INSPECTION NUMBER",
+          "field": "inspection_number",
+          "description": null,
+          "datatype": "number"
+        },
+        {
+          "name": "INSPECTION STATUS",
+          "field": "inspection_status",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "INSPECTION WAIVED",
+          "field": "inspection_waived",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "INSPECTION CATEGORY",
+          "field": "inspection_category",
+          "description": "Inspections are categorized by one of the following: COMPLAINT \u2013 Inspection is a result of a 311 Complaint. PERIODIC \u2013 Inspection is a result of recurring inspection (typically on an annual cycle). PERMIT \u2013 Inspection is a result of a permit. REGISTRATION \u2013 Inspection is a result of a Registration (typically Vacant Building Registration).",
+          "datatype": "text"
+        },
+        {
+          "name": "DEPARTMENT BUREAU",
+          "field": "department_bureau",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "ADDRESS",
+          "field": "address",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "STREET NUMBER",
+          "field": "street_number",
+          "description": null,
+          "datatype": "number"
+        },
+        {
+          "name": "STREET DIRECTION",
+          "field": "street_direction",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "STREET NAME",
+          "field": "street_name",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "STREET TYPE",
+          "field": "street_type",
+          "description": null,
+          "datatype": "text"
+        },
+        {
+          "name": "PROPERTY GROUP",
+          "field": "property_group",
+          "description": "Properties (lots) in the City of Chicago can typically have multiple point addresses, range addresses and buildings. Examples are corner lots, large lots, lots with front and rear buildings, etc. As a result, inspections (and their associated violations), permits and complaints related to a single property could have different addresses. This problem can be reconciled by using Property Group. All point and range addresses for a property are assigned the same Property Group key.",
+          "datatype": "number"
+        },
+        {
+          "name": "SSA",
+          "field": "ssa",
+          "description": "Special Service Areas are local tax districts that fund expanded services and programs, to foster commercial and economic development, through a localized property tax. In other cities these areas are sometimes called Business Improvement Districts (BIDs). This portal contains a map of all Chicago SSAs",
+          "datatype": "text"
+        },
+        {
+          "name": "LATITUDE",
+          "field": "latitude",
+          "description": null,
+          "datatype": "number"
+        },
+        {
+          "name": "LONGITUDE",
+          "field": "longitude",
+          "description": null,
+          "datatype": "number"
+        },
+        {
+          "name": "LOCATION",
+          "field": "location",
+          "description": null,
+          "datatype": "location"
+        }
+      ],
+      "metadata": {
+        "rdfSubject": "0",
+        "jsonQuery": {
+          "order": [
+            {
+              "columnFieldName": "violation_date",
+              "ascending": false
+            }
+          ]
+        },
+        "custom_fields": {
+          "Metadata": {
+            "Time Period": "January 1, 2006 to present",
+            "Frequency": "Data is updated daily",
+            "Data Owner": "Buildings"
+          }
+        },
+        "filterCondition": {
+          "metadata": {
+            "advanced": true,
+            "unifiedVersion": 2
+          },
+          "children": [
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "368396": 60469701
+                },
+                "operator": "BETWEEN"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "368396": 60469706
+                },
+                "includeAuto": 5,
+                "operator": "EQUALS"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "368396": 60469707
+                },
+                "operator": "CONTAINS_INSENSITIVE"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "368396": 60469708
+                },
+                "includeAuto": 20,
+                "operator": "EQUALS"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "368396": 3282046
+                },
+                "operator": "BETWEEN"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "368396": 3282048
+                },
+                "includeAuto": 20,
+                "operator": "EQUALS"
+              },
+              "type": "operator",
+              "value": "OR"
+            },
+            {
+              "metadata": {
+                "tableColumnId": {
+                  "368396": 3282055
+                },
+                "operator": "EQUALS"
+              },
+              "type": "operator",
+              "value": "OR"
+            }
+          ],
+          "type": "operator",
+          "value": "AND"
+        },
+        "rowIdentifier": 339325551,
+        "rowLabel": "Violation",
+        "availableDisplayTypes": [
+          "table",
+          "fatrow",
+          "page"
+        ],
+        "renderTypeConfig": {
+          "visible": {
+            "table": true
+          }
+        }
+      },
+      "view_type": "tabular"
+    },
+    {
+      "id": "ttjb-ayff",
+      "name": "Additional Dwelling Unit Areas",
+      "description": "Areas eligible for Additional Dwelling Unit permits. <a href=\"https://www.chicago.gov/content/dam/city/depts/doh/adu/adu_ordinance.pdf\">Ordinance O2020-2850</a>, passed in December 2020, creates five pilot area zones within which property owners can apply for additional dwelling units under the ADU program.\r\n\r\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.\r\n\r\n\u200b\u200b\u200b\u200b\u200bThis dataset is in a forma\u200b\u200bt for spatial datasets that is inherently tabular but allows for a map as a derived view. Please click the indicated link below for such a map.\r\n\r\nTo export the data in either tabular or geographic format, please use the Export button on this dataset.",
+      "rows_updated_at": 1626280061,
+      "columns": [
+        {
+          "name": "the_geom",
+          "field": "the_geom",
+          "description": "",
+          "datatype": "multipolygon"
+        },
+        {
+          "name": "OBJECTID",
+          "field": "objectid",
+          "description": "",
+          "datatype": "number"
+        },
+        {
+          "name": "Area",
+          "field": "area",
+          "description": "",
+          "datatype": "text"
+        },
+        {
+          "name": "SHAPE_Leng",
+          "field": "shape_leng",
+          "description": "",
+          "datatype": "number"
+        },
+        {
+          "name": "SHAPE_Area",
+          "field": "shape_area",
+          "description": "",
+          "datatype": "number"
+        }
+      ],
+      "metadata": {
+        "rdfClass": "",
+        "rdfSubject": "0",
+        "custom_fields": {
+          "Metadata": {
+            "Time Period": "Current",
+            "Data Owner": "Department of Housing"
+          }
+        },
+        "availableDisplayTypes": [
+          "table",
+          "fatrow",
+          "page"
+        ],
+        "rowLabel": "Area"
+      },
+      "view_type": "tabular"
+    },
+    {
+      "id": "pzvt-tadb",
+      "name": "Additional Dwelling Unit Preapprovals Issued - Historical",
+      "description": "The dataset on which this filtered view is based is historical-only.\n\nThis filtered view contains applications for preapprovals for Additional Dwelling Units (ADUs) that have been successfully processed and have an \"Issued\" status.\n\nSee the <a href=\"https://data.cityofchicago.org/d/xbwc-ntpx\">full dataset</a> for all applications and more information about the ADU program.",
+      "rows_updated_at": 1775088101,
+      "columns": [
+        {
+          "name": "ID",
+          "field": "id",
+          "description": "A unique identifier for the record",
+          "datatype": "number"
+        },
+        {
+          "name": "SUBMISSION_DATE",
+          "field": "submission_date",
+          "description": "Date when ADU preapplication was electronically submitted",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "STATUS",
+          "field": "status",
+          "description": "Status of ADU preapplication",
+          "datatype": "text"
+        },
+        {
+          "name": "STATUS_UPDATED_DATE",
+          "field": "status_updated_date",
+          "description": "Date when ADU preapplication status was last updated",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "APPLICANT_NAME",
+          "field": "applicant_name",
+          "description": "Name of ADU preapproval applicant",
+          "datatype": "text"
+        },
+        {
+          "name": "OWNER_NAME",
+          "field": "owner_name",
+          "description": "Name of property owner (if different than  applicant)",
+          "datatype": "text"
+        },
+        {
+          "name": "STREET_NUMBER",
+          "field": "street_number",
+          "description": "Number portion of the property address",
+          "datatype": "number"
+        },
+        {
+          "name": "STREET_DIRECTION",
+          "field": "street_direction",
+          "description": "Direction portion of the property address",
+          "datatype": "text"
+        },
+        {
+          "name": "STREET_NAME",
+          "field": "street_name",
+          "description": "Street name portion of the property address",
+          "datatype": "text"
+        },
+        {
+          "name": "ADDRESS",
+          "field": "address",
+          "description": "Property address",
+          "datatype": "text"
+        },
+        {
+          "name": "COMM_AREA",
+          "field": "comm_area",
+          "description": "The Community Area of the property",
+          "datatype": "number"
+        },
+        {
+          "name": "WARD",
+          "field": "ward",
+          "description": "The Ward (City Council district) of the property",
+          "datatype": "number"
+        },
+        {
+          "name": "ADU_ZONE",
+          "field": "adu_zone",
+          "description": "The Additional Dwelling Unit-Allowed Area that the property is located in (See Section 17-7-0570 of the Zoning Ordinance)",
+          "datatype": "text"
+        },
+        {
+          "name": "ZONING",
+          "field": "zoning",
+          "description": "The zoning district of the property",
+          "datatype": "text"
+        },
+        {
+          "name": "OWNER_OCC",
+          "field": "owner_occ",
+          "description": "Whether the property is owner occupied",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "ADU_TYPE",
+          "field": "adu_type",
+          "description": "The type of ADU",
+          "datatype": "text"
+        },
+        {
+          "name": "EXISTING_BLDG",
+          "field": "existing_bldg",
+          "description": "Whether the preapproval is for an existing building on the lot",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "YEAR_BUILT",
+          "field": "year_built",
+          "description": "Year when the existing building on the lot (if any) was built",
+          "datatype": "number"
+        },
+        {
+          "name": "CURRENT_DUS",
+          "field": "current_dus",
+          "description": "Number of legally-established dwelling units on lot",
+          "datatype": "number"
+        },
+        {
+          "name": "MAX_ADUS",
+          "field": "max_adus",
+          "description": "Maximum number of ADUs allowed",
+          "datatype": "number"
+        },
+        {
+          "name": "NEW_ADUS",
+          "field": "new_adus",
+          "description": "Proposed number of ADUs",
+          "datatype": "number"
+        },
+        {
+          "name": "AFF_ADUS",
+          "field": "aff_adus",
+          "description": "Minimum number of affordable ADUs",
+          "datatype": "number"
+        },
+        {
+          "name": "PREV_ADUS",
+          "field": "prev_adus",
+          "description": "Whether there is a previous ADU application at the address",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "LATITUDE",
+          "field": "latitude",
+          "description": "The latitude of the property",
+          "datatype": "number"
+        },
+        {
+          "name": "LONGITUDE",
+          "field": "longitude",
+          "description": "The longitude of the property",
+          "datatype": "number"
+        }
+      ],
+      "metadata": {
+        "rdfSubject": "0",
+        "custom_fields": {
+          "Metadata": {
+            "Time Period": "See source dataset",
+            "Frequency": "See source dataset",
+            "Data Owner": "Department of Housing"
+          }
+        },
+        "rowLabel": "ADU Preapproval Application",
+        "availableDisplayTypes": [
+          "table",
+          "fatrow",
+          "page"
+        ],
+        "renderTypeConfig": {
+          "visible": {
+            "table": true
+          }
+        }
+      },
+      "view_type": "tabular"
+    },
+    {
+      "id": "ujwc-724r",
+      "name": "Micro-Market Recovery Program - Violations and Inspections",
+      "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets.  This MMRP Violations and Inspections dataset contains Department of Buildings (DOB) Violations and associated Inspections that have occured at properties falling within an MMRP Zone.  Permits, Cases and Violations can be linked to the MMRP Geographies dataset using ADDRKEY or ADDRGRPKEY.  To link Violations and Inspections to their Permits and Cases use Violation PERMITORCASEKEY and link to Permits APKEY_PERMIT and Cases APKEY_CASE.  *Note: Inspections are included only when at least one violation was written.  Inspections without violations are not included in this dataset.",
+      "rows_updated_at": 1792213853,
+      "columns": [
+        {
+          "name": "Template Type",
+          "field": "template_type",
+          "description": "Template Type: BLDG = Permits; CASE = Case",
+          "datatype": "text"
+        },
+        {
+          "name": "Permit or Case Type",
+          "field": "permit_or_case_type",
+          "description": "Associated Permit or Case Type (Violations must be linked to an Inspection; Inspections must be linked to a Case or Permit)",
+          "datatype": "text"
+        },
+        {
+          "name": "Permit or Case Description",
+          "field": "permit_or_case_description",
+          "description": "Associated Permit or Case Description",
+          "datatype": "text"
+        },
+        {
+          "name": "Permit or Case Primary Key",
+          "field": "permit_or_case_primary_key",
+          "description": "Permit or Case Primary Key (use this key to link violations and inspections with Permit APKEY_PERMIT and Case APKEY_CASE datasets)",
+          "datatype": "number"
+        },
+        {
+          "name": "Inspection Number",
+          "field": "inspection_number",
+          "description": "Inspection Number",
+          "datatype": "number"
+        },
+        {
+          "name": "Inspection Completed Date and Time",
+          "field": "inspection_completed_date_and_time",
+          "description": "Inspection Completed Date and Time",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "Inspected By",
+          "field": "inspected_by",
+          "description": "Inspector ID who performed the on-site Inspection",
+          "datatype": "text"
+        },
+        {
+          "name": "Inspection Type",
+          "field": "inspection_type",
+          "description": "Type of Inspection",
+          "datatype": "text"
+        },
+        {
+          "name": "Partial Inspection",
+          "field": "partial_inspection",
+          "description": "Partial Inspection Y/N",
+          "datatype": "text"
+        },
+        {
+          "name": "Trip Number",
+          "field": "trip_number",
+          "description": "Trip Number is the inspection number in the series of inspections at the same property (aka Reinspections)",
+          "datatype": "number"
+        },
+        {
+          "name": "Inspection Waived",
+          "field": "inspection_waived",
+          "description": "Inspection Waived Y/N",
+          "datatype": "text"
+        },
+        {
+          "name": "Inspection Waived Date and Time",
+          "field": "inspection_waived_date_and_time",
+          "description": "Inspection Waived Date and Time",
+          "datatype": "text"
+        },
+        {
+          "name": "Inspection Status",
+          "field": "inspection_status",
+          "description": "Status of Case - CANCELED; CLOSED; FAILED; HOLD; PASSED",
+          "datatype": "text"
+        },
+        {
+          "name": "Violation Primary Key",
+          "field": "violation_primary_key",
+          "description": "Violation Primary Key",
+          "datatype": "number"
+        },
+        {
+          "name": "Modified Date/Time",
+          "field": "modified_date_time",
+          "description": "Date and Time stamp when record was last updated in the database",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "Violation Complied Date",
+          "field": "violation_complied_date",
+          "description": "Violation Complied Date - null value = Uncomplied/Open Violation",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "Violation Comments",
+          "field": "violation_comments",
+          "description": "Violation Inspector Comments",
+          "datatype": "text"
+        },
+        {
+          "name": "Violation Code",
+          "field": "violation_code",
+          "description": "Predefined Violation Code",
+          "datatype": "text"
+        },
+        {
+          "name": "Violation Location",
+          "field": "violation_location",
+          "description": "Location of Violation at Property",
+          "datatype": "text"
+        },
+        {
+          "name": "Violation Date",
+          "field": "violation_date",
+          "description": "Violation Written Date",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "Violation Additional Comments",
+          "field": "violation_additional_comments",
+          "description": "Violation Inspector Additional Comments",
+          "datatype": "text"
+        },
+        {
+          "name": "Violation Additional Comments2",
+          "field": "violation_additional_comments2",
+          "description": "Violation Inspector Additional Comments2",
+          "datatype": "text"
+        },
+        {
+          "name": "Violation Sequence Number",
+          "field": "violation_sequence_number",
+          "description": "Sequence of Violations on an Inspection - Order Violations Written",
+          "datatype": "number"
+        },
+        {
+          "name": "Violation Status",
+          "field": "violation_status",
+          "description": "Violation Status - null value = Uncomplied/Open Violation",
+          "datatype": "text"
+        },
+        {
+          "name": "Violation Description",
+          "field": "violation_description",
+          "description": "Predefined Description of Violation Code",
+          "datatype": "text"
+        },
+        {
+          "name": "Violation Code Book Text",
+          "field": "violation_code_book_text",
+          "description": "Predefined Violation Code Book Text/Ordinance Text",
+          "datatype": "text"
+        },
+        {
+          "name": "MMRP Zone",
+          "field": "mmrp_zone",
+          "description": "Name of MMRP Zone",
+          "datatype": "text"
+        },
+        {
+          "name": "Street Number",
+          "field": "street_number",
+          "description": "Address Street Number",
+          "datatype": "number"
+        },
+        {
+          "name": "Pre-Direction",
+          "field": "pre_direction",
+          "description": "Address Pre-Direction",
+          "datatype": "text"
+        },
+        {
+          "name": "Street Name",
+          "field": "street_name",
+          "description": "Address Street Name",
+          "datatype": "text"
+        },
+        {
+          "name": "Suffix",
+          "field": "suffix",
+          "description": "Address Suffix",
+          "datatype": "text"
+        },
+        {
+          "name": "Post Direction",
+          "field": "post_direction",
+          "description": "Address Post Direction",
+          "datatype": "number"
+        },
+        {
+          "name": "Zip Code",
+          "field": "zip_code",
+          "description": "Address Zip Code",
+          "datatype": "number"
+        },
+        {
+          "name": "Community Area",
+          "field": "community_area",
+          "description": "Geography - Community Area",
+          "datatype": "number"
+        },
+        {
+          "name": "Ward",
+          "field": "ward",
+          "description": "Geography - Ward",
+          "datatype": "number"
+        },
+        {
+          "name": "X Coord",
+          "field": "x_coord",
+          "description": "X Coord - State Plane Eastern IL 1983",
+          "datatype": "number"
+        },
+        {
+          "name": "Y Coord",
+          "field": "y_coord",
+          "description": "Y Coord - State Plane Eastern IL 1983",
+          "datatype": "number"
+        },
+        {
+          "name": "Latitude",
+          "field": "latitude",
+          "description": "Latitude",
+          "datatype": "number"
+        },
+        {
+          "name": "Longitude",
+          "field": "longitude",
+          "description": "Longitude",
+          "datatype": "number"
+        },
+        {
+          "name": "Central Business District",
+          "field": "central_business_district",
+          "description": "Central Business District as described by Ordinance - \"Central Business District\" means the district consisting of those streets or parts of streets within the area bounded by a line as follows: beginning at the easternmost point of Division Street extended to Lake Michigan; then west on Division Street to LaSalle Street; then south on LaSalle Street to Chicago Avenue; then west on Chicago Avenue to Halsted Street; then south on Halsted Street to Roosevelt Road; then east on Roosevelt Road to its easternmost point extended to Lake Michigan; including parking spaces on both sides of the above-mentioned streets.",
+          "datatype": "text"
+        },
+        {
+          "name": "Address Key",
+          "field": "address_key",
+          "description": "Address Unique Key (use this column to link violations and inspections to MMRP Geographies data set - ADDRKEY)",
+          "datatype": "number"
+        },
+        {
+          "name": "Address Grouping Key",
+          "field": "address_grouping_key",
+          "description": "Address Group Unique Key (use this column to link violations and inspections to MMRP Geographies data set - ADDRGRPKEY).  An Address Group is a grouping of point addresses (ADDRKEY's) at the same property; example: the Daley Center is located on 4 bounding streets (Washington, Dearborn, Randolph and Clark) and each street has many point addresses for the Daley Center.  All point addresses on all four bounding streets are grouped using the same ADDRGRPKEY.  This field allows for ALL activity at a building to be grouped into one dataset.",
+          "datatype": "number"
+        },
+        {
+          "name": "Location",
+          "field": "location",
+          "description": "Geocoded Location based on Latitude/Longitude",
+          "datatype": "location"
+        }
+      ],
+      "metadata": {
+        "rdfSubject": "0",
+        "rdfClass": "",
+        "custom_fields": {
+          "Metadata": {
+            "Time Period": "2001-",
+            "Frequency": "Daily",
+            "Data Owner": "Department of Housing and Economic Development"
+          }
+        },
+        "rowIdentifier": "0",
+        "availableDisplayTypes": [
+          "table",
+          "fatrow",
+          "page"
+        ],
+        "renderTypeConfig": {
+          "visible": {
+            "table": true
+          }
+        }
+      },
+      "view_type": "tabular"
+    },
+    {
+      "id": "4dpw-9rts",
+      "name": "Micro-Market Recovery Program - Permits",
+      "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets.  This MMRP Permits dataset contains all Department of Buildings (DOB) Permits that have occured at properties falling within any MMRP Zone.  Permits, Cases and Violations can be linked to the MMRP Geographies dataset using ADDRKEY or ADDRGRPKEY.  To link Violations and Inspections to their Permits and Cases use Violation PERMITORCASEKEY to link to Permits APKEY_PERMIT and Cases APKEY_CASE.  For more information on the MMRP program, please see http://www.regionalhopi.org/content/city-chicago-micro-market-recovery-program-overview.",
+      "rows_updated_at": 1792213560,
+      "columns": [
+        {
+          "name": "Add By",
+          "field": "add_by",
+          "description": "Employee ID who added the record to the database",
+          "datatype": "text"
+        },
+        {
+          "name": "Add Date/Time",
+          "field": "add_date_time",
+          "description": "Date and Time stamp when record was added to the database",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "Modified Date/Time",
+          "field": "modified_date_time",
+          "description": "Date and Time stamp when record was last updated in the database",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "Permit Type Code",
+          "field": "permit_type_code",
+          "description": "Code of Permit Type",
+          "datatype": "text"
+        },
+        {
+          "name": "Permit Type Description",
+          "field": "permit_type_description",
+          "description": "Description of Permit Type",
+          "datatype": "text"
+        },
+        {
+          "name": "Permit Primary Key",
+          "field": "permit_primary_key",
+          "description": "Permit Primary Key (unique) Use this key to link to violations and inspections dataset - PERMITORCASEKEY.",
+          "datatype": "number"
+        },
+        {
+          "name": "Additional Permit Description",
+          "field": "additional_permit_description",
+          "description": "Additional Permit Description",
+          "datatype": "text"
+        },
+        {
+          "name": "Permit Number",
+          "field": "permit_number",
+          "description": "Permit Number",
+          "datatype": "text"
+        },
+        {
+          "name": "Permit Work Description",
+          "field": "permit_work_description",
+          "description": "Permit Work Description",
+          "datatype": "text"
+        },
+        {
+          "name": "Additional Permit Location",
+          "field": "additional_permit_location",
+          "description": "Additional Permit Location Information",
+          "datatype": "text"
+        },
+        {
+          "name": "Permit Issued Date/Time",
+          "field": "permit_issued_date_time",
+          "description": "Permit Issued Date and Time",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "Last Permit Activity Date/Time",
+          "field": "last_permit_activity_date_time",
+          "description": "Last date and time Permit record updated in database",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "Permit Status",
+          "field": "permit_status",
+          "description": "Status of Permit - O = Open; C = Complete; V = Void",
+          "datatype": "text"
+        },
+        {
+          "name": "Permit Work Type",
+          "field": "permit_work_type",
+          "description": "Permit Work Type",
+          "datatype": "text"
+        },
+        {
+          "name": "MMRP Zone",
+          "field": "mmrp_zone",
+          "description": "Name of MMRP Zone",
+          "datatype": "text"
+        },
+        {
+          "name": "Street Number",
+          "field": "street_number",
+          "description": "Address Street Number",
+          "datatype": "number"
+        },
+        {
+          "name": "Pre-Direction",
+          "field": "pre_direction",
+          "description": "Address Pre-Direction",
+          "datatype": "text"
+        },
+        {
+          "name": "Street Name",
+          "field": "street_name",
+          "description": "Address Street Name",
+          "datatype": "text"
+        },
+        {
+          "name": "Suffix",
+          "field": "suffix",
+          "description": "Address Suffix",
+          "datatype": "text"
+        },
+        {
+          "name": "Post Direction",
+          "field": "post_direction",
+          "description": "Address Post Direction",
+          "datatype": "number"
+        },
+        {
+          "name": "Zip Code",
+          "field": "zip_code",
+          "description": "Address Zip Code",
+          "datatype": "number"
+        },
+        {
+          "name": "Community Area",
+          "field": "community_area",
+          "description": "Geography - Community Area",
+          "datatype": "number"
+        },
+        {
+          "name": "Ward",
+          "field": "ward",
+          "description": "Geography - Ward",
+          "datatype": "number"
+        },
+        {
+          "name": "X Coord",
+          "field": "x_coord",
+          "description": "X Coord - State Plane Eastern IL 1983",
+          "datatype": "number"
+        },
+        {
+          "name": "Y Coord",
+          "field": "y_coord",
+          "description": "Y Coord - State Plane Eastern IL 1983",
+          "datatype": "number"
+        },
+        {
+          "name": "Latitude",
+          "field": "latitude",
+          "description": "Latitude",
+          "datatype": "number"
+        },
+        {
+          "name": "Longitude",
+          "field": "longitude",
+          "description": "Longitude",
+          "datatype": "number"
+        },
+        {
+          "name": "Central Business District",
+          "field": "central_business_district",
+          "description": "Central Business District as described by Ordinance - \"Central Business District\" means the district consisting of those streets or parts of streets within the area bounded by a line as follows: beginning at the easternmost point of Division Street extended to Lake Michigan; then west on Division Street to LaSalle Street; then south on LaSalle Street to Chicago Avenue; then west on Chicago Avenue to Halsted Street; then south on Halsted Street to Roosevelt Road; then east on Roosevelt Road to its easternmost point extended to Lake Michigan; including parking spaces on both sides of the above-mentioned streets.",
+          "datatype": "text"
+        },
+        {
+          "name": "Address Key",
+          "field": "address_key",
+          "description": "Address Unique Key (use this column to link permits to MMRP Geographies data set - ADDRKEY)",
+          "datatype": "number"
+        },
+        {
+          "name": "Address Grouping Key",
+          "field": "address_grouping_key",
+          "description": "Address Group Unique Key (use this column to link permits to MMRP Geographies data set - ADDRGRPKEY).   An Address Group is a grouping of point addresses (ADDRKEY's) at the same property; example: the Daley Center is located on 4 bounding streets (Washington, Dearborn, Randolph and Clark) and each street has many point addresses for the Daley Center.  All point addresses on all four bounding streets are grouped using the same ADDRGRPKEY.  This field allows for ALL activity at a building to be grouped into one dataset.",
+          "datatype": "number"
+        },
+        {
+          "name": "Location",
+          "field": "location",
+          "description": "Geocoded Location based on Latitude/Longitude",
+          "datatype": "location"
+        }
+      ],
+      "metadata": {
+        "rdfSubject": "0",
+        "rdfClass": "",
+        "custom_fields": {
+          "Metadata": {
+            "Time Period": "2001-",
+            "Frequency": "Daily",
+            "Data Owner": "Department of Housing and Economic Development"
+          }
+        },
+        "rowIdentifier": "0",
+        "availableDisplayTypes": [
+          "table",
+          "fatrow",
+          "page"
+        ],
+        "renderTypeConfig": {
+          "visible": {
+            "table": true
+          }
+        }
+      },
+      "view_type": "tabular"
+    },
+    {
+      "id": "b77m-uuhb",
+      "name": "Lending Equity - Residential Lending",
+      "description": "Pursuant to the City of Chicago <a href=\"https://chicago.legistar.com/LegislationDetail.aspx?ID=4994405&GUID=F8A03263-48F8-49BF-94B5-13AB94F33B02&Options=Advanced&Search=\">Municipal Code</a>, certain banks are required to report, and the City of Chicago Comptroller is required to make public, information related to lending equity. The <a href=\"https://data.cityofchicago.org/browse?limitTo=datasets&q=&sortBy=alpha&tags=lending+equity\">datasets in this series</a> and <a href=\"https://www.chicago.gov/city/en/depts/fin/supp_info/municipal-depositories-rfp.html\">additional information</a> on the Department of Finance portion of the City Web site, make up that public sharing of the data.\n\nThis dataset shows residential loan applications processed by responding banks.\n\nAnswers in some columns are coded. Please see the \"Filing Instructions Guide\" section of https://ffiec.cfpb.gov for the translations.\n\nFor some Number columns, nonsensical text values (e.g., values apparently answering different questions or those indicating no answer available, e.g., \"N/A\") have been removed in order to maintain the column type and therefore the ability to do numeric analysis of the responses. For original values, as submitted by each bank, please see the actual documents submitted at the \"additional information\" link above.",
+      "rows_updated_at": 1765815714,
+      "columns": [
+        {
+          "name": "Reporting Year",
+          "field": "reporting_year",
+          "description": "The year in which the record was reported, covering bank operations in the previous year.",
+          "datatype": "number"
+        },
+        {
+          "name": "Bank",
+          "field": "bank",
+          "description": "Name of bank submitting data for municipal depository RFP",
+          "datatype": "text"
+        },
+        {
+          "name": "RFP Source",
+          "field": "rfp_source",
+          "description": "RFP submission item data were drawn from.",
+          "datatype": "text"
+        },
+        {
+          "name": "Data Description",
+          "field": "data_description",
+          "description": "The specific data that the bank were required to submit.",
+          "datatype": "text"
+        },
+        {
+          "name": "Census Tract",
+          "field": "census_tract",
+          "description": "The Census Tract of the property whose loan application is described by the record.",
+          "datatype": "text"
+        },
+        {
+          "name": "Action Taken",
+          "field": "action_taken",
+          "description": "Indicates action taken on the  loan application by bank. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Total Units",
+          "field": "total_units",
+          "description": "Number of individual dwelling units related to the property secured by the  loan application.",
+          "datatype": "number"
+        },
+        {
+          "name": "Open End Line of Credit",
+          "field": "open_end_line_of_credit",
+          "description": "Indicate whether loan application is for an open line of credit. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Loan Type",
+          "field": "loan_type",
+          "description": "Wheter the loan or application is insured by the FHA,VA, RSA, or FSA.  See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Loan Purpose",
+          "field": "loan_purpose",
+          "description": "Purpose of  loan application. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Loan Amount",
+          "field": "loan_amount",
+          "description": "Amount of loan or amount applied for.",
+          "datatype": "number"
+        },
+        {
+          "name": "Application Date",
+          "field": "application_date",
+          "description": "Date of the loan application.",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "Interest Rate",
+          "field": "interest_rate",
+          "description": "Interest rate on the approved application or loan.",
+          "datatype": "number"
+        },
+        {
+          "name": "Loan Term (Months)",
+          "field": "loan_term_months",
+          "description": "Number of months after which the legal obligation will mature or terminate.",
+          "datatype": "number"
+        },
+        {
+          "name": "Total Points and Fees",
+          "field": "total_points_and_fees",
+          "description": "Total points and fees charges in connection with the loan.",
+          "datatype": "number"
+        },
+        {
+          "name": "Lien Status",
+          "field": "lien_status",
+          "description": "Whether the property is a first or subordinate lien. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Property Value",
+          "field": "property_value",
+          "description": "Value of property relied on that secured the loan.",
+          "datatype": "number"
+        },
+        {
+          "name": "Combined-Loan-value Ratio",
+          "field": "combined_loan_value_ratio",
+          "description": "Ratio of the total amount of debt that is secured by the property to value that was relied on.",
+          "datatype": "number"
+        },
+        {
+          "name": "Purchase Price",
+          "field": "purchase_price",
+          "description": "Purchase price of the property.",
+          "datatype": "number"
+        },
+        {
+          "name": "Down Payment Amount",
+          "field": "down_payment_amount",
+          "description": "Indicates the down payment amount of the property.",
+          "datatype": "number"
+        },
+        {
+          "name": "Reason for Denial (1)",
+          "field": "reason_for_denial_1",
+          "description": "Reason for denial of the application. There may be up to four reasons. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Reason for Denial (2)",
+          "field": "reason_for_denial_2",
+          "description": "Reason for denial of the application. There may be up to four reasons. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Reason for Denial (3)",
+          "field": "reason_for_denial_3",
+          "description": "Reason for denial of the application. There may be up to four reasons. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Reason for Denial (4)",
+          "field": "reason_for_denial_4",
+          "description": "Reason for denial of the application. There may be up to four reasons. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Applicant or Borrower (1)",
+          "field": "race_of_applicant_or_borrower_1",
+          "description": "Race of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Applicant or Borrower (2)",
+          "field": "race_of_applicant_or_borrower_2",
+          "description": "Race of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Applicant or Borrower (3)",
+          "field": "race_of_applicant_or_borrower_3",
+          "description": "Race of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Applicant or Borrower (4)",
+          "field": "race_of_applicant_or_borrower_4",
+          "description": "Race of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Applicant or Borrower (5)",
+          "field": "race_of_applicant_or_borrower_5",
+          "description": "Race of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Co-Applicant or Borrower (1)",
+          "field": "race_of_co_applicant_or_borrower_1",
+          "description": "Race of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Co-Applicant or Borrower (2)",
+          "field": "race_of_co_applicant_or_borrower_2",
+          "description": "Race of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Co-Applicant or Borrower (3)",
+          "field": "race_of_co_applicant_or_borrower_3",
+          "description": "Race of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Co-Applicant or Borrower (4)",
+          "field": "race_of_co_applicant_or_borrower_4",
+          "description": "Race of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Race of Co-Applicant or Borrower (5)",
+          "field": "race_of_co_applicant_or_borrower_5",
+          "description": "Race of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Applicant or Borrower (1)",
+          "field": "ethnicity_of_applicant_or_borrower_1",
+          "description": "Ethnicity of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Applicant or Borrower (2)",
+          "field": "ethnicity_of_applicant_or_borrower_2",
+          "description": "Ethnicity of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Applicant or Borrower (3)",
+          "field": "ethnicity_of_applicant_or_borrower_3",
+          "description": "Ethnicity of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Applicant or Borrower (4)",
+          "field": "ethnicity_of_applicant_or_borrower_4",
+          "description": "Ethnicity of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Applicant or Borrower (5)",
+          "field": "ethnicity_of_applicant_or_borrower_5",
+          "description": "Ethnicity of applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Co-Applicant or Borrower (1)",
+          "field": "ethnicity_of_co_applicant_or_borrower_1",
+          "description": "Ethnicity of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Co-Applicant or Borrower (2)",
+          "field": "ethnicity_of_co_applicant_or_borrower_2",
+          "description": "Ethnicity of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Co-Applicant or Borrower (3)",
+          "field": "ethnicity_of_co_applicant_or_borrower_3",
+          "description": "Ethnicity of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Co-Applicant or Borrower (4)",
+          "field": "ethnicity_of_co_applicant_or_borrower_4",
+          "description": "Ethnicity of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Ethnicity of Co-Applicant or Borrower (5)",
+          "field": "ethnicity_of_co_applicant_or_borrower_5",
+          "description": "Ethnicity of co-applicant or borrower. The person may list up to five values. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Sex of Applicant or Borrower",
+          "field": "sex_of_applicant_or_borrower",
+          "description": "Sex of applicant or borrower. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        },
+        {
+          "name": "Sex of Co-Applicant or Borrower",
+          "field": "sex_of_co_applicant_or_borrower",
+          "description": "Sex of co-applicant or borrower. See the dataset description for a link to the codes used.",
+          "datatype": "text"
+        }
+      ],
+      "metadata": {
+        "custom_fields": {
+          "Metadata": {
+            "Time Period": "2020-2024",
+            "Frequency": "Data are updated annually.",
+            "Data Owner": "Department of Finance"
+          }
+        },
+        "rowLabel": "Loan",
+        "availableDisplayTypes": [
+          "table",
+          "fatrow",
+          "page"
+        ]
+      },
+      "view_type": "tabular"
+    },
+    {
+      "id": "j4h8-ug9m",
+      "name": "Additional Dwelling Unit Preapproval Applications",
+      "description": "Applications for preapprovals for Additional Dwelling Units (ADUs) received by the Department of Housing pursuant to the December 2020 ADU Ordinance. After issuance of an ADU preapproval, the owner must obtain a building permit from the Department of Buildings before constructing an ADU.\n\nDue to changes in the underlying data, the previous version of <a href=\"https://data.cityofchicago.org/Buildings/Additional-Dwelling-Unit-Preapproval-Applications-/xbwc-ntpx/about_data\" target=\"_blank\" rel=\"noopener noreferrer\">ADU Preapproval Applications Dataset</a> is being retired. The historical dataset is still available for viewing but will no longer be updated. \n\nFor a map of the eligible areas, please see https://data.cityofchicago.org/Buildings/Additional-Dwelling-Unit-Areas-Map/n8dk-kjjn\n\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.",
+      "rows_updated_at": 1792195305,
+      "columns": [
+        {
+          "name": "ID",
+          "field": "id",
+          "description": "Application unique identifier",
+          "datatype": "number"
+        },
+        {
+          "name": "SUBMISSION_DATE",
+          "field": "submission_date",
+          "description": "Application submissions date",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "STATUS",
+          "field": "status",
+          "description": "Application current status",
+          "datatype": "text"
+        },
+        {
+          "name": "APPLICANT_FIRST_NAME",
+          "field": "applicant_first_name",
+          "description": "Applicant First Name",
+          "datatype": "text"
+        },
+        {
+          "name": "APPLICANT_LAST_NAME",
+          "field": "applicant_last_name",
+          "description": "Applicant Last Name",
+          "datatype": "text"
+        },
+        {
+          "name": "APPLICANT_ADDRESS",
+          "field": "applicant_address",
+          "description": "Applicant Mailing Address. Mailing address of the individual completing the application. The individual applying for the ADU pre-certification is not required to be the owner of the property.",
+          "datatype": "text"
+        },
+        {
+          "name": "APPLICANT_UNIT",
+          "field": "applicant_unit",
+          "description": "Applicant Mailing Address Unit",
+          "datatype": "text"
+        },
+        {
+          "name": "APPLICANT_CITY",
+          "field": "applicant_city",
+          "description": "Applicant Mailing Address City",
+          "datatype": "text"
+        },
+        {
+          "name": "APPLICANT_STATE",
+          "field": "applicant_state",
+          "description": "Applicant Mailing Address State",
+          "datatype": "text"
+        },
+        {
+          "name": "APPLICANT_ZIP",
+          "field": "applicant_zip",
+          "description": "Applicant Mailing Address Zip",
+          "datatype": "text"
+        },
+        {
+          "name": "PROPERTY_OWNER_FIRST_NAME",
+          "field": "property_owner_first_name",
+          "description": "Property owner first name if applicant is not the property owner.",
+          "datatype": "text"
+        },
+        {
+          "name": "PROPERTY_OWNER_LAST_NAME",
+          "field": "property_owner_last_name",
+          "description": "Property owner last name if applicant is not the property owner.",
+          "datatype": "text"
+        },
+        {
+          "name": "ADDRESS",
+          "field": "address",
+          "description": "Project Address",
+          "datatype": "text"
+        },
+        {
+          "name": "STREET_NUMBER",
+          "field": "street_number",
+          "description": "Project Address Street Number",
+          "datatype": "text"
+        },
+        {
+          "name": "STREET_DIRECTION",
+          "field": "street_direction",
+          "description": "Project Address Street Direction",
+          "datatype": "text"
+        },
+        {
+          "name": "STREET_NAME",
+          "field": "street_name",
+          "description": "Project Address Street Name",
+          "datatype": "text"
+        },
+        {
+          "name": "UNIT",
+          "field": "unit",
+          "description": "Project Address Unit",
+          "datatype": "text"
+        },
+        {
+          "name": "ZIP",
+          "field": "zip",
+          "description": "Project Address Zip Code",
+          "datatype": "text"
+        },
+        {
+          "name": "WARD",
+          "field": "ward",
+          "description": "Project Address Ward",
+          "datatype": "number"
+        },
+        {
+          "name": "ZONING",
+          "field": "zoning",
+          "description": "Project Address Zoning Class",
+          "datatype": "text"
+        },
+        {
+          "name": "LATITUDE",
+          "field": "latitude",
+          "description": "The latitude of the property",
+          "datatype": "number"
+        },
+        {
+          "name": "LONGITUDE",
+          "field": "longitude",
+          "description": "The longitude of the property",
+          "datatype": "number"
+        },
+        {
+          "name": "LOCATION",
+          "field": "location",
+          "description": "The location of the property in a format that allows for mapping and other geographic analysis on this data portal.",
+          "datatype": "point"
+        },
+        {
+          "name": "COACH_HOUSE",
+          "field": "coach_house",
+          "description": "Indicates whether the application is for a coach house.",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "LABOR_REQUIREMENT",
+          "field": "labor_requirement",
+          "description": "Acknowledgement of the labor requirement for coach house applications. Always 'Yes' for coach house applications.",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "PRINCIPAL_BUILDING_REQUIREMENT",
+          "field": "principal_building_requirement",
+          "description": "Acknowledgement of the principal building requirement for coach house applications. Always 'Yes' for coach house applications.",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "CONVERSION_UNIT",
+          "field": "conversion_unit",
+          "description": "Indicates whether the application is for a conversion unit.",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "PRINCIPAL_BUILDING_BUILT_YEAR",
+          "field": "principal_building_built_year",
+          "description": "Year the principal building was built. Only applicable if applying for a conversion unit.",
+          "datatype": "number"
+        },
+        {
+          "name": "DWELLING_UNITS_IN_LOT",
+          "field": "dwelling_units_in_lot",
+          "description": "Number of dwelling units that are currently on the lot or will be on the lot once the principal building is constructed. Proposed ADUs are not included in this count.",
+          "datatype": "number"
+        },
+        {
+          "name": "MAX_NUMBER_OF_ADU_ALLOWED",
+          "field": "max_number_of_adu_allowed",
+          "description": "Maximum number of conversion units allowed",
+          "datatype": "number"
+        },
+        {
+          "name": "MAX_NUMBER_COACH_HOUSE_UNITS_ALLOWED",
+          "field": "max_number_coach_house_units_allowed",
+          "description": "Maximum number of coach house units allowed. Always 1 if applying for coach house.",
+          "datatype": "number"
+        },
+        {
+          "name": "ADU_APPLYING_FOR",
+          "field": "adu_applying_for",
+          "description": "Number of ADUs applying for.",
+          "datatype": "number"
+        },
+        {
+          "name": "NUMBER_AFFORDABLE_UNITS_REQUIRED",
+          "field": "number_affordable_units_required",
+          "description": "Number of affordable units required. For property owners adding two or more ADUs, half of the new ADUs (rounding down) must be rented to a tenant making 60% of the Area Median Income (AMI) or less, at a rate considered to be affordable. ",
+          "datatype": "number"
+        },
+        {
+          "name": "FEE_AFFORDABLE_UNITS_REQUIRED",
+          "field": "fee_affordable_units_required",
+          "description": "Fee required for affordable units",
+          "datatype": "number"
+        },
+        {
+          "name": "ACKNOWLEDGE_WILL_REQUIRE_AFFORDABLE_ADUS",
+          "field": "acknowledge_will_require_affordable_adus",
+          "description": "Acknowledge that the property will require affordable ADUs.",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "ALDERMAN",
+          "field": "alderman",
+          "description": "Name of the Alderman for the WARD at the time of submission.",
+          "datatype": "text"
+        },
+        {
+          "name": "PROOF_OF_RESIDENCY_YN",
+          "field": "proof_of_residency_yn",
+          "description": "References if proof of residency documentation was attached to the application",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "RECORDING_DEED_YN",
+          "field": "recording_deed_yn",
+          "description": "References if ADU Affordability Covenant was attached to the application.",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "AFFIDAVIT_YN",
+          "field": "affidavit_yn",
+          "description": "References if Annual Affordability Compliance Affidavit was attached to the application.",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "PROPERTY_OWNER_YN",
+          "field": "property_owner_yn",
+          "description": "Is the applicant the property owner?",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "SUBMITTER_ROLE",
+          "field": "submitter_role",
+          "description": "If not the property owner, then what is the role of the submitter?",
+          "datatype": "text"
+        },
+        {
+          "name": "PROPERTY_OWNER_OCCUPIED",
+          "field": "property_owner_occupied",
+          "description": "Indicates whether the property is owner-occupied. ",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "ACKNOWLEDGE_NO_SHARED",
+          "field": "acknowledge_no_shared",
+          "description": "Acknowledgement that ADUs cannot be used for short-term leases or vacation rentals (e.g., Airbnb). Always 'Yes' unless the application was canceled before submission.",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "HAS_ONE_APPLIED_PREVIOUSLY",
+          "field": "has_one_applied_previously",
+          "description": "Indicates whether, to the submitter's knowledge, an ADU application has previously been submitted for this address.",
+          "datatype": "checkbox"
+        },
+        {
+          "name": "USER_AMENDED_DATE",
+          "field": "user_amended_date",
+          "description": "Date when the application was last updated or amended.",
+          "datatype": "calendar_date"
+        },
+        {
+          "name": "ACTION_DATE",
+          "field": "action_date",
+          "description": "Date when the current application status was assigned.",
+          "datatype": "calendar_date"
+        }
+      ],
+      "metadata": {
+        "rdfSubject": "0",
+        "rdfClass": "",
+        "custom_fields": {
+          "Metadata": {
+            "Time Period": "April 2026-Present",
+            "Changes and Other Historical Information Useful to Understanding This Dataset": "https://www.google.com/search?q=site:data.cityofchicago.org/stories+\"Related+dataset+ID+s\"+\"j4h8-ug9m\"",
+            "Data Owner": "Department of Housing"
+          }
+        },
+        "rowIdentifier": 643259540,
+        "rowLabel": "ADU Preapproval Application",
+        "availableDisplayTypes": [
+          "table",
+          "fatrow",
+          "page"
+        ]
+      },
+      "view_type": "tabular"
+    }
+  ]
+}

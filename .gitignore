@@ -1,0 +1,129 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / environment (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Node
+node_modules/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Data: do not embed large source datasets; acquire via automated scripts
+data/raw/
+data/cache/
+data/*.zip
+# 88 MB geography lookup (re-fetched by scripts/download_data.py acs); codebooks in data/docs stay tracked
+data/docs/acs/Geos*.txt
+*.parquet
+*.gpkg
+*.shp
+*.geojson.gz
+*.rds
+
+# Logs / temp
+*.log
+tmp/
+.claude/
+
+# Large raw Chicago permit extracts (re-download via chicago-adus/scripts)
+chicago-adus/Building_Permits_*.csv
+chicago-adus/denominator_sources_*/*.zip
+*.csv
+*.geojson
+
+# Large/derived data that must not be committed (see data/README.md)
+*.zip
+*.rds
+
+# Compact extracts that the Chicago near-rail parking analysis runs from (about 5 MB; see data/README.md there)
+!prototypes/parking_demand/chicago_rail_permits/data/*.csv
+
+# Compact aggregate outputs for the Missing Middle ACS/PUMA cross-check (source microdata stays ignored)
+!prototypes/missing_middle/illinois/output/acs_attached_detached_raw.csv
+!prototypes/missing_middle/illinois/output/acs_attached_detached_gap.csv
+!prototypes/missing_middle/illinois/output/acs_puma_crosswalk.csv
+!prototypes/missing_middle/illinois/output/acs_puma_weighted_totals.csv
+!prototypes/missing_middle/illinois/output/acs_puma_unmatched.csv
+!prototypes/missing_middle/illinois/output/acs_puma_reconciliation.csv
+!prototypes/missing_middle/illinois/output/pilot_lincoln_valley_footprints.csv
+!prototypes/missing_middle/illinois/output/lincoln_valley_candidate_sales_by_year.csv
+!prototypes/parking_demand/chicago_rail_permits/data/*.geojson
+
+# Compact aggregate outputs from the standalone Missing Middle statewide model
+!prototypes/missing_middle/statewide/county_names.csv
+!prototypes/missing_middle/statewide/acs_price_ratio.csv
+!prototypes/missing_middle/statewide/home_price_points.csv
+!prototypes/missing_middle/statewide/lot_fit.csv
+!prototypes/missing_middle/statewide/height_fit.csv
+!prototypes/missing_middle/statewide/profit_*.csv
+!prototypes/missing_middle/statewide/output/*.csv
+!prototypes/market_environment/output/results_table.csv
+# Compact derived rates shared by scenario models and clean-checkout tests
+!prototypes/completion_timing/output/completion_rates.csv
+!prototypes/new_construction_values_il/output/by_county.csv
+
+# Small hand-curated input tables for Illinois parking and TOD prototypes
+!prototypes/parking_il/reform_cities.csv
+!prototypes/tod_il/data/*.csv
+!prototypes/fees_il/data/*.csv
+!prototypes/parking_il/il_municipal_parking_minimums.csv
+
+# Small input tables the portable state model needs (states/); its CSV outputs stay ignored
+!states/_template/borrowed/*.csv
+!states/*/local_data/*.csv
+!states/il_reread/*.csv
+
+# Local transit preview
+/prototypes/tod_il/output/transit_map.html
+/prototypes/tod_il/output/transit_map_files/
+
+# Date of the snapshot rebuild_inputs.sh is working on
+chicago-adus/.rebuild_snapshot
+
+# Small aggregate model outputs that the documents link to (no property-level records)
+!prototypes/fees_il/output/sensitivity.csv
+!prototypes/fees_il/output/by_county.csv
+!prototypes/fees_il/output/demolition_rates.csv
+!prototypes/market_environment/output/market_presets.csv
+!prototypes/outcomes_il/output/acl_tract_change.csv
+!prototypes/outcomes_il/output/baseline_cohorts.csv
+!prototypes/outcomes_il/output/baseline_completions_by_year.csv
+!prototypes/outcomes_il/output/outcomes.csv
+!prototypes/parking_il/output/sensitivity.csv
+!prototypes/parking_il/output/no_state_law_sensitivity.csv
+!prototypes/tod_il/output/block_projection_demolition_sensitivity.csv
+!prototypes/tod_il/output/block_projection_range.csv
+!prototypes/tod_il/output/block_projection_il.csv
+!prototypes/tod_il/output/block_projection_displacement.csv
+!replication/freemark/areas_by_district.csv
+!replication/freemark/long_*.csv
+
+# Local editor backups
+*.bak

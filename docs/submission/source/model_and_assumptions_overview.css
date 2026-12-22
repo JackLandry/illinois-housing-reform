@@ -1,0 +1,5 @@
+/* Larger type for the Overview only; the 4-page comparison keeps the sizes in print.css. */
+body { font-size: 12pt; }
+h1 { font-size: 16pt; } h2 { font-size: 13.5pt; } h3 { font-size: 12pt; }
+table { font-size: 10.5pt; }
+code { font-size: 10pt; }

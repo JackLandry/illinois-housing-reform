@@ -1,0 +1,717 @@
+place_key,county,place,one,small,large,region,low_density_growth,band,residential,other,greenfield,infill,method
+60287,17197,Plainfield village,2365,0,0,"Kane, Kendall, Lake, McHenry, Will",0.6463,60-100,284.3987,289.1313,1157.7417,633.7283,scenario
+14000,17031,Chicago,1812,2723,19833,Chicago,0.0008,0-10,868.7567,207.4983,0.0000,735.7450,Cook parcel mix
+84038,17093,Yorkville,1622,0,48,"Kane, Kendall, Lake, McHenry, Will",0.6909,60-100,195.0506,198.2964,848.9221,379.7309,scenario
+03012,17089,Aurora,1333,66,22,"Kane, Kendall, Lake, McHenry, Will",0.2428,10-30,538.8423,162.9649,153.2485,477.9443,scenario
+23074,17089,Elgin,1158,0,294,"Kane, Kendall, Lake, McHenry, Will",0.4891,30-60,91.1704,141.5704,452.5719,472.6874,scenario
+51622,17043,Naperville,1144,58,840,DuPage,0.2310,10-30,462.4423,139.8588,125.1524,416.5464,scenario
+38570,17197,Joliet,1006,116,516,"Kane, Kendall, Lake, McHenry, Will",0.3927,30-60,79.2033,122.9878,315.6834,488.1255,scenario
+56887,17093,Oswego village,895,159,924,"Kane, Kendall, Lake, McHenry, Will",0.5530,30-60,70.4642,109.4175,395.4931,319.6252,scenario
+36750,17111,Huntley village,872,0,106,"Kane, Kendall, Lake, McHenry, Will",0.6717,60-100,104.8608,106.6057,443.7068,216.8267,scenario
+70720,17089,South Elgin village,794,0,144,"Kane, Kendall, Lake, McHenry, Will",0.5524,30-60,62.5123,97.0699,350.4443,283.9735,scenario
+32525,17089,Hampshire village,716,2,120,"Kane, Kendall, Lake, McHenry, Will",0.8465,60-100,86.1013,87.5340,459.1305,83.2342,scenario
+82855,17111,Wonder Lake village,712,36,57,"Kane, Kendall, Lake, McHenry, Will",0.7301,60-100,85.6203,87.0450,393.7925,145.5422,scenario
+00685,17111,Algonquin village,696,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5384,30-60,54.7967,85.0889,299.4286,256.6857,scenario
+17887,17111,Crystal Lake,636,2,507,"Kane, Kendall, Lake, McHenry, Will",0.3723,30-60,50.0729,77.7537,189.2019,318.9715,scenario
+52584,17197,New Lenox village,621,0,88,"Kane, Kendall, Lake, McHenry, Will",0.7051,60-100,74.6772,75.9199,331.6699,138.7330,scenario
+51349,17097,Mundelein village,601,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5459,30-60,47.3173,73.4748,262.1467,218.0612,scenario
+44225,17197,Lockport,563,12,320,"Kane, Kendall, Lake, McHenry, Will",0.2420,10-30,227.5831,68.8291,64.5276,202.0602,scenario
+42795,17031,Lemont village,532,48,0,Suburban Cook,0.4106,30-60,47.2272,0.0000,290.3081,194.4648,Cook parcel mix
+county17119,17119,Madison County Part Unincorporated Area,516,0,0,Madison and St. Clair,0.8280,60-100,62.0506,63.0832,323.6203,67.2459,scenario
+27624,17197,Frankfort village,501,0,0,"Kane, Kendall, Lake, McHenry, Will",0.7839,60-100,60.2468,61.2494,297.4921,82.0117,scenario
+07133,17197,Bolingbrook village,492,0,320,"Kane, Kendall, Lake, McHenry, Will",0.6258,60-100,59.1646,60.1491,233.2305,139.4559,scenario
+55249,17163,O'Fallon,461,131,298,Madison and St. Clair,0.6979,60-100,55.4367,56.3592,243.7021,105.5020,scenario
+59988,17089,Pingree Grove village,459,78,104,"Kane, Kendall, Lake, McHenry, Will",0.2215,10-30,185.5429,56.1147,48.1399,169.2026,scenario
+county17201,17201,Winnebago County Unincorporated Area,439,13,0,Other Illinois,0.7350,60-100,52.7911,53.6696,244.4202,88.1190,scenario
+72000,17167,Springfield,436,170,11,Other Illinois,0.2437,10-30,176.2455,53.3028,50.3052,156.1465,scenario
+06613,17113,Bloomington,420,58,192,Other Illinois,0.2643,10-30,169.7778,51.3468,52.5578,146.3177,scenario
+county17043,17043,DuPage County Unincorporated Area,409,0,0,DuPage,0.3429,30-60,32.2009,50.0020,112.0463,214.7507,scenario
+53234,17113,Normal town,396,22,104,Other Illinois,0.2874,10-30,160.0762,48.4127,53.8966,133.6146,scenario
+46357,17197,Manhattan village,394,16,12,"Kane, Kendall, Lake, McHenry, Will",0.7221,60-100,47.3797,48.1682,215.5113,82.9408,scenario
+23620,17043,Elmhurst,385,4,0,DuPage,0.0426,0-10,137.5000,47.0679,8.5326,191.8995,scenario
+22931,17089,Elburn village,367,0,0,"Kane, Kendall, Lake, McHenry, Will",0.6626,60-100,44.1329,44.8673,184.1989,93.8009,scenario
+12476,17197,Channahon village,354,12,0,"Kane, Kendall, Lake, McHenry, Will",0.6706,60-100,42.5696,43.2780,179.8347,88.3177,scenario
+56640,17031,Orland Park village,325,0,0,Suburban Cook,0.4834,30-60,31.7669,2.4436,185.7143,105.0752,Cook parcel mix
+46136,17019,Mahomet village,324,32,116,Other Illinois,0.5010,30-60,25.5088,39.6104,129.6965,129.1844,scenario
+42405,17101,Lawrenceville,314,0,0,Other Illinois,0.7498,60-100,37.7595,38.3878,178.3390,59.5137,scenario
+76199,17119,Troy,311,49,60,Madison and St. Clair,0.3945,30-60,24.4853,38.0211,98.0423,150.4513,scenario
+77005,17019,Urbana,300,6,66,Other Illinois,0.3601,30-60,23.6193,36.6763,86.3251,153.3793,scenario
+county17197,17197,Will County Unincorporated Area,296,0,0,"Kane, Kendall, Lake, McHenry, Will",0.8526,60-100,35.5949,36.1873,191.1702,33.0477,scenario
+68003,17031,Schaumburg village,295,50,146,Suburban Cook,0.0000,0-10,5.4128,106.2271,0.6766,182.6835,Cook parcel mix
+04013,17043,Bartlett village,289,0,0,DuPage,0.4064,30-60,22.7532,35.3315,93.8450,137.0703,scenario
+65000,17201,Rockford,282,79,0,Other Illinois,0.2785,10-30,113.9937,34.4757,37.1869,96.3438,scenario
+county17111,17111,McHenry County Unincorporated Area,281,2,0,"Kane, Kendall, Lake, McHenry, Will",0.7923,60-100,33.7911,34.3534,168.6555,44.1999,scenario
+75484,17031,Tinley Park village,274,30,131,Suburban Cook,0.0270,0-10,3.8411,166.4486,40.9720,62.7383,Cook parcel mix
+35835,17197,Homer Glen village,262,0,0,"Kane, Kendall, Lake, McHenry, Will",0.8264,60-100,31.5063,32.0306,164.0017,34.4613,scenario
+33630,17097,Hawthorn Woods village,251,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,30.1835,30.6858,190.1306,0.0000,scenario
+county17163,17163,St. Clair County Part Unincorporated Area,251,0,0,Madison and St. Clair,0.7725,60-100,30.1835,30.6858,146.8777,43.2529,scenario
+69524,17163,Shiloh village,250,76,116,Madison and St. Clair,0.1677,10-30,101.0582,30.5636,19.8533,98.5249,scenario
+county17097,17097,Lake County Part Unincorporated Area,249,0,0,"Kane, Kendall, Lake, McHenry, Will",0.6226,60-100,29.9430,30.4413,117.4388,71.1769,scenario
+53442,17089,North Aurora village,248,116,260,"Kane, Kendall, Lake, McHenry, Will",0.3036,30-60,19.5253,30.3190,60.1654,137.9903,scenario
+29171,17089,Gilberts village,247,20,90,"Kane, Kendall, Lake, McHenry, Will",0.5456,30-60,19.4465,30.1968,107.6855,89.6712,scenario
+62367,17001,Quincy,243,41,0,Other Illinois,0.1864,10-30,98.2286,29.7078,21.4455,93.6181,scenario
+20591,17043,Downers Grove village,239,0,180,DuPage,0.0377,0-10,85.3571,29.2188,4.6913,119.7328,scenario
+83245,17043,Woodridge village,231,2,0,DuPage,0.1605,10-30,93.3778,28.2407,17.5541,91.8274,scenario
+12385,17019,Champaign,228,5,1980,Other Illinois,0.0667,0-10,81.4286,27.8740,7.9224,110.7751,scenario
+83349,17111,Woodstock,225,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5347,30-60,17.7145,27.5072,96.1300,83.6483,scenario
+county17117,17117,Macoupin County Unincorporated Area,223,0,0,Other Illinois,0.9638,60-100,26.8165,27.2627,162.8103,6.1105,scenario
+29938,17031,Glenview village,222,4,62,Suburban Cook,0.0000,0-10,180.1132,2.0943,4.1887,35.6038,Cook parcel mix
+45031,17201,Loves Park,221,8,8,Other Illinois,0.1943,10-30,89.3354,27.0182,20.3301,84.3162,scenario
+05092,17007,Belvidere,219,22,0,Other Illinois,0.5034,30-60,17.2421,26.7737,88.0842,86.9000,scenario
+74223,17037,Sycamore,218,80,23,Other Illinois,0.5038,30-60,17.1633,26.6514,87.7482,86.4370,scenario
+80125,17089,West Dundee village,207,0,80,"Kane, Kendall, Lake, McHenry, Will",0.8348,60-100,24.8924,25.3066,130.8995,25.9015,scenario
+69758,17197,Shorewood village,204,0,0,"Kane, Kendall, Lake, McHenry, Will",0.4807,30-60,16.0611,24.9399,78.3534,84.6456,scenario
+39883,17097,Kildeer village,203,18,0,"Kane, Kendall, Lake, McHenry, Will",0.7726,60-100,24.4114,24.8176,118.8000,34.9710,scenario
+59000,17143,Peoria,197,0,0,Other Illinois,0.2440,10-30,79.6339,24.0841,22.7578,70.5242,scenario
+county17085,17085,Jo Daviess County Unincorporated Area,191,0,0,Other Illinois,0.9620,60-100,22.9684,23.3506,139.1823,5.4988,scenario
+45694,17111,McHenry,190,4,938,"Kane, Kendall, Lake, McHenry, Will",0.4360,30-60,14.9589,23.2283,66.1920,85.6208,scenario
+79150,17133,Waterloo,189,8,0,Other Illinois,0.1250,10-30,76.4000,23.1060,11.1867,78.3072,scenario
+county17027,17027,Clinton County Unincorporated Area,188,0,0,Other Illinois,0.9124,60-100,22.6076,22.9838,129.9326,12.4760,scenario
+66703,17089,St. Charles,184,59,337,"Kane, Kendall, Lake, McHenry, Will",0.5301,30-60,14.4865,22.4948,77.9303,69.0884,scenario
+45421,17031,Lynwood village,182,0,0,Suburban Cook,0.6743,60-100,1.9259,0.0000,157.9259,22.1481,Cook parcel mix
+county17093,17093,Kendall County Unincorporated Area,181,0,0,"Kane, Kendall, Lake, McHenry, Will",0.9795,60-100,21.7658,22.1280,134.2949,2.8112,scenario
+35307,17043,Hinsdale village,177,0,0,DuPage,0.6626,60-100,21.2848,21.6390,88.8407,45.2355,scenario
+county17089,17089,Kane County Unincorporated Area,177,0,0,"Kane, Kendall, Lake, McHenry, Will",0.8295,60-100,21.2848,21.6390,111.2224,22.8537,scenario
+04078,17089,Batavia,177,24,80,"Kane, Kendall, Lake, McHenry, Will",0.2995,10-30,71.5492,21.6390,25.0989,58.7129,scenario
+67860,17019,Savoy village,174,0,29,Other Illinois,0.2050,10-30,70.3365,21.2722,16.8902,65.5011,scenario
+78227,17097,Volo village,169,24,300,"Kane, Kendall, Lake, McHenry, Will",0.4464,30-60,13.3055,20.6610,60.2779,74.7556,scenario
+78929,17043,Warrenville,169,22,48,DuPage,0.7779,60-100,20.3228,20.6610,99.5795,28.4367,scenario
+09447,17097,Buffalo Grove village,165,0,0,"Kane, Kendall, Lake, McHenry, Will",0.4542,30-60,12.9906,20.1719,59.8787,71.9587,scenario
+60352,17093,Plano,162,4,0,"Kane, Kendall, Lake, McHenry, Will",0.6140,60-100,19.4810,19.8052,75.3506,47.3632,scenario
+county17139,17139,Moultrie County Unincorporated Area,157,2,0,Other Illinois,0.9872,60-100,18.8797,19.1939,117.4057,1.5206,scenario
+43770,17097,Lindenhurst village,156,22,78,"Kane, Kendall, Lake, McHenry, Will",0.0749,0-10,55.7143,19.0717,6.0826,75.1315,scenario
+47397,17119,Maryville village,151,0,0,Madison and St. Clair,0.6139,60-100,18.1582,18.4604,70.2168,44.1646,scenario
+16470,17037,Cortland town,150,0,0,Other Illinois,0.5920,30-60,11.8096,18.3381,70.9525,48.8997,scenario
+80242,17031,Western Springs village,147,0,15,Suburban Cook,0.0000,0-10,68.4783,3.6522,0.0000,74.8696,Cook parcel mix
+46916,17199,Marion,144,246,15,Other Illinois,0.3357,30-60,11.3373,17.6046,38.6289,76.4293,scenario
+74574,17021,Taylorville,143,0,0,Other Illinois,0.2294,10-30,57.8053,17.4824,15.5347,52.1777,scenario
+county17099,17099,LaSalle County Unincorporated Area,140,0,0,Other Illinois,0.8477,60-100,16.8354,17.1156,89.9025,16.1465,scenario
+12684,17167,Chatham village,140,12,23,Other Illinois,0.4902,30-60,11.0223,17.1156,54.8353,57.0268,scenario
+53481,17031,Northbrook village,139,26,152,Suburban Cook,0.1929,10-30,56.1055,0.5055,4.0436,78.3455,Cook parcel mix
+29639,17119,Glen Carbon village,139,0,0,Madison and St. Clair,0.5192,30-60,10.9436,16.9933,57.6617,53.4014,scenario
+22697,17119,Edwardsville,135,11,77,Madison and St. Clair,0.6397,60-100,16.2342,16.5043,65.4158,36.8457,scenario
+07471,17091,Bourbonnais village,134,8,0,Other Illinois,0.5530,30-60,10.5499,16.3821,59.2035,47.8645,scenario
+74119,17163,Swansea village,129,0,240,Madison and St. Clair,0.6258,60-100,15.5127,15.7708,61.1505,36.5660,scenario
+47423,17163,Mascoutah,129,22,250,Madison and St. Clair,0.5866,30-60,10.1563,15.7708,60.4640,42.6089,scenario
+41326,17111,Lakemoor village,128,0,0,"Kane, Kendall, Lake, McHenry, Will",0.2809,10-30,51.7418,15.6485,17.0252,43.5845,scenario
+28872,17089,Geneva,126,0,0,"Kane, Kendall, Lake, McHenry, Will",0.1980,10-30,50.9333,15.4040,11.8108,47.8518,scenario
+11592,17111,Cary village,126,4,74,"Kane, Kendall, Lake, McHenry, Will",0.2204,10-30,50.9333,15.4040,13.1503,46.5123,scenario
+county17167,17167,Sangamon County Unincorporated Area,125,2,24,Other Illinois,0.8638,60-100,15.0316,15.2818,81.7867,12.8999,scenario
+county17113,17113,McLean County Part Unincorporated Area,125,6,0,Other Illinois,0.9441,60-100,15.0316,15.2818,89.3980,5.2885,scenario
+49854,17197,Mokena village,122,0,0,"Kane, Kendall, Lake, McHenry, Will",0.3157,30-60,9.6052,14.9150,30.7743,66.7055,scenario
+44407,17043,Lombard village,122,0,445,DuPage,0.2361,10-30,49.3164,14.9150,13.6390,44.1296,scenario
+02154,17031,Arlington Heights village,120,0,402,Suburban Cook,0.0867,0-10,64.3373,1.4458,2.1687,52.0482,Cook parcel mix
+07744,17091,Bradley village,119,0,0,Other Illinois,0.4621,30-60,9.3690,14.5483,43.9341,51.1486,scenario
+11644,17163,Caseyville village,119,2,0,Madison and St. Clair,0.6368,60-100,14.3101,14.5483,57.3983,32.7434,scenario
+34722,17097,Highland Park,118,0,368,"Kane, Kendall, Lake, McHenry, Will",0.1738,10-30,47.6995,14.4260,9.7133,46.1612,scenario
+41105,17097,Lake Forest,118,0,63,"Kane, Kendall, Lake, McHenry, Will",0.5814,30-60,9.2902,14.4260,54.8171,39.4667,scenario
+67548,17037,Sandwich,117,2,0,Other Illinois,0.5177,30-60,9.2115,14.3037,48.3991,45.0856,scenario
+county17143,17143,Peoria County Part Unincorporated Area,116,0,0,Other Illinois,0.8946,60-100,13.9494,14.1815,78.6094,9.2597,scenario
+01595,17097,Antioch village,115,0,0,"Kane, Kendall, Lake, McHenry, Will",0.7809,60-100,13.8291,14.0592,68.0276,19.0841,scenario
+28898,17037,Genoa,114,0,0,Other Illinois,0.4026,30-60,8.9753,13.9370,36.6717,54.4160,scenario
+50218,17089,Montgomery village,114,34,108,"Kane, Kendall, Lake, McHenry, Will",0.6251,60-100,13.7089,13.9370,53.9820,32.3721,scenario
+county17019,17019,Champaign County Part Unincorporated Area,114,0,0,Other Illinois,0.9418,60-100,13.7089,13.9370,81.3293,5.0249,scenario
+00243,17043,Addison village,113,8,103,DuPage,0.2322,10-30,45.6783,13.8147,12.4227,41.0843,scenario
+county17005,17005,Bond County Unincorporated Area,113,0,0,Other Illinois,1.0000,60-100,13.5886,13.8147,85.5967,0.0000,scenario
+county17179,17179,Tazewell County Unincorporated Area,113,2,0,Other Illinois,0.8517,60-100,13.5886,13.8147,72.9026,12.6940,scenario
+county17133,17133,Monroe County Unincorporated Area,112,0,0,Other Illinois,0.9685,60-100,13.4684,13.6925,82.1625,2.6767,scenario
+73391,17089,Sugar Grove village,111,0,0,"Kane, Kendall, Lake, McHenry, Will",0.6818,60-100,13.3481,13.5702,57.3263,26.7554,scenario
+82075,17031,Wilmette village,107,0,0,Suburban Cook,0.0182,0-10,95.6972,1.5070,0.7535,9.0423,Cook parcel mix
+77694,17097,Vernon Hills village,107,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5290,30-60,8.4242,13.0812,45.2270,40.2676,scenario
+county17145,17145,Perry County,106,0,0,Other Illinois,0.9910,60-100,12.7468,12.9589,79.5682,0.7260,scenario
+66066,17097,Round Lake Park village,104,0,0,"Kane, Kendall, Lake, McHenry, Will",0.0000,0-10,37.1429,12.7144,0.0000,54.1427,scenario
+46786,17111,Marengo,103,56,0,"Kane, Kendall, Lake, McHenry, Will",0.6440,60-100,12.3861,12.5922,50.2447,27.7771,scenario
+43250,17097,Libertyville village,103,7,44,"Kane, Kendall, Lake, McHenry, Will",0.5098,30-60,8.1093,12.5922,41.9590,40.3395,scenario
+county17083,17083,Jersey County Unincorporated Area,102,0,0,Other Illinois,0.9762,60-100,12.2658,12.4699,75.4289,1.8353,scenario
+56926,17099,Ottawa,102,30,0,Other Illinois,0.4822,30-60,8.0306,12.4699,39.2988,42.2007,scenario
+41742,17097,Lake Zurich village,101,18,0,"Kane, Kendall, Lake, McHenry, Will",0.3283,30-60,7.9518,12.3477,26.4967,54.2038,scenario
+county17173,17173,Shelby County Unincorporated Area,101,0,0,Other Illinois,0.9940,60-100,12.1456,12.3477,76.0455,0.4613,scenario
+county17015,17015,Carroll County Unincorporated Area,100,0,0,Other Illinois,0.9578,60-100,12.0253,12.2254,72.5524,3.1969,scenario
+30094,17119,Godfrey village,99,14,0,Madison and St. Clair,0.4138,30-60,7.7944,12.1032,32.7317,46.3708,scenario
+county17091,17091,Kankakee County Unincorporated Area,97,0,0,Other Illinois,0.5606,30-60,7.6369,11.8587,43.4468,34.0577,scenario
+county17141,17141,Ogle County Unincorporated Area,96,0,0,Other Illinois,0.9139,60-100,11.5443,11.7364,66.4562,6.2631,scenario
+79163,17037,Waterman village,96,0,0,Other Illinois,0.7757,60-100,11.5443,11.7364,56.4084,16.3109,scenario
+county17031,17031,Cook County Part Unincorporated Area,94,0,0,Suburban Cook,0.2834,10-30,32.9770,1.5410,22.1902,37.2918,Cook parcel mix
+county17161,17161,Rock Island County Unincorporated Area,93,0,0,Other Illinois,0.8329,60-100,11.1835,11.3696,58.6743,11.7725,scenario
+34670,17119,Highland,93,4,0,Madison and St. Clair,0.0000,0-10,33.2143,11.3696,0.0000,48.4161,scenario
+county17189,17189,Washington County Unincorporated Area,91,0,0,Other Illinois,0.9758,60-100,10.9430,11.1251,67.2641,1.6677,scenario
+22736,17049,Effingham,90,24,64,Other Illinois,0.2301,10-30,36.3810,11.0029,9.8042,32.8120,scenario
+50244,17147,Monticello,90,0,8,Other Illinois,0.6585,60-100,10.8228,11.0029,44.8953,23.2790,scenario
+30653,17083,Grafton,89,0,0,Other Illinois,0.8784,60-100,10.7025,10.8806,59.2175,8.1993,scenario
+19161,17037,DeKalb,88,0,337,Other Illinois,0.3510,30-60,6.9283,10.7584,24.6802,45.6331,scenario
+10906,17089,Campton Hills village,87,0,0,"Kane, Kendall, Lake, McHenry, Will",0.8313,60-100,10.4620,10.6361,54.7866,11.1153,scenario
+county17057,17057,Fulton County Unincorporated Area,87,0,0,Other Illinois,0.9762,60-100,10.4620,10.6361,64.3309,1.5709,scenario
+29756,17043,Glen Ellyn village,87,4,0,DuPage,0.0283,0-10,31.0714,10.6361,1.2803,44.0122,scenario
+38479,17111,Johnsburg village,86,0,11,"Kane, Kendall, Lake, McHenry, Will",0.8762,60-100,10.3418,10.5139,57.0813,8.0630,scenario
+82530,17031,Winnetka village,86,0,0,Suburban Cook,0.0448,0-10,69.1071,0.7679,4.6071,11.5179,Cook parcel mix
+county17063,17063,Grundy County Unincorporated Area,84,0,0,Other Illinois,0.8784,60-100,10.1013,10.2694,55.8908,7.7385,scenario
+04845,17163,Belleville,84,4,20,Madison and St. Clair,0.2658,10-30,33.9556,10.2694,10.5725,29.2026,scenario
+29652,17031,Glencoe village,83,0,0,Suburban Cook,0.2143,10-30,71.5875,0.0000,5.1875,6.2250,Cook parcel mix
+25141,17163,Fairview Heights,82,114,0,Madison and St. Clair,0.1713,10-30,33.1471,10.0248,6.6510,32.1770,scenario
+county17195,17195,Whiteside County Unincorporated Area,80,0,0,Other Illinois,0.9623,60-100,9.6203,9.7803,58.3130,2.2864,scenario
+50491,17063,Morris,78,68,0,Other Illinois,0.3148,30-60,6.1410,9.5358,19.6203,42.7029,scenario
+81087,17031,Wheeling village,77,15,58,Suburban Cook,0.2651,10-30,34.5714,0.0000,0.0000,42.4286,Cook parcel mix
+34358,17199,Herrin,77,10,16,Other Illinois,0.4944,30-60,6.0623,9.4136,30.4160,31.1081,scenario
+county17203,17203,Woodford County Unincorporated Area,77,0,0,Other Illinois,0.9818,60-100,9.2595,9.4136,57.2648,1.0621,scenario
+65078,17161,Rock Island,76,2,0,Other Illinois,0.1263,10-30,30.7217,9.2913,4.5467,31.4403,scenario
+15833,17133,Columbia,76,2,0,Other Illinois,0.3996,30-60,5.9835,9.2913,24.2657,36.4595,scenario
+54534,17043,Oak Brook village,75,0,0,DuPage,0.8215,60-100,9.0190,9.1691,46.6720,10.1399,scenario
+04585,17197,Beecher village,75,6,0,"Kane, Kendall, Lake, McHenry, Will",0.4545,30-60,5.9048,9.1691,27.2391,32.6870,scenario
+57875,17031,Park Ridge,73,0,0,Suburban Cook,0.0000,0-10,59.6260,1.1145,0.0000,12.2595,Cook parcel mix
+county17135,17135,Montgomery County Unincorporated Area,73,0,0,Other Illinois,0.9798,60-100,8.7785,8.9246,54.1781,1.1189,scenario
+county17105,17105,Livingston County Unincorporated Area,72,0,0,Other Illinois,0.9547,60-100,8.6582,8.8023,52.0682,2.4713,scenario
+61145,17007,Poplar Grove village,71,0,0,Other Illinois,0.6284,60-100,8.5380,8.6801,33.7950,19.9870,scenario
+40767,17031,La Grange village,68,0,0,Suburban Cook,0.0000,0-10,27.9556,0.7556,0.0000,39.2889,Cook parcel mix
+43939,17043,Lisle village,68,7,0,DuPage,0.3233,30-60,5.3537,8.3133,17.5661,36.7669,scenario
+45726,17201,Machesney Park village,67,4,0,Other Illinois,0.1258,10-30,27.0836,8.1910,3.9901,27.7353,scenario
+65806,17043,Roselle village,67,0,12,DuPage,0.0911,0-10,23.9286,8.1910,3.1782,31.7022,scenario
+09980,17043,Burr Ridge village,67,0,0,DuPage,0.4689,30-60,5.2750,8.1910,25.1034,28.4306,scenario
+county17103,17103,Lee County Unincorporated Area,66,0,0,Other Illinois,0.9453,60-100,7.9367,8.0688,47.2575,2.7370,scenario
+49867,17161,Moline,66,34,196,Other Illinois,0.0625,0-10,23.5714,8.0688,2.1462,32.2136,scenario
+county17149,17149,Pike County Unincorporated Area,66,0,0,Other Illinois,1.0000,60-100,7.9367,8.0688,49.9945,0.0000,scenario
+81048,17043,Wheaton,64,0,352,DuPage,0.0695,0-10,22.8571,7.8243,2.3158,31.0028,scenario
+76706,17111,Union village,64,0,0,"Kane, Kendall, Lake, McHenry, Will",0.9623,60-100,7.6962,7.8243,46.6501,1.8294,scenario
+county17115,17115,Macon County Unincorporated Area,63,2,0,Other Illinois,0.9321,60-100,7.5759,7.7020,44.4821,3.2399,scenario
+county17041,17041,Douglas County Part Unincorporated Area,62,0,0,Other Illinois,0.9872,60-100,7.4557,7.5798,46.3637,0.6009,scenario
+61067,17119,Pontoon Beach village,62,0,0,Madison and St. Clair,0.7412,60-100,7.4557,7.5798,34.8123,12.1523,scenario
+county17075,17075,Iroquois County Unincorporated Area,61,0,0,Other Illinois,0.9662,60-100,7.3354,7.4575,44.6451,1.5620,scenario
+county17155,17155,Putnam County Unincorporated Area,61,0,0,Other Illinois,0.9168,60-100,7.3354,7.4575,42.3630,3.8440,scenario
+50647,17031,Morton Grove village,61,0,0,Suburban Cook,1.0000,60-100,14.3933,30.8427,1.3708,14.3933,Cook parcel mix
+county17007,17007,Boone County Unincorporated Area,59,0,0,Other Illinois,0.9204,60-100,7.0949,7.2130,41.1340,3.5581,scenario
+46604,17089,Maple Park village,57,0,0,"Kane, Kendall, Lake, McHenry, Will",0.3562,30-60,4.4877,6.9685,16.2211,29.3228,scenario
+72052,17111,Spring Grove village,55,0,0,"Kane, Kendall, Lake, McHenry, Will",0.9844,60-100,6.6139,6.7240,41.0111,0.6510,scenario
+07770,17197,Braidwood,55,16,0,"Kane, Kendall, Lake, McHenry, Will",0.6981,60-100,6.6139,6.7240,29.0849,12.5772,scenario
+06587,17043,Bloomingdale village,54,3,0,DuPage,0.0548,0-10,19.2857,6.6017,1.5397,26.5729,scenario
+05599,17119,Bethalto village,54,6,0,Madison and St. Clair,0.3168,30-60,4.2515,6.6017,13.6672,29.4796,scenario
+county17021,17021,Christian County Unincorporated Area,54,0,0,Other Illinois,0.9568,60-100,6.4937,6.6017,39.1373,1.7673,scenario
+27806,17163,Freeburg village,54,3,0,Madison and St. Clair,0.4722,30-60,4.2515,6.6017,20.3749,22.7719,scenario
+79033,17179,Washington,54,37,8,Other Illinois,0.4376,30-60,4.2515,6.6017,18.8804,24.2664,scenario
+46500,17091,Manteno village,54,28,12,Other Illinois,0.4373,30-60,4.2515,6.6017,18.8696,24.2772,scenario
+37894,17111,Island Lake village,53,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5918,30-60,4.1727,6.4795,25.0618,17.2860,scenario
+county17011,17011,Bureau County Unincorporated Area,53,0,0,Other Illinois,0.9791,60-100,6.3734,6.4795,39.3061,0.8410,scenario
+54638,17031,Oak Forest,53,0,130,Suburban Cook,0.0000,0-10,4.4167,13.2500,0.0000,35.3333,Cook parcel mix
+50621,17179,Morton village,52,0,244,Other Illinois,0.2534,10-30,21.0201,6.3572,6.2392,18.3835,scenario
+22255,17163,East St. Louis,50,10,138,Madison and St. Clair,0.3277,30-60,3.9365,6.1127,13.0926,26.8582,scenario
+09642,17031,Burbank,49,0,0,Suburban Cook,0.0000,0-10,13.0667,7.3500,0.0000,28.5833,Cook parcel mix
+county17177,17177,Stephenson County Part Unincorporated Area,49,0,0,Other Illinois,0.8658,60-100,5.8924,5.9905,32.1366,4.9805,scenario
+county17037,17037,DeKalb County Unincorporated Area,47,0,0,Other Illinois,0.9764,60-100,5.6519,5.7459,34.7621,0.8400,scenario
+county17039,17039,De Witt County Unincorporated Area,47,0,0,Other Illinois,0.9624,60-100,5.6519,5.7459,34.2638,1.3383,scenario
+84220,17097,Zion,46,0,0,"Kane, Kendall, Lake, McHenry, Will",0.2671,10-30,18.5947,5.6237,5.8171,15.9645,scenario
+20162,17103,Dixon,45,24,8,Other Illinois,0.2909,10-30,18.1905,5.5014,6.1992,15.1089,scenario
+59052,17197,Peotone village,45,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5766,30-60,3.5429,5.5014,20.7332,15.2225,scenario
+county17129,17129,Menard County Unincorporated Area,45,0,0,Other Illinois,0.7228,60-100,5.4114,5.5014,24.6376,9.4495,scenario
+57394,17031,Palos Hills,45,0,0,Suburban Cook,0.0463,0-10,22.0408,0.0000,4.5918,18.3673,Cook parcel mix
+64616,17031,Robbins village,44,0,0,Suburban Cook,0.2497,10-30,2.3158,18.5263,4.6316,18.5263,Cook parcel mix
+10630,17199,Cambria village,44,0,0,Other Illinois,0.3511,30-60,3.4642,5.3792,12.3422,22.8144,scenario
+county17053,17053,Ford County Unincorporated Area,44,0,0,Other Illinois,0.9735,60-100,5.2911,5.3792,32.4469,0.8828,scenario
+53559,17097,North Chicago,44,0,0,"Kane, Kendall, Lake, McHenry, Will",0.4323,30-60,3.4642,5.3792,15.1992,19.9574,scenario
+county17147,17147,Piatt County Unincorporated Area,43,0,0,Other Illinois,0.9791,60-100,5.1709,5.2569,31.8926,0.6796,scenario
+34449,17113,Heyworth village,43,6,0,Other Illinois,0.6557,60-100,5.1709,5.2569,21.3588,11.2134,scenario
+33331,17111,Harvard,42,50,0,"Kane, Kendall, Lake, McHenry, Will",0.1563,10-30,16.9778,5.1347,3.1083,16.7792,scenario
+46279,17037,Malta village,42,0,0,Other Illinois,0.2821,10-30,16.9778,5.1347,5.6093,14.2782,scenario
+county17013,17013,Calhoun County,42,0,0,Other Illinois,1.0000,60-100,5.0506,5.1347,31.8147,0.0000,scenario
+03181,17027,Aviston village,41,6,0,Other Illinois,0.2571,10-30,16.5735,5.0124,4.9922,14.4219,scenario
+70564,17031,South Barrington village,41,0,0,Suburban Cook,0.9652,60-100,7.3214,0.0000,31.4821,2.1964,Cook parcel mix
+49386,17163,Millstadt village,41,0,0,Madison and St. Clair,0.2000,10-30,16.5735,5.0124,3.8828,15.5312,scenario
+county17181,17181,Union County Unincorporated Area,41,0,0,Other Illinois,0.9958,60-100,4.9304,5.0124,30.9269,0.1303,scenario
+59234,17099,Peru,41,2,0,Other Illinois,0.6270,60-100,4.9304,5.0124,19.4738,11.5834,scenario
+30926,17119,Granite City,41,0,0,Madison and St. Clair,0.3397,30-60,3.2280,5.0124,11.1281,21.6315,scenario
+74743,17049,Teutopolis village,41,0,0,Other Illinois,0.9259,60-100,4.9304,5.0124,28.7567,2.3005,scenario
+51206,17115,Mount Zion village,40,18,0,Other Illinois,0.3196,30-60,3.1492,4.8902,10.2144,21.7462,scenario
+49945,17197,Monee village,40,2,0,"Kane, Kendall, Lake, McHenry, Will",0.1538,10-30,16.1693,4.8902,2.9139,16.0266,scenario
+26194,17019,Fisher village,39,20,12,Other Illinois,0.6000,30-60,3.0705,4.7679,18.6969,12.4646,scenario
+11514,17199,Carterville,39,0,0,Other Illinois,0.6082,60-100,4.6899,4.7679,17.9681,11.5741,scenario
+40884,17097,Lake Barrington village,38,0,0,"Kane, Kendall, Lake, McHenry, Will",0.9416,60-100,4.5696,4.6457,27.1047,1.6800,scenario
+14572,17043,Clarendon Hills village,38,3,0,DuPage,0.0000,0-10,13.5714,4.6457,0.0000,19.7829,scenario
+03883,17031,Barrington Hills village,37,0,0,Suburban Cook,1.0000,60-100,3.3636,1.6818,31.9545,0.0000,Cook parcel mix
+72403,17117,Staunton,37,6,0,Other Illinois,0.4447,30-60,2.9130,4.5234,13.1474,16.4161,scenario
+38414,17083,Jerseyville,37,0,248,Other Illinois,0.4500,30-60,2.9130,4.5234,13.3036,16.2600,scenario
+24582,17031,Evanston,37,6,246,Suburban Cook,0.0000,0-10,26.0682,2.1023,0.0000,8.8295,Cook parcel mix
+28846,17073,Geneseo,36,3,40,Other Illinois,0.6750,60-100,4.3291,4.4012,18.4071,8.8627,scenario
+49607,17063,Minooka village,36,8,0,Other Illinois,0.2458,10-30,14.5524,4.4012,4.1896,12.8569,scenario
+18719,17141,Davis Junction village,36,0,0,Other Illinois,0.3056,30-60,2.8343,4.4012,8.7892,19.9754,scenario
+15170,17063,Coal City village,36,44,0,Other Illinois,0.2268,10-30,14.5524,4.4012,3.8662,13.1803,scenario
+76407,17041,Tuscola,36,9,0,Other Illinois,0.1085,10-30,14.5524,4.4012,1.8500,15.1965,scenario
+51180,17081,Mount Vernon,35,0,0,Other Illinois,0.4605,30-60,2.7556,4.2789,12.8794,15.0861,scenario
+63641,17111,Richmond village,35,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5472,30-60,2.7556,4.2789,15.3019,12.6636,scenario
+41651,17111,Lakewood village,35,0,0,"Kane, Kendall, Lake, McHenry, Will",0.7175,60-100,4.2089,4.2789,19.0218,7.4905,scenario
+53663,17031,Northfield village,35,0,0,Suburban Cook,0.2934,10-30,23.6250,0.8750,7.0000,3.5000,Cook parcel mix
+county17131,17131,Mercer County Unincorporated Area,35,0,0,Other Illinois,0.9712,60-100,4.2089,4.2789,25.7485,0.7637,scenario
+43666,17097,Lincolnshire village,35,0,0,"Kane, Kendall, Lake, McHenry, Will",0.4024,30-60,2.7556,4.2789,11.2530,16.7126,scenario
+69342,17167,Sherman village,34,0,0,Other Illinois,0.4431,30-60,2.6769,4.1566,12.0362,15.1303,scenario
+county17073,17073,Henry County Unincorporated Area,34,0,0,Other Illinois,0.9502,60-100,4.0886,4.1566,24.4721,1.2826,scenario
+19642,17031,Des Plaines,33,0,0,Suburban Cook,0.0343,0-10,1.6098,3.4207,0.0000,27.9695,Cook parcel mix
+73495,17139,Sullivan,33,0,30,Other Illinois,0.2619,10-30,13.3397,4.0344,4.0929,11.5330,scenario
+38934,17091,Kankakee,32,40,0,Other Illinois,0.1587,10-30,12.9354,3.9121,2.4054,12.7470,scenario
+18992,17097,Deerfield village,32,0,713,"Kane, Kendall, Lake, McHenry, Will",0.0606,0-10,11.4286,3.9121,1.0095,15.6498,scenario
+54820,17031,Oak Lawn village,32,0,6,Suburban Cook,0.0000,0-10,8.6154,1.8462,0.0000,21.5385,Cook parcel mix
+36190,17091,Hopkins Park village,31,0,0,Other Illinois,1.0000,60-100,3.7278,3.7899,23.4823,0.0000,scenario
+57225,17031,Palatine village,31,4,58,Suburban Cook,0.0986,0-10,10.0930,0.0000,0.7209,20.1860,Cook parcel mix
+48645,17127,Metropolis,31,8,0,Other Illinois,0.0898,0-10,11.0714,3.7899,1.4496,14.6891,scenario
+county17157,17157,Randolph County Unincorporated Area,31,0,0,Other Illinois,0.9854,60-100,3.7278,3.7899,23.1392,0.3431,scenario
+64707,17033,Robinson,30,8,0,Other Illinois,0.1474,10-30,12.1270,3.6676,2.0941,12.1113,scenario
+11332,17043,Carol Stream village,30,0,18,DuPage,0.0000,0-10,10.7143,3.6676,0.0000,15.6181,scenario
+82101,17197,Wilmington,30,10,0,"Kane, Kendall, Lake, McHenry, Will",0.6035,60-100,3.6076,3.6676,13.7144,9.0104,scenario
+17185,17199,Crainville village,30,2,0,Other Illinois,0.6279,60-100,3.6076,3.6676,14.2690,8.4557,scenario
+80645,17043,Westmont village,29,4,6,DuPage,0.0000,0-10,10.3571,3.5454,0.0000,15.0975,scenario
+58447,17179,Pekin,29,12,16,Other Illinois,0.1825,10-30,11.7228,3.5454,2.5055,11.2264,scenario
+31121,17097,Grayslake village,28,12,26,"Kane, Kendall, Lake, McHenry, Will",0.7918,60-100,3.3671,3.4231,16.7932,4.4166,scenario
+10240,17141,Byron,28,2,0,Other Illinois,0.6205,60-100,3.3671,3.4231,13.1602,8.0496,scenario
+44524,17097,Long Grove village,28,0,0,"Kane, Kendall, Lake, McHenry, Will",0.9698,60-100,3.3671,3.4231,20.5698,0.6400,scenario
+24764,17105,Fairbury,28,26,0,Other Illinois,0.2711,10-30,11.3185,3.4231,3.5943,9.6640,scenario
+22164,17179,East Peoria,27,0,37,Other Illinois,0.4457,30-60,2.1257,3.3009,9.6152,11.9582,scenario
+county17125,17125,Mason County Unincorporated Area,27,0,0,Other Illinois,0.9133,60-100,3.2468,3.3009,18.6797,1.7726,scenario
+01010,17031,Alsip village,27,0,0,Suburban Cook,0.0204,0-10,12.6000,0.0000,0.0000,14.4000,Cook parcel mix
+83271,17119,Wood River,26,0,0,Madison and St. Clair,0.5257,30-60,2.0470,3.1786,10.9209,9.8535,scenario
+05573,17031,Berwyn,26,2,0,Suburban Cook,0.0000,0-10,9.9412,3.8235,0.0000,12.2353,Cook parcel mix
+14117,17143,Chillicothe,26,0,0,Other Illinois,0.4704,30-60,2.0470,3.1786,9.7731,11.0013,scenario
+43406,17089,Lily Lake village,26,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,3.1266,3.1786,19.6948,0.0000,scenario
+70122,17031,Skokie village,25,14,325,Suburban Cook,0.0948,0-10,17.7419,0.8065,0.0000,6.4516,Cook parcel mix
+17523,17197,Crete village,25,0,0,"Kane, Kendall, Lake, McHenry, Will",0.2674,10-30,10.1058,3.0564,3.1654,8.6724,scenario
+50998,17141,Mount Morris village,24,0,0,Other Illinois,0.2222,10-30,9.7016,2.9341,2.5254,8.8389,scenario
+79267,17097,Wauconda village,24,0,35,"Kane, Kendall, Lake, McHenry, Will",0.2196,10-30,9.7016,2.9341,2.4956,8.8687,scenario
+68705,17055,Sesser,24,0,0,Other Illinois,0.1154,10-30,9.7016,2.9341,1.3113,10.0530,scenario
+county17123,17123,Marshall County Unincorporated Area,24,0,0,Other Illinois,0.9755,60-100,2.8861,2.9341,17.7339,0.4459,scenario
+38830,17031,Justice village,23,15,0,Suburban Cook,0.0000,0-10,2.1905,2.1905,0.0000,18.6190,Cook parcel mix
+83518,17031,Worth village,23,0,16,Suburban Cook,0.0000,0-10,0.0000,0.0000,0.0000,23.0000,Cook parcel mix
+79293,17097,Waukegan,23,0,24,"Kane, Kendall, Lake, McHenry, Will",0.0553,0-10,8.2143,2.8118,0.6622,11.3117,scenario
+24634,17031,Evergreen Park village,23,16,0,Suburban Cook,0.0000,0-10,2.6286,10.5143,0.0000,9.8571,Cook parcel mix
+48671,17097,Mettawa village,23,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,2.7658,2.8118,17.4223,0.0000,scenario
+51089,17031,Mount Prospect village,23,0,159,Suburban Cook,0.0226,0-10,3.3596,0.0000,0.2584,19.3820,Cook parcel mix
+77993,17043,Villa Park village,23,0,23,DuPage,0.0781,0-10,8.2143,2.8118,0.9348,11.0391,scenario
+17471,17141,Creston village,23,2,0,Other Illinois,0.7857,60-100,2.7658,2.8118,13.6890,3.7334,scenario
+82985,17043,Wood Dale,23,0,0,DuPage,0.0828,0-10,8.2143,2.8118,0.9909,10.9829,scenario
+county17187,17187,Warren County Unincorporated Area,23,0,0,Other Illinois,0.9853,60-100,2.7658,2.8118,17.1668,0.2556,scenario
+15235,17161,Coal Valley village,22,0,0,Other Illinois,0.6000,30-60,1.7321,2.6896,10.5470,7.0313,scenario
+61899,17011,Princeton,22,5,0,Other Illinois,0.2339,10-30,8.8931,2.6896,2.4362,7.9811,scenario
+county17107,17107,Logan County Unincorporated Area,22,0,0,Other Illinois,0.9446,60-100,2.6456,2.6896,15.7421,0.9228,scenario
+64759,17167,Rochester village,22,10,96,Other Illinois,0.3519,30-60,1.7321,2.6896,6.1856,11.3927,scenario
+70252,17163,Smithton village,22,0,0,Madison and St. Clair,0.5638,30-60,1.7321,2.6896,9.9110,7.6673,scenario
+41183,17111,Lake in the Hills village,22,0,36,"Kane, Kendall, Lake, McHenry, Will",0.0909,0-10,7.8571,2.6896,1.0409,10.4124,scenario
+18823,17115,Decatur,22,2,0,Other Illinois,0.3840,30-60,1.7321,2.6896,6.7493,10.8290,scenario
+30120,17197,Godley village,21,0,0,"Kane, Kendall, Lake, McHenry, Will",0.2308,10-30,8.4889,2.5673,2.2947,7.6491,scenario
+15599,17119,Collinsville,21,0,0,Madison and St. Clair,0.3714,30-60,1.6533,2.5673,6.2322,10.5471,scenario
+55912,17159,Olney,21,0,0,Other Illinois,0.2113,10-30,8.4889,2.5673,2.1013,7.8425,scenario
+57407,17031,Palos Park village,21,0,0,Suburban Cook,0.7674,60-100,1.3669,17.6450,1.9882,0.0000,Cook parcel mix
+34514,17031,Hickory Hills,21,6,5,Suburban Cook,0.0000,0-10,2.6923,0.0000,0.0000,18.3077,Cook parcel mix
+08264,17117,Brighton village,21,0,0,Other Illinois,0.5288,30-60,1.6533,2.5673,8.8721,7.9072,scenario
+47163,17023,Marshall,20,4,0,Other Illinois,0.3333,30-60,1.5746,2.4451,5.3268,10.6535,scenario
+42496,17163,Lebanon,20,6,0,Madison and St. Clair,0.1439,10-30,8.0847,2.4451,1.3627,8.1076,scenario
+county17071,17071,Henderson County Unincorporated Area,20,0,0,Other Illinois,0.9807,60-100,2.4051,2.4451,14.8569,0.2930,scenario
+42184,17099,LaSalle,20,0,0,Other Illinois,0.2858,10-30,8.0847,2.4451,2.7062,6.7641,scenario
+47540,17031,Matteson village,20,0,0,Suburban Cook,0.0442,0-10,1.8182,2.7273,0.9091,14.5455,Cook parcel mix
+01881,17041,Arcola,20,0,0,Other Illinois,0.4691,30-60,1.5746,2.4451,7.4969,8.4834,scenario
+12567,17029,Charleston,20,8,0,Other Illinois,0.3784,30-60,1.5746,2.4451,6.0466,9.9337,scenario
+41586,17097,Lake Villa village,20,0,40,"Kane, Kendall, Lake, McHenry, Will",0.2115,10-30,8.0847,2.4451,2.0025,7.4678,scenario
+63043,17157,Red Bud,20,0,0,Other Illinois,0.1923,10-30,8.0847,2.4451,1.8212,7.6491,scenario
+47553,17029,Mattoon,19,0,50,Other Illinois,0.0686,0-10,6.7857,2.3228,0.6781,9.2133,scenario
+79397,17089,Wayne village,19,0,0,"Kane, Kendall, Lake, McHenry, Will",0.9728,60-100,2.2848,2.3228,14.0014,0.3910,scenario
+37608,17031,Inverness village,19,0,0,Suburban Cook,1.0000,60-100,6.6087,0.0000,10.7391,1.6522,Cook parcel mix
+05300,17055,Benton,19,4,0,Other Illinois,0.6418,60-100,2.2848,2.3228,9.2374,5.1549,scenario
+81919,17043,Willowbrook village,19,0,0,DuPage,0.0000,0-10,6.7857,2.3228,0.0000,9.8915,scenario
+69979,17161,Silvis,18,52,5,Other Illinois,0.0309,0-10,6.4286,2.2006,0.2892,9.0816,scenario
+40793,17031,La Grange Park village,18,0,59,Suburban Cook,0.0000,0-10,7.8261,7.8261,0.0000,2.3478,Cook parcel mix
+62016,17031,Prospect Heights,18,0,0,Suburban Cook,0.1865,10-30,10.3846,0.0000,0.6923,6.9231,Cook parcel mix
+31589,17005,Greenville,18,0,12,Other Illinois,0.3871,30-60,1.4172,2.2006,5.5673,8.8150,scenario
+12164,17121,Centralia,18,6,0,Other Illinois,0.1802,10-30,7.2762,2.2006,1.5362,6.9871,scenario
+29080,17203,Germantown Hills village,17,0,0,Other Illinois,0.7812,60-100,2.0443,2.0783,10.0604,2.8169,scenario
+51154,17009,Mount Sterling,17,4,0,Other Illinois,0.1538,10-30,6.8720,2.0783,1.2384,6.8113,scenario
+46864,17119,Marine village,17,0,0,Madison and St. Clair,0.9091,60-100,2.0443,2.0783,11.7067,1.1707,scenario
+38544,17199,Johnston City,17,0,0,Other Illinois,0.2059,10-30,6.8720,2.0783,1.6573,6.3924,scenario
+07913,17027,Breese,17,0,0,Other Illinois,0.6716,60-100,2.0443,2.0783,8.6490,4.2284,scenario
+29041,17027,Germantown village,17,14,0,Other Illinois,0.8571,60-100,2.0443,2.0783,11.0377,1.8396,scenario
+68991,17015,Shannon village,17,0,0,Other Illinois,0.5000,30-60,1.3384,2.0783,6.7916,6.7916,scenario
+37907,17043,Itasca village,17,3,87,DuPage,0.1338,10-30,6.8720,2.0783,1.0770,6.9727,scenario
+72923,17031,Stone Park village,16,0,0,Suburban Cook,0.0000,0-10,9.0000,4.0000,0.0000,3.0000,Cook parcel mix
+57628,17045,Paris,16,0,0,Other Illinois,0.0859,0-10,5.7143,1.9561,0.7151,7.6145,scenario
+26454,17025,Flora,16,5,0,Other Illinois,0.2174,10-30,6.4677,1.9561,1.6470,5.9292,scenario
+53455,17097,North Barrington village,16,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,1.9241,1.9561,12.1199,0.0000,scenario
+23737,17203,El Paso,16,0,9,Other Illinois,0.7500,60-100,1.9241,1.9561,9.0899,3.0300,scenario
+17497,17031,Crestwood village,16,6,0,Suburban Cook,0.1546,10-30,2.2857,0.0000,0.0000,13.7143,Cook parcel mix
+35411,17031,Hoffman Estates village,16,0,0,Suburban Cook,0.2771,10-30,4.9231,0.0000,7.7949,3.2821,Cook parcel mix
+82686,17097,Winthrop Harbor village,15,0,0,"Kane, Kendall, Lake, McHenry, Will",0.3449,30-60,1.1810,1.8338,4.1340,7.8512,scenario
+16873,17031,Countryside,15,0,0,Suburban Cook,0.1762,10-30,8.7500,0.0000,0.0000,6.2500,Cook parcel mix
+48892,17031,Midlothian village,15,0,0,Suburban Cook,0.0000,0-10,2.5000,0.0000,0.0000,12.5000,Cook parcel mix
+50868,17185,Mount Carmel,15,2,0,Other Illinois,0.3007,30-60,1.1810,1.8338,3.6044,8.3808,scenario
+65338,17031,Rolling Meadows,15,20,24,Suburban Cook,0.0196,0-10,0.0000,0.0000,0.0000,15.0000,Cook parcel mix
+43744,17031,Lincolnwood village,15,0,0,Suburban Cook,0.0000,0-10,10.1786,0.0000,0.0000,4.8214,Cook parcel mix
+40910,17097,Lake Bluff village,15,0,8,"Kane, Kendall, Lake, McHenry, Will",0.2667,10-30,6.0635,1.8338,1.8941,5.2086,scenario
+51232,17173,Moweaqua village,14,0,0,Other Illinois,0.1978,10-30,5.6593,1.7116,1.3114,5.3178,scenario
+county17153,17153,Pulaski County Unincorporated Area,14,0,0,Other Illinois,1.0000,60-100,1.6835,1.7116,10.6049,0.0000,scenario
+64304,17031,River Forest village,14,0,0,Suburban Cook,0.0000,0-10,9.5789,0.0000,0.0000,4.4211,Cook parcel mix
+21358,17105,Dwight village,14,36,0,Other Illinois,0.5176,30-60,1.1022,1.7116,5.7905,5.3957,scenario
+27091,17115,Forsyth village,14,0,0,Other Illinois,0.8462,60-100,1.6835,1.7116,8.9734,1.6315,scenario
+71604,17203,Spring Bay village,13,0,0,Other Illinois,0.5000,30-60,1.0235,1.5893,5.1936,5.1936,scenario
+80333,17055,West Frankfort,13,0,0,Other Illinois,0.2662,10-30,5.2550,1.5893,1.6384,4.5173,scenario
+24543,17203,Eureka,13,2,0,Other Illinois,0.2381,10-30,5.2550,1.5893,1.4656,4.6900,scenario
+11215,17113,Carlock village,13,12,0,Other Illinois,0.6562,60-100,1.5633,1.5893,6.4624,3.3850,scenario
+03844,17031,Barrington village,13,0,8,Suburban Cook,0.0739,0-10,1.6957,0.2826,8.4783,2.5435,Cook parcel mix
+54222,17099,North Utica village,13,0,0,Other Illinois,0.6552,60-100,1.5633,1.5893,6.4517,3.3957,scenario
+33851,17111,Hebron village,13,0,0,"Kane, Kendall, Lake, McHenry, Will",0.3750,30-60,1.0235,1.5893,3.8952,6.4920,scenario
+county17175,17175,Stark County,12,0,0,Other Illinois,1.0000,60-100,1.4430,1.4671,9.0899,0.0000,scenario
+75965,17179,Tremont village,12,0,0,Other Illinois,0.0741,0-10,4.2857,1.4671,0.4628,5.7845,scenario
+22073,17161,East Moline,12,39,0,Other Illinois,0.4808,30-60,0.9448,1.4671,4.6097,4.9785,scenario
+61216,17111,Port Barrington village,12,0,0,"Kane, Kendall, Lake, McHenry, Will",0.6441,60-100,1.4430,1.4671,5.8544,3.2355,scenario
+69368,17131,Sherrard village,12,0,0,Other Illinois,1.0000,60-100,1.4430,1.4671,9.0899,0.0000,scenario
+10877,17001,Camp Point village,12,0,5,Other Illinois,0.4667,30-60,0.9448,1.4671,4.4745,5.1137,scenario
+24452,17091,Essex village,12,0,0,Other Illinois,0.9231,60-100,1.4430,1.4671,8.3907,0.6992,scenario
+64538,17097,Riverwoods village,12,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,1.4430,1.4671,9.0899,0.0000,scenario
+32018,17097,Gurnee village,12,0,51,"Kane, Kendall, Lake, McHenry, Will",0.5021,30-60,0.9448,1.4671,4.8142,4.7740,scenario
+11163,17077,Carbondale,12,0,0,Other Illinois,0.1334,10-30,4.8508,1.4671,0.7579,4.9243,scenario
+06704,17031,Blue Island,12,3,0,Suburban Cook,0.0174,0-10,4.0000,0.0000,0.0000,8.0000,Cook parcel mix
+82049,17031,Willow Springs village,12,0,38,Suburban Cook,0.0191,0-10,0.6000,3.6000,1.2000,6.6000,Cook parcel mix
+48242,17031,Melrose Park village,12,8,0,Suburban Cook,0.0000,0-10,1.2000,0.0000,0.0000,10.8000,Cook parcel mix
+65442,17197,Romeoville village,11,0,0,"Kane, Kendall, Lake, McHenry, Will",0.0315,0-10,3.9286,1.3448,0.1805,5.5461,scenario
+53000,17031,Niles village,11,0,228,Suburban Cook,0.0069,0-10,4.5833,0.9167,0.0000,5.5000,Cook parcel mix
+28300,17085,Galena,11,4,0,Other Illinois,0.4000,30-60,0.8660,1.3448,3.5157,5.2735,scenario
+51453,17077,Murphysboro,11,0,0,Other Illinois,0.3127,30-60,0.8660,1.3448,2.7480,6.0411,scenario
+02414,17041,Arthur village,11,38,0,Other Illinois,0.1500,10-30,4.4466,1.3448,0.7813,4.4273,scenario
+15001,17039,Clinton,11,2,0,Other Illinois,0.0455,0-10,3.9286,1.3448,0.2603,5.4663,scenario
+49308,17099,Millington village,11,0,0,Other Illinois,0.3333,30-60,0.8660,1.3448,2.9297,5.8594,scenario
+27884,17177,Freeport,11,2,0,Other Illinois,0.1885,10-30,4.4466,1.3448,0.9819,4.2267,scenario
+75991,17027,Trenton,11,0,0,Other Illinois,0.0385,0-10,3.9286,1.3448,0.2203,5.5064,scenario
+49009,17161,Milan village,11,8,0,Other Illinois,0.5923,30-60,0.8660,1.3448,5.2062,3.5829,scenario
+36438,17113,Hudson village,11,0,0,Other Illinois,0.3529,30-60,0.8660,1.3448,3.1021,5.6871,scenario
+15664,17073,Colona,11,4,0,Other Illinois,0.5946,30-60,0.8660,1.3448,5.2260,3.5632,scenario
+19837,17063,Diamond village,11,8,0,Other Illinois,0.4233,30-60,0.8660,1.3448,3.7208,5.0684,scenario
+82400,17043,Winfield village,10,0,10,DuPage,0.2381,10-30,4.0423,1.2225,1.1275,3.6076,scenario
+43536,17107,Lincoln,10,0,57,Other Illinois,0.0693,0-10,3.5714,1.2225,0.3608,4.8453,scenario
+01049,17049,Altamont,10,0,0,Other Illinois,0.1818,10-30,4.0423,1.2225,0.8609,3.8742,scenario
+70889,17137,South Jacksonville village,10,0,0,Other Illinois,0.5000,30-60,0.7873,1.2225,3.9951,3.9951,scenario
+78370,17097,Wadsworth village,10,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,1.2025,1.2225,7.5749,0.0000,scenario
+66859,17119,St. Jacob village,10,0,0,Madison and St. Clair,0.2000,10-30,4.0423,1.2225,0.9470,3.7881,scenario
+09531,17111,Bull Valley village,10,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,1.2025,1.2225,7.5749,0.0000,scenario
+11124,17007,Capron village,10,0,0,Other Illinois,0.4444,30-60,0.7873,1.2225,3.5512,4.4390,scenario
+61678,17111,Prairie Grove village,10,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,1.2025,1.2225,7.5749,0.0000,scenario
+54703,17161,Oak Grove village,10,0,0,Other Illinois,0.2209,10-30,4.0423,1.2225,1.0461,3.6890,scenario
+48606,17203,Metamora village,10,0,0,Other Illinois,0.2800,10-30,4.0423,1.2225,1.3258,3.4093,scenario
+39298,17131,Keithsburg,10,0,0,Other Illinois,0.6667,60-100,1.2025,1.2225,5.0500,2.5250,scenario
+18628,17043,Darien,10,0,136,DuPage,0.1060,10-30,4.0423,1.2225,0.5021,4.2330,scenario
+62783,17019,Rantoul village,10,8,0,Other Illinois,0.2069,10-30,4.0423,1.2225,0.9798,3.7554,scenario
+11007,17057,Canton,10,0,0,Other Illinois,0.4729,30-60,0.7873,1.2225,3.7782,4.2120,scenario
+42971,17113,Le Roy,9,0,0,Other Illinois,0.5789,30-60,0.7086,1.1003,4.1633,3.0279,scenario
+14065,17031,Chicago Ridge village,9,0,24,Suburban Cook,0.0000,0-10,0.0000,0.0000,0.0000,9.0000,Cook parcel mix
+45785,17179,Mackinaw village,9,2,0,Other Illinois,0.5500,30-60,0.7086,1.1003,3.9551,3.2360,scenario
+19226,17179,Delavan,9,0,0,Other Illinois,0.4444,30-60,0.7086,1.1003,3.1961,3.9951,scenario
+72520,17197,Steger village,9,0,0,"Kane, Kendall, Lake, McHenry, Will",0.3367,30-60,0.7086,1.1003,2.4213,4.7698,scenario
+57381,17031,Palos Heights,9,0,0,Suburban Cook,0.6781,60-100,3.5000,0.0000,1.0000,4.5000,Cook parcel mix
+04533,17027,Beckemeyer village,9,0,0,Other Illinois,0.3333,30-60,0.7086,1.1003,2.3970,4.7941,scenario
+69186,17173,Shelbyville,9,0,0,Other Illinois,0.2427,10-30,3.6381,1.1003,1.0344,3.2272,scenario
+48021,17167,Mechanicsburg village,9,0,0,Other Illinois,1.0000,60-100,1.0823,1.1003,6.8174,0.0000,scenario
+52168,17167,New Berlin village,9,0,0,Other Illinois,0.3750,30-60,0.7086,1.1003,2.6967,4.4945,scenario
+35268,17037,Hinckley village,9,0,0,Other Illinois,0.7627,60-100,1.0823,1.1003,5.1997,1.6177,scenario
+39519,17031,Kenilworth village,9,0,0,Suburban Cook,0.0000,0-10,7.0714,0.0000,0.0000,1.9286,Cook parcel mix
+81854,17167,Williamsville village,9,2,0,Other Illinois,0.8468,60-100,1.0823,1.1003,5.7728,1.0446,scenario
+47150,17099,Marseilles,9,10,0,Other Illinois,0.2930,10-30,3.6381,1.1003,1.2486,3.0130,scenario
+61639,17157,Prairie du Rocher village,9,0,0,Other Illinois,0.6667,60-100,1.0823,1.1003,4.5450,2.2725,scenario
+26116,17173,Findlay village,9,0,0,Other Illinois,0.4375,30-60,0.7086,1.1003,3.1461,4.0450,scenario
+05248,17043,Bensenville village,9,0,0,DuPage,0.1558,10-30,3.6381,1.1003,0.6639,3.5977,scenario
+66040,17097,Round Lake Beach village,9,0,0,"Kane, Kendall, Lake, McHenry, Will",0.1570,10-30,3.6381,1.1003,0.6690,3.5926,scenario
+57472,17021,Pana,8,0,0,Other Illinois,0.5018,30-60,0.6298,0.9780,3.2073,3.1848,scenario
+27442,17097,Fox Lake village,8,7,302,"Kane, Kendall, Lake, McHenry, Will",0.1424,10-30,3.2339,0.9780,0.5395,3.2486,scenario
+55470,17189,Okawville village,8,0,0,Other Illinois,0.6875,60-100,0.9620,0.9780,4.1662,1.8937,scenario
+04572,17031,Bedford Park village,8,0,0,Suburban Cook,0.0000,0-10,7.2000,0.8000,0.0000,0.0000,Cook parcel mix
+07640,17063,Braceville village,8,0,0,Other Illinois,0.8333,60-100,0.9620,0.9780,5.0500,1.0100,scenario
+64928,17195,Rock Falls,8,6,0,Other Illinois,0.0000,0-10,2.8571,0.9780,0.0000,4.1648,scenario
+02921,17167,Auburn,8,0,0,Other Illinois,0.4167,30-60,0.6298,0.9780,2.6634,3.7287,scenario
+52142,17027,New Baden village,8,0,0,Other Illinois,0.4318,30-60,0.6298,0.9780,2.7602,3.6319,scenario
+75614,17019,Tolono village,8,0,0,Other Illinois,0.2727,10-30,3.2339,0.9780,1.0331,2.7550,scenario
+17458,17197,Crest Hill,8,0,0,"Kane, Kendall, Lake, McHenry, Will",0.0562,0-10,2.8571,0.9780,0.2342,3.9306,scenario
+30445,17203,Goodfield village,8,0,0,Other Illinois,0.8182,60-100,0.9620,0.9780,4.9581,1.1018,scenario
+60599,17167,Pleasant Plains village,8,0,0,Other Illinois,0.2857,10-30,3.2339,0.9780,1.0823,2.7058,scenario
+26311,17105,Flanagan village,8,0,0,Other Illinois,0.1429,10-30,3.2339,0.9780,0.5412,3.2469,scenario
+52844,17079,Newton,8,4,0,Other Illinois,0.8136,60-100,0.9620,0.9780,4.9301,1.1298,scenario
+77317,17051,Vandalia,8,4,0,Other Illinois,0.2189,10-30,3.2339,0.9780,0.8292,2.9589,scenario
+61015,17105,Pontiac,8,7,0,Other Illinois,0.2629,10-30,3.2339,0.9780,0.9961,2.7920,scenario
+02258,17091,Aroma Park village,8,0,0,Other Illinois,0.7157,60-100,0.9620,0.9780,4.3374,1.7226,scenario
+06184,17183,Bismarck village,7,0,0,Other Illinois,0.8571,60-100,0.8418,0.8558,4.5450,0.7575,scenario
+72676,17031,Stickney village,7,0,0,Suburban Cook,0.0000,0-10,3.8182,0.6364,0.0000,2.5455,Cook parcel mix
+26935,17031,Forest Park village,7,4,10,Suburban Cook,0.0000,0-10,4.6667,0.0000,0.0000,2.3333,Cook parcel mix
+72650,17173,Stewardson village,7,0,0,Other Illinois,0.2857,10-30,2.8296,0.8558,0.9470,2.3676,scenario
+72546,17195,Sterling,7,2,0,Other Illinois,0.0643,0-10,2.5000,0.8558,0.2342,3.4100,scenario
+80060,17043,West Chicago,7,0,0,DuPage,0.1210,10-30,2.8296,0.8558,0.4011,2.9135,scenario
+61925,17143,Princeville village,7,0,0,Other Illinois,0.6800,60-100,0.8418,0.8558,3.6057,1.6968,scenario
+62822,17161,Rapids City village,7,0,0,Other Illinois,0.6250,60-100,0.8418,0.8558,3.3140,1.9884,scenario
+61223,17161,Port Byron village,7,0,0,Other Illinois,0.6667,60-100,0.8418,0.8558,3.5350,1.7675,scenario
+18563,17183,Danville,7,0,0,Other Illinois,0.1850,10-30,2.8296,0.8558,0.6132,2.7013,scenario
+64746,17141,Rochelle,7,0,90,Other Illinois,0.6720,60-100,0.8418,0.8558,3.5632,1.7392,scenario
+59312,17129,Petersburg,7,0,0,Other Illinois,0.8028,60-100,0.8418,0.8558,4.2569,1.0455,scenario
+66027,17097,Round Lake village,7,0,0,"Kane, Kendall, Lake, McHenry, Will",0.0000,0-10,2.5000,0.8558,0.0000,3.6442,scenario
+04303,17097,Beach Park village,7,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5249,30-60,0.5511,0.8558,2.9356,2.6575,scenario
+23945,17197,Elwood village,7,12,0,"Kane, Kendall, Lake, McHenry, Will",0.2941,10-30,2.8296,0.8558,0.9749,2.3397,scenario
+64902,17197,Rockdale village,7,0,0,"Kane, Kendall, Lake, McHenry, Will",0.2500,10-30,2.8296,0.8558,0.8286,2.4859,scenario
+77265,17133,Valmeyer village,6,0,0,Other Illinois,0.7766,60-100,0.7215,0.7335,3.5294,1.0155,scenario
+71474,17167,Spaulding village,6,0,0,Other Illinois,1.0000,60-100,0.7215,0.7335,4.5450,0.0000,scenario
+31446,17097,Green Oaks village,6,0,0,"Kane, Kendall, Lake, McHenry, Will",0.9614,60-100,0.7215,0.7335,4.3697,0.1753,scenario
+84155,17055,Zeigler,6,0,0,Other Illinois,0.5263,30-60,0.4724,0.7335,2.5232,2.2709,scenario
+75172,17015,Thomson village,6,0,0,Other Illinois,0.6923,60-100,0.7215,0.7335,3.1465,1.3984,scenario
+49555,17179,Minier village,6,0,0,Other Illinois,0.0000,0-10,2.1429,0.7335,0.0000,3.1236,scenario
+23256,17031,Elk Grove Village village,6,0,0,Suburban Cook,0.2326,10-30,0.5294,0.0000,0.0000,5.4706,Cook parcel mix
+81191,17117,White City village,6,0,0,Other Illinois,1.0000,60-100,0.7215,0.7335,4.5450,0.0000,scenario
+51024,17117,Mount Olive,6,0,0,Other Illinois,0.1176,10-30,2.4254,0.7335,0.3342,2.5068,scenario
+29236,17117,Gillespie,6,0,0,Other Illinois,0.1290,10-30,2.4254,0.7335,0.3665,2.4746,scenario
+00646,17131,Aledo,6,0,0,Other Illinois,0.0909,0-10,2.1429,0.7335,0.2840,2.8397,scenario
+08576,17031,Brookfield village,6,6,9,Suburban Cook,0.0000,0-10,2.3077,0.0000,0.0000,3.6923,Cook parcel mix
+11462,17061,Carrollton,6,0,0,Other Illinois,0.6087,60-100,0.7215,0.7335,2.7665,1.7785,scenario
+30991,17091,Grant Park village,6,4,0,Other Illinois,0.3333,30-60,0.4724,0.7335,1.5980,3.1961,scenario
+73170,17099,Streator,6,0,0,Other Illinois,0.2317,10-30,2.4254,0.7335,0.6583,2.1828,scenario
+51700,17189,Nashville,6,0,0,Other Illinois,0.4000,30-60,0.4724,0.7335,1.9176,2.8765,scenario
+64486,17167,Riverton village,6,0,0,Other Illinois,0.0923,0-10,2.1429,0.7335,0.2883,2.8353,scenario
+county17017,17017,Cass County Unincorporated Area,5,0,0,Other Illinois,0.9488,60-100,0.6013,0.6113,3.5934,0.1941,scenario
+54560,17043,Oakbrook Terrace,5,0,0,DuPage,0.0557,0-10,1.7857,0.6113,0.1451,2.4579,scenario
+29730,17043,Glendale Heights village,5,0,0,DuPage,0.0000,0-10,1.7857,0.6113,0.0000,2.6030,scenario
+67236,17121,Salem,5,28,0,Other Illinois,0.2127,10-30,2.0212,0.6113,0.5036,1.8639,scenario
+11774,17183,Catlin village,5,0,0,Other Illinois,0.0000,0-10,1.7857,0.6113,0.0000,2.6030,scenario
+23724,17031,Elmwood Park village,5,11,0,Suburban Cook,0.0000,0-10,1.1538,1.5385,0.0000,2.3077,Cook parcel mix
+71448,17157,Sparta,5,0,0,Other Illinois,0.5923,30-60,0.3937,0.6113,2.3664,1.6287,scenario
+45434,17031,Lyons village,5,0,0,Suburban Cook,0.0000,0-10,1.4286,0.0000,0.0000,3.5714,Cook parcel mix
+56081,17075,Onarga village,5,0,0,Other Illinois,0.7143,60-100,0.6013,0.6113,2.7053,1.0821,scenario
+35814,17019,Homer village,5,2,0,Other Illinois,0.4000,30-60,0.3937,0.6113,1.5980,2.3970,scenario
+58239,17053,Paxton,5,0,0,Other Illinois,0.0556,0-10,1.7857,0.6113,0.1446,2.4584,scenario
+01543,17181,Anna,5,0,0,Other Illinois,0.1207,10-30,2.0212,0.6113,0.2857,2.0818,scenario
+34098,17155,Hennepin village,5,0,0,Other Illinois,0.5556,30-60,0.3937,0.6113,2.2195,1.7756,scenario
+75360,17007,Timberlane village,5,0,0,Other Illinois,1.0000,60-100,0.6013,0.6113,3.7875,0.0000,scenario
+29145,17019,Gifford village,5,0,0,Other Illinois,0.3750,30-60,0.3937,0.6113,1.4982,2.4969,scenario
+43094,17113,Lexington,5,2,0,Other Illinois,0.1842,10-30,2.0212,0.6113,0.4361,1.9314,scenario
+37257,17031,Indian Head Park village,5,0,0,Suburban Cook,0.0000,0-10,2.5000,2.5000,0.0000,0.0000,Cook parcel mix
+47072,17115,Maroa,5,4,0,Other Illinois,0.4706,30-60,0.3937,0.6113,1.8800,2.1150,scenario
+18472,17027,Damiansville village,5,0,0,Other Illinois,1.0000,60-100,0.6013,0.6113,3.7875,0.0000,scenario
+11202,17117,Carlinville,5,0,0,Other Illinois,0.3784,30-60,0.3937,0.6113,1.5116,2.4834,scenario
+53871,17031,Northlake,5,0,0,Suburban Cook,0.0000,0-10,0.5556,1.6667,0.0000,2.7778,Cook parcel mix
+66196,17117,Royal Lakes village,5,0,0,Other Illinois,0.9412,60-100,0.6013,0.6113,3.5647,0.2228,scenario
+10591,17041,Camargo village,5,0,0,Other Illinois,0.6667,60-100,0.6013,0.6113,2.5250,1.2625,scenario
+77941,17041,Villa Grove,5,0,0,Other Illinois,0.1224,10-30,2.0212,0.6113,0.2899,2.0777,scenario
+19083,17097,Deer Park village,5,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,0.6013,0.6113,3.7875,0.0000,scenario
+21553,17119,East Alton village,5,0,0,Madison and St. Clair,0.1602,10-30,2.0212,0.6113,0.3792,1.9884,scenario
+52116,17163,New Athens village,5,0,0,Madison and St. Clair,0.5417,30-60,0.3937,0.6113,2.1640,1.8311,scenario
+45889,17109,Macomb,5,0,0,Other Illinois,0.1937,10-30,2.0212,0.6113,0.4586,1.9090,scenario
+24374,17195,Erie village,5,4,0,Other Illinois,0.7778,60-100,0.6013,0.6113,2.9458,0.8417,scenario
+26571,17031,Flossmoor village,5,0,0,Suburban Cook,0.1219,10-30,0.0000,0.0000,1.0000,4.0000,Cook parcel mix
+11618,17023,Casey,5,0,0,Other Illinois,0.3548,30-60,0.3937,0.6113,1.4176,2.5775,scenario
+72702,17141,Stillman Valley village,5,2,0,Other Illinois,0.3457,30-60,0.3937,0.6113,1.3810,2.6141,scenario
+60222,17149,Pittsfield,5,4,0,Other Illinois,0.2075,10-30,2.0212,0.6113,0.4914,1.8762,scenario
+44498,17115,Long Creek village,4,0,0,Other Illinois,0.6867,60-100,0.4810,0.4890,2.0808,0.9492,scenario
+16119,17203,Congerville village,4,0,0,Other Illinois,0.6364,60-100,0.4810,0.4890,1.9282,1.1018,scenario
+24166,17199,Energy village,4,0,0,Other Illinois,0.9381,60-100,0.4810,0.4890,2.8423,0.1877,scenario
+52623,17041,Newman,4,0,0,Other Illinois,0.2857,10-30,1.6169,0.4890,0.5412,1.3529,scenario
+21904,17031,East Hazel Crest village,4,0,0,Suburban Cook,0.3333,30-60,0.3149,0.4890,1.0654,2.1307,scenario
+02882,17147,Atwood village,4,0,0,Other Illinois,0.0000,0-10,1.4286,0.4890,0.0000,2.0824,scenario
+30328,17031,Golf village,4,0,0,Suburban Cook,,,4.0000,0.0000,0.0000,0.0000,Cook parcel mix
+33435,17031,Harwood Heights village,4,0,0,Suburban Cook,0.0000,0-10,4.0000,0.0000,0.0000,0.0000,Cook parcel mix
+66794,17051,St. Elmo,4,0,0,Other Illinois,0.8947,60-100,0.4810,0.4890,2.7110,0.3189,scenario
+40416,17095,Knoxville,4,0,0,Other Illinois,0.1905,10-30,1.6169,0.4890,0.3608,1.5333,scenario
+31165,17193,Grayville,4,0,0,Other Illinois,0.4372,30-60,0.3149,0.4890,1.3973,1.7988,scenario
+68081,17031,Schiller Park village,4,0,0,Suburban Cook,0.0000,0-10,1.1429,0.0000,0.0000,2.8571,Cook parcel mix
+45278,17195,Lyndon village,4,0,0,Other Illinois,0.6000,30-60,0.3149,0.4890,1.9176,1.2784,scenario
+24816,17191,Fairfield,4,0,0,Other Illinois,0.3991,30-60,0.3149,0.4890,1.2754,1.9207,scenario
+20643,17113,Downs village,4,0,0,Other Illinois,0.7429,60-100,0.4810,0.4890,2.2508,0.7791,scenario
+39727,17073,Kewanee,4,0,0,Other Illinois,0.1743,10-30,1.6169,0.4890,0.3302,1.5639,scenario
+45811,17113,McLean village,4,0,0,Other Illinois,0.5000,30-60,0.3149,0.4890,1.5980,1.5980,scenario
+47007,17031,Markham,4,0,0,Suburban Cook,0.1568,10-30,0.0000,0.0000,0.0000,4.0000,Cook parcel mix
+53377,17031,Norridge village,4,0,0,Suburban Cook,0.0000,0-10,2.0000,0.1333,0.0000,1.8667,Cook parcel mix
+41214,17117,Lake Ka-Ho village,4,0,0,Other Illinois,1.0000,60-100,0.4810,0.4890,3.0300,0.0000,scenario
+11228,17027,Carlyle,4,0,0,Other Illinois,0.6168,60-100,0.4810,0.4890,1.8689,1.1611,scenario
+78916,17115,Warrensburg village,4,0,0,Other Illinois,0.3333,30-60,0.3149,0.4890,1.0654,2.1307,scenario
+54885,17031,Oak Park village,4,0,86,Suburban Cook,0.0000,0-10,2.3030,0.0000,0.0000,1.6970,Cook parcel mix
+38635,17181,Jonesboro,4,0,0,Other Illinois,0.3636,30-60,0.3149,0.4890,1.1622,2.0339,scenario
+70850,17031,South Holland village,3,0,0,Suburban Cook,0.0503,0-10,0.0000,1.0000,0.0000,2.0000,Cook parcel mix
+03948,17149,Barry,3,0,0,Other Illinois,0.4118,30-60,0.2362,0.3668,0.9870,1.4100,scenario
+35879,17031,Homewood village,3,0,0,Suburban Cook,0.0000,0-10,0.7500,0.0000,0.0000,2.2500,Cook parcel mix
+60872,17005,Pocahontas village,3,0,0,Other Illinois,0.5000,30-60,0.2362,0.3668,1.1985,1.1985,scenario
+58174,17167,Pawnee village,3,0,0,Other Illinois,0.3000,10-30,1.2127,0.3668,0.4262,0.9944,scenario
+68510,17203,Secor village,3,0,0,Other Illinois,0.5000,30-60,0.2362,0.3668,1.1985,1.1985,scenario
+30757,17099,Grand Ridge village,3,0,0,Other Illinois,0.2500,10-30,1.2127,0.3668,0.3551,1.0654,scenario
+68640,17099,Seneca village,3,0,0,Other Illinois,0.7793,60-100,0.3608,0.3668,1.7710,0.5015,scenario
+47774,17031,Maywood village,3,17,200,Suburban Cook,0.0000,0-10,0.4000,0.8000,0.0000,1.8000,Cook parcel mix
+66989,17163,St. Libory village,3,0,0,Madison and St. Clair,0.6667,60-100,0.3608,0.3668,1.5150,0.7575,scenario
+11150,17161,Carbon Cliff village,3,0,0,Other Illinois,0.8000,60-100,0.3608,0.3668,1.8180,0.4545,scenario
+55353,17099,Oglesby,3,0,0,Other Illinois,0.2534,10-30,1.2127,0.3668,0.3600,1.0606,scenario
+03610,17097,Bannockburn village,3,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,0.3608,0.3668,2.2725,0.0000,scenario
+28326,17095,Galesburg,3,0,0,Other Illinois,0.2335,10-30,1.2127,0.3668,0.3317,1.0888,scenario
+40065,17037,Kingston village,3,0,0,Other Illinois,0.6000,30-60,0.2362,0.3668,1.4382,0.9588,scenario
+82491,17201,Winnebago village,3,0,0,Other Illinois,0.2500,10-30,1.2127,0.3668,0.3551,1.0654,scenario
+37127,17167,Illiopolis village,3,2,0,Other Illinois,0.4615,30-60,0.2362,0.3668,1.1063,1.2907,scenario
+62757,17099,Ransom village,3,0,0,Other Illinois,0.2500,10-30,1.2127,0.3668,0.3551,1.0654,scenario
+35086,17031,Hillside village,3,0,42,Suburban Cook,0.0861,0-10,1.5000,0.0000,0.0000,1.5000,Cook parcel mix
+45941,17115,Macon,3,0,0,Other Illinois,0.9412,60-100,0.3608,0.3668,2.1388,0.1337,scenario
+72156,17011,Spring Valley,3,0,0,Other Illinois,0.2812,10-30,1.2127,0.3668,0.3994,1.0211,scenario
+80073,17055,West City village,3,0,0,Other Illinois,0.7500,60-100,0.3608,0.3668,1.7044,0.5681,scenario
+00555,17027,Albers village,3,0,0,Other Illinois,1.0000,60-100,0.3608,0.3668,2.2725,0.0000,scenario
+28430,17073,Galva,3,0,0,Other Illinois,0.2857,10-30,1.2127,0.3668,0.4059,1.0147,scenario
+00737,17119,Alhambra village,3,0,0,Madison and St. Clair,0.6667,60-100,0.3608,0.3668,1.5150,0.7575,scenario
+61977,17195,Prophetstown,3,0,0,Other Illinois,0.3636,30-60,0.2362,0.3668,0.8717,1.5254,scenario
+11527,17067,Carthage,3,0,0,Other Illinois,0.1304,10-30,1.2127,0.3668,0.1853,1.2353,scenario
+28144,17195,Fulton,3,0,0,Other Illinois,0.3123,30-60,0.2362,0.3668,0.7486,1.6484,scenario
+11176,17063,Carbon Hill village,3,0,0,Other Illinois,0.3750,30-60,0.2362,0.3668,0.8989,1.4982,scenario
+71240,17119,South Roxana village,3,0,0,Madison and St. Clair,0.1667,10-30,1.2127,0.3668,0.2368,1.1838,scenario
+31732,17113,Gridley village,3,0,0,Other Illinois,0.2308,10-30,1.2127,0.3668,0.3278,1.0927,scenario
+20890,17189,Du Bois village,3,0,0,Other Illinois,0.0000,0-10,1.0714,0.3668,0.0000,1.5618,scenario
+39909,17021,Kincaid village,3,0,0,Other Illinois,0.3600,30-60,0.2362,0.3668,0.8629,1.5341,scenario
+22645,17021,Edinburg village,3,0,0,Other Illinois,0.2727,10-30,1.2127,0.3668,0.3874,1.0331,scenario
+49893,17091,Momence,3,0,0,Other Illinois,0.0873,0-10,1.0714,0.3668,0.1364,1.4254,scenario
+46383,17125,Manito village,3,0,0,Other Illinois,0.6667,60-100,0.3608,0.3668,1.5150,0.7575,scenario
+02609,17021,Assumption,3,0,0,Other Illinois,0.1111,10-30,1.2127,0.3668,0.1578,1.2627,scenario
+36815,17199,Hurst,3,0,0,Other Illinois,1.0000,60-100,0.3608,0.3668,2.2725,0.0000,scenario
+51128,17107,Mount Pulaski,3,0,0,Other Illinois,0.0714,0-10,1.0714,0.3668,0.1116,1.4503,scenario
+37179,17081,Ina village,3,0,0,Other Illinois,0.8800,60-100,0.3608,0.3668,1.9998,0.2727,scenario
+34384,17091,Herscher village,3,0,0,Other Illinois,0.6250,60-100,0.3608,0.3668,1.4203,0.8522,scenario
+38115,17137,Jacksonville,3,14,0,Other Illinois,0.3435,30-60,0.2362,0.3668,0.8233,1.5737,scenario
+56484,17141,Oregon,3,6,0,Other Illinois,0.4146,30-60,0.2362,0.3668,0.9939,1.4031,scenario
+75107,17019,Thomasboro village,2,0,0,Other Illinois,0.0000,0-10,0.7143,0.2445,0.0000,1.0412,scenario
+25713,17163,Fayetteville village,2,0,0,Madison and St. Clair,0.8000,60-100,0.2405,0.2445,1.2120,0.3030,scenario
+49191,17015,Milledgeville village,2,0,0,Other Illinois,0.5714,30-60,0.1575,0.2445,0.9132,0.6849,scenario
+35398,17027,Hoffman village,2,0,0,Other Illinois,0.2000,10-30,0.8085,0.2445,0.1894,0.7576,scenario
+75848,17173,Tower Hill village,2,0,0,Other Illinois,0.4286,30-60,0.1575,0.2445,0.6849,0.9132,scenario
+17549,17179,Creve Coeur village,2,0,0,Other Illinois,0.3523,30-60,0.1575,0.2445,0.5630,1.0350,scenario
+19031,17195,Deer Grove village,2,0,0,Other Illinois,,,0.0000,2.0000,0.0000,0.0000,unknown
+64590,17203,Roanoke village,2,0,0,Other Illinois,0.1250,10-30,0.8085,0.2445,0.1184,0.8286,scenario
+04351,17017,Beardstown,2,0,0,Other Illinois,0.1810,10-30,0.8085,0.2445,0.1714,0.7756,scenario
+28963,17183,Georgetown,2,0,0,Other Illinois,0.1481,10-30,0.8085,0.2445,0.1403,0.8067,scenario
+49568,17203,Minonk,2,0,0,Other Illinois,0.3684,30-60,0.1575,0.2445,0.5887,1.0093,scenario
+12450,17017,Chandlerville village,2,2,0,Other Illinois,0.1429,10-30,0.8085,0.2445,0.1353,0.8117,scenario
+14351,17031,Cicero town,2,2,0,Suburban Cook,0.0000,0-10,0.0000,0.0000,0.0000,2.0000,Cook parcel mix
+80931,17183,Westville village,2,0,0,Other Illinois,0.2727,10-30,0.8085,0.2445,0.2583,0.6887,scenario
+62744,17183,Rankin village,2,0,0,Other Illinois,0.2500,10-30,0.8085,0.2445,0.2368,0.7103,scenario
+76935,17197,University Park village,2,0,0,"Kane, Kendall, Lake, McHenry, Will",0.8810,60-100,0.2405,0.2445,1.3347,0.1803,scenario
+county17183,17183,Grant township,2,0,0,Other Illinois,0.9194,60-100,0.2405,0.2445,1.3929,0.1221,scenario
+59533,17019,Philo village,2,0,0,Other Illinois,0.5000,30-60,0.1575,0.2445,0.7990,0.7990,scenario
+00516,17195,Albany village,2,0,0,Other Illinois,0.5000,30-60,0.1575,0.2445,0.7990,0.7990,scenario
+10373,17163,Cahokia Heights,2,0,0,Madison and St. Clair,,,0.0000,2.0000,0.0000,0.0000,unknown
+57732,17031,Park Forest village,2,0,44,Suburban Cook,0.0252,0-10,0.7143,0.2445,0.0263,1.0149,scenario
+79228,17075,Watseka,2,0,0,Other Illinois,0.5000,30-60,0.1575,0.2445,0.7990,0.7990,scenario
+29483,17143,Glasford village,2,0,0,Other Illinois,0.2500,10-30,0.8085,0.2445,0.2368,0.7103,scenario
+23698,17143,Elmwood,2,0,0,Other Illinois,0.1111,10-30,0.8085,0.2445,0.1052,0.8418,scenario
+43510,17091,Limestone village,2,0,0,Other Illinois,0.3333,30-60,0.1575,0.2445,0.5327,1.0654,scenario
+08303,17143,Brimfield village,2,0,0,Other Illinois,0.2500,10-30,0.8085,0.2445,0.2368,0.7103,scenario
+60937,17141,Polo,2,0,0,Other Illinois,0.1667,10-30,0.8085,0.2445,0.1578,0.7892,scenario
+11358,17089,Carpentersville village,2,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5357,30-60,0.1575,0.2445,0.8560,0.7420,scenario
+04598,17049,Beecher City village,2,0,0,Other Illinois,0.6667,60-100,0.2405,0.2445,1.0100,0.5050,scenario
+21683,17085,East Dubuque,2,4,0,Other Illinois,0.3913,30-60,0.1575,0.2445,0.6253,0.9727,scenario
+05612,17139,Bethany village,2,0,0,Other Illinois,0.4444,30-60,0.1575,0.2445,0.7102,0.8878,scenario
+50283,17049,Montrose village,2,0,0,Other Illinois,0.7500,60-100,0.2405,0.2445,1.1362,0.3787,scenario
+53585,17055,North City village,2,0,0,Other Illinois,1.0000,60-100,0.2405,0.2445,1.5150,0.0000,scenario
+05144,17147,Bement village,2,0,0,Other Illinois,0.3333,30-60,0.1575,0.2445,0.5327,1.0654,scenario
+47527,17131,Matherville village,2,0,0,Other Illinois,0.2000,10-30,0.8085,0.2445,0.1894,0.7576,scenario
+county17127,17127,Massac County Unincorporated Area,2,0,0,Other Illinois,0.9860,60-100,0.2405,0.2445,1.4938,0.0212,scenario
+08706,17127,Brookport,2,0,0,Other Illinois,0.8235,60-100,0.2405,0.2445,1.2476,0.2674,scenario
+37712,17075,Iroquois village,2,0,0,Other Illinois,1.0000,60-100,0.2405,0.2445,1.5150,0.0000,scenario
+79813,17123,Wenona,2,0,0,Other Illinois,0.2222,10-30,0.8085,0.2445,0.2105,0.7366,scenario
+14936,17075,Clifton village,2,0,0,Other Illinois,1.0000,60-100,0.2405,0.2445,1.5150,0.0000,scenario
+66768,17057,St. David village,2,0,0,Other Illinois,0.3333,30-60,0.1575,0.2445,0.5327,1.0654,scenario
+10643,17073,Cambridge village,2,0,0,Other Illinois,0.8333,60-100,0.2405,0.2445,1.2625,0.2525,scenario
+44160,17119,Livingston village,2,0,0,Madison and St. Clair,0.6667,60-100,0.2405,0.2445,1.0100,0.5050,scenario
+28638,17063,Gardner village,2,0,0,Other Illinois,0.0000,0-10,0.7143,0.2445,0.0000,1.0412,scenario
+27026,17105,Forrest village,2,2,0,Other Illinois,0.1111,10-30,0.8085,0.2445,0.1052,0.8418,scenario
+34982,17141,Hillcrest village,2,0,0,Other Illinois,0.5000,30-60,0.1575,0.2445,0.7990,0.7990,scenario
+44823,17099,Lostant village,2,0,0,Other Illinois,0.2000,10-30,0.8085,0.2445,0.1894,0.7576,scenario
+50751,17153,Mound City,2,0,0,Other Illinois,0.7143,60-100,0.2405,0.2445,1.0821,0.4329,scenario
+21254,17163,Dupo village,2,0,0,Madison and St. Clair,0.6000,30-60,0.1575,0.2445,0.9588,0.6392,scenario
+64421,17031,Riverside village,2,0,0,Suburban Cook,0.0000,0-10,2.0000,0.0000,0.0000,0.0000,Cook parcel mix
+70629,17031,South Chicago Heights village,2,0,0,Suburban Cook,0.1636,10-30,0.0000,0.0000,0.0000,2.0000,Cook parcel mix
+32564,17161,Hampton village,2,0,0,Other Illinois,0.5333,30-60,0.1575,0.2445,0.8523,0.7457,scenario
+16366,17161,Cordova village,2,0,0,Other Illinois,0.8748,60-100,0.2405,0.2445,1.3254,0.1896,scenario
+51986,17035,Neoga,2,0,0,Other Illinois,0.3600,30-60,0.1575,0.2445,0.5753,1.0227,scenario
+53143,17159,Noble village,2,0,0,Other Illinois,0.6000,30-60,0.1575,0.2445,0.9588,0.6392,scenario
+county17095,17095,Knox County Part Unincorporated Area,2,0,0,Other Illinois,0.9686,60-100,0.2405,0.2445,1.4674,0.0475,scenario
+46110,17155,Magnolia village,2,0,0,Other Illinois,1.0000,60-100,0.2405,0.2445,1.5150,0.0000,scenario
+31017,17155,Granville village,2,0,0,Other Illinois,0.4444,30-60,0.1575,0.2445,0.7102,0.8878,scenario
+56237,17071,Oquawka village,2,0,0,Other Illinois,0.5556,30-60,0.1575,0.2445,0.8878,0.7102,scenario
+59156,17149,Perry village,2,0,0,Other Illinois,0.6667,60-100,0.2405,0.2445,1.0100,0.5050,scenario
+02583,17103,Ashton village,1,0,0,Other Illinois,0.7500,60-100,0.1203,0.1223,0.5681,0.1894,scenario
+66534,17019,Sadorus village,1,0,0,Other Illinois,1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+04897,17113,Bellflower village,1,0,0,Other Illinois,1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+29275,17075,Gilman,1,0,0,Other Illinois,0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+39753,17005,Keyesport village,1,0,0,Other Illinois,0.6697,60-100,0.1203,0.1223,0.5073,0.2502,scenario
+12931,17113,Chenoa,1,0,9,Other Illinois,0.6500,60-100,0.1203,0.1223,0.4924,0.2651,scenario
+15495,17113,Colfax village,1,0,0,Other Illinois,0.5455,30-60,0.0787,0.1223,0.4358,0.3632,scenario
+50829,17021,Mount Auburn village,1,0,0,Other Illinois,0.3333,30-60,0.0787,0.1223,0.2663,0.5327,scenario
+12801,17075,Chebanse village,1,0,0,Other Illinois,0.4000,30-60,0.0787,0.1223,0.3196,0.4794,scenario
+56601,17073,Orion village,1,0,0,Other Illinois,0.7143,60-100,0.1203,0.1223,0.5411,0.2164,scenario
+01972,17115,Argenta village,1,0,0,Other Illinois,0.5556,30-60,0.0787,0.1223,0.4439,0.3551,scenario
+33227,17115,Harristown village,1,0,0,Other Illinois,0.6154,60-100,0.1203,0.1223,0.4661,0.2913,scenario
+41859,17015,Lanark,1,0,0,Other Illinois,0.1429,10-30,0.4042,0.1223,0.0676,0.4059,scenario
+04273,17203,Bay View Gardens village,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+06171,17073,Bishop Hill village,1,0,0,Other Illinois,1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+43900,17093,Lisbon village,1,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+05209,17117,Benld,1,0,0,Other Illinois,0.8333,60-100,0.1203,0.1223,0.6312,0.1262,scenario
+58408,17201,Pecatonica village,1,0,0,Other Illinois,0.1667,10-30,0.4042,0.1223,0.0789,0.3946,scenario
+73261,17071,Stronghurst village,1,0,0,Other Illinois,0.4000,30-60,0.0787,0.1223,0.3196,0.4794,scenario
+21852,17117,East Gillespie village,1,0,0,Other Illinois,1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+69875,17019,Sidney village,1,0,0,Other Illinois,1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+14767,17001,Clayton village,1,0,0,Other Illinois,0.6250,60-100,0.1203,0.1223,0.4734,0.2841,scenario
+07237,17091,Bonfield village,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+69277,17099,Sheridan village,1,0,0,Other Illinois,0.6154,60-100,0.1203,0.1223,0.4661,0.2913,scenario
+05898,17071,Biggsville village,1,0,0,Other Illinois,1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+70161,17089,Sleepy Hollow village,1,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+27533,17111,Fox River Grove village,1,45,65,"Kane, Kendall, Lake, McHenry, Will",0.1000,0-10,0.3571,0.1223,0.0521,0.4685,scenario
+48853,17107,Middletown village,1,0,0,Other Illinois,1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+72780,17085,Stockton village,1,0,0,Other Illinois,0.9630,60-100,0.1203,0.1223,0.7294,0.0281,scenario
+70525,17005,Sorento village,1,0,0,Other Illinois,0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+21826,17095,East Galesburg village,1,0,0,Other Illinois,0.8333,60-100,0.1203,0.1223,0.6312,0.1262,scenario
+59273,17019,Pesotum village,1,2,0,Other Illinois,0.2500,10-30,0.4042,0.1223,0.1184,0.3551,scenario
+45616,17111,McCullom Lake village,1,0,0,"Kane, Kendall, Lake, McHenry, Will",0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+02752,17107,Atlanta,1,0,0,Other Illinois,0.2400,10-30,0.4042,0.1223,0.1136,0.3599,scenario
+74275,17197,Symerton village,1,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+19616,17077,De Soto village,1,0,0,Other Illinois,0.1818,10-30,0.4042,0.1223,0.0861,0.3874,scenario
+48333,17099,Mendota,1,0,0,Other Illinois,0.0322,0-10,0.3571,0.1223,0.0168,0.5038,scenario
+40598,17011,Ladd village,1,0,0,Other Illinois,0.2500,10-30,0.4042,0.1223,0.1184,0.3551,scenario
+69212,17075,Sheldon village,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+49048,17075,Milford village,1,0,0,Other Illinois,0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+34865,17097,Highwood,1,0,0,"Kane, Kendall, Lake, McHenry, Will",0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+52103,17093,Newark village,1,0,0,"Kane, Kendall, Lake, McHenry, Will",0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+19499,17011,De Pue village,1,0,0,Other Illinois,0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+25063,17057,Fairview village,1,0,0,Other Illinois,1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+01114,17119,Alton,1,40,0,Madison and St. Clair,0.2871,10-30,0.4042,0.1223,0.1360,0.3376,scenario
+75081,17097,Third Lake village,1,0,0,"Kane, Kendall, Lake, McHenry, Will",1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+14273,17045,Chrisman,1,0,0,Other Illinois,0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+18940,17179,Deer Creek village,1,0,0,Other Illinois,0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+58369,17177,Pearl City village,1,0,0,Other Illinois,0.6000,30-60,0.0787,0.1223,0.4794,0.3196,scenario
+42834,17177,Lena village,1,0,0,Other Illinois,0.8889,60-100,0.1203,0.1223,0.6733,0.0842,scenario
+21176,17143,Dunlap village,1,0,0,Other Illinois,0.1667,10-30,0.4042,0.1223,0.0789,0.3946,scenario
+73040,17173,Strasburg village,1,0,0,Other Illinois,0.2000,10-30,0.4042,0.1223,0.0947,0.3788,scenario
+32668,17143,Hanna City village,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+80736,17143,West Peoria,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+12268,17147,Cerro Gordo village,1,0,0,Other Illinois,0.8000,60-100,0.1203,0.1223,0.6060,0.1515,scenario
+19200,17147,De Land village,1,0,0,Other Illinois,0.4545,30-60,0.0787,0.1223,0.3632,0.4358,scenario
+32499,17147,Hammond village,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+35281,17041,Hindsboro village,1,0,0,Other Illinois,1.0000,60-100,0.1203,0.1223,0.7575,0.0000,scenario
+51791,17067,Nauvoo,1,0,0,Other Illinois,0.9000,60-100,0.1203,0.1223,0.6817,0.0757,scenario
+31771,17149,Griggsville,1,0,0,Other Illinois,0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+30133,17151,Golconda,1,0,0,Other Illinois,0.3958,30-60,0.0787,0.1223,0.3163,0.4828,scenario
+50777,17153,Mounds,1,0,0,Other Illinois,0.4762,30-60,0.0787,0.1223,0.3805,0.4185,scenario
+70460,17037,Somonauk village,1,0,0,Other Illinois,0.3333,30-60,0.0787,0.1223,0.2663,0.5327,scenario
+03454,17157,Baldwin village,1,0,0,Other Illinois,0.6667,60-100,0.1203,0.1223,0.5050,0.2525,scenario
+18745,17167,Dawson village,1,0,0,Other Illinois,0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+40156,17037,Kirkland village,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+72468,17157,Steeleville village,1,0,0,Other Illinois,0.3333,30-60,0.0787,0.1223,0.2663,0.5327,scenario
+73547,17163,Summerfield village,1,0,0,Madison and St. Clair,0.3333,30-60,0.0787,0.1223,0.2663,0.5327,scenario
+45564,17031,McCook village,1,0,0,Suburban Cook,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+36841,17033,Hutsonville village,1,0,0,Other Illinois,0.6923,60-100,0.1203,0.1223,0.5244,0.2331,scenario
+36126,17179,Hopedale village,1,0,0,Other Illinois,0.6364,60-100,0.1203,0.1223,0.4820,0.2755,scenario
+47111,17179,Marquette Heights,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+45044,17139,Lovington village,1,0,0,Other Illinois,0.2000,10-30,0.4042,0.1223,0.0947,0.3788,scenario
+79358,17137,Waverly,1,0,0,Other Illinois,0.2500,10-30,0.4042,0.1223,0.1184,0.3551,scenario
+47787,17063,Mazon village,1,0,0,Other Illinois,0.6667,60-100,0.1203,0.1223,0.5050,0.2525,scenario
+21579,17063,East Brooklyn village,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+31368,17061,Greenfield,1,0,0,Other Illinois,0.5000,30-60,0.0787,0.1223,0.3995,0.3995,scenario
+52415,17119,New Douglas village,1,0,0,Madison and St. Clair,0.2000,10-30,0.4042,0.1223,0.0947,0.3788,scenario
+43055,17057,Lewistown,1,0,0,Other Illinois,0.2821,10-30,0.4042,0.1223,0.1336,0.3400,scenario
+77473,17119,Venice,1,0,0,Madison and St. Clair,0.0270,0-10,0.3571,0.1223,0.0141,0.5065,scenario
+25531,17057,Farmington,1,4,0,Other Illinois,0.3125,30-60,0.0787,0.1223,0.2497,0.5493,scenario
+83505,17119,Worden village,1,0,0,Madison and St. Clair,0.1579,10-30,0.4042,0.1223,0.0748,0.3987,scenario
+63706,17031,Richton Park village,1,0,55,Suburban Cook,0.1168,10-30,0.0000,0.0000,0.0667,0.9333,Cook parcel mix
+50010,17187,Monmouth,1,44,0,Other Illinois,0.1579,10-30,0.4042,0.1223,0.0748,0.3987,scenario
+40182,17187,Kirkwood village,1,0,0,Other Illinois,0.5714,30-60,0.0787,0.1223,0.4566,0.3424,scenario
+67444,17121,Sandoval village,1,0,0,Other Illinois,0.4118,30-60,0.0787,0.1223,0.3290,0.4700,scenario
+36150,17123,Hopewell village,1,0,0,Other Illinois,,,0.0000,1.0000,0.0000,0.0000,unknown
+40559,17123,Lacon,1,0,0,Other Illinois,0.3125,30-60,0.0787,0.1223,0.2497,0.5493,scenario
+61366,17183,Potomac village,1,0,0,Other Illinois,0.1667,10-30,0.4042,0.1223,0.0789,0.3946,scenario
+36061,17183,Hoopeston,1,0,0,Other Illinois,0.2581,10-30,0.4042,0.1223,0.1222,0.3513,scenario
+67613,17125,San Jose village,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+66209,17055,Royalton village,1,0,0,Other Illinois,0.3462,30-60,0.0787,0.1223,0.2766,0.5224,scenario
+04689,17183,Belgium village,1,0,0,Other Illinois,0.7273,60-100,0.1203,0.1223,0.5509,0.2066,scenario
+15300,17181,Cobden village,1,0,0,Other Illinois,0.7143,60-100,0.1203,0.1223,0.5411,0.2164,scenario
+29125,17053,Gibson City,1,0,0,Other Illinois,0.3341,30-60,0.0787,0.1223,0.2670,0.5320,scenario
+14026,17031,Chicago Heights,1,0,0,Suburban Cook,0.0622,0-10,0.0000,0.0000,0.0000,1.0000,Cook parcel mix
+33877,17133,Hecker village,1,0,0,Other Illinois,0.0000,0-10,0.3571,0.1223,0.0000,0.5206,scenario
+46487,17147,Mansfield village,1,0,0,Other Illinois,0.8000,60-100,0.1203,0.1223,0.6060,0.1515,scenario

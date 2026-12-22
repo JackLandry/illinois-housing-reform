@@ -1,0 +1,2718 @@
+{
+  "id" : "ekg5-frzt",
+  "name" : "2022 - 2024 NTD Annual Data - Metrics",
+  "assetType" : "dataset",
+  "attribution" : "Federal Transit Administration",
+  "attributionLink" : "https://www.transit.dot.gov/ntd/ntd-data",
+  "averageRating" : 0,
+  "category" : "Public Transit",
+  "createdAt" : 1693505130,
+  "description" : "This dataset details service and cost efficiency metrics for agencies reporting to the National Transit Database in the 2022, 2023, and 2024 report years.\n\nOnly Full Reporters report data on Passenger Miles. The columns containing ratios have been calculated as the average across all reporting modes, not as the ratio of summed data. Thus, each transit agency received equal weight, regardless of that agency's total ridership.\n\nNTD Data Tables organize and summarize data from the National Transit Database in a manner that is more useful for quick reference and summary analysis. This dataset is based on the 2022 - 2024 Federal Funding Allocation, Operating Expenses, and Service database files.\n\nIn years 2015-2021, you can find this data in the \"Metrics\" data table on NTD Program website, at https://transit.dot.gov/ntd/ntd-data.\n\nIn versions of the NTD data tables from before 2014, you can find data on metrics in the files called \"Fare per Passenger and Recovery Ratio\" and \"Service Supplied and Consumed Ratios.\"\n\nIf you have any other questions about this table, please contact the NTD Help Desk at NTDHelp@dot.gov.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "domainCName" : "data.transportation.gov",
+  "downloadCount" : 9252,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "USGOV_WORKS",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 40856217,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1725968000,
+  "publicationGroup" : 19273788,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1783435235,
+  "rowsUpdatedBy" : "wjqh-6sh7",
+  "tableId" : 19647767,
+  "totalTimesRated" : 0,
+  "viewCount" : 27884,
+  "viewLastModified" : 1788393793,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1778621615,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 7467406,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1778621415,
+    "targetAudience" : "public",
+    "workflowId" : 568,
+    "reviewer" : {
+      "id" : "ua8u-nz9s",
+      "displayName" : "Adam Zuiderveld"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1778621615,
+      "failureCount" : 0,
+      "startedAt" : 1778621615,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "ua8u-nz9s",
+      "displayName" : "Adam Zuiderveld"
+    }
+  }, {
+    "message" : "The `strict_permissions` flag must be on to enable internal approvals.",
+    "state" : "unsubmittable",
+    "targetAudience" : "internal",
+    "workflowId" : 5258
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 599233067,
+    "name" : "Agency",
+    "dataTypeName" : "text",
+    "description" : "The transit agency's name.",
+    "fieldName" : "agency",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248884,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "Zuni Pueblo, dba: A:Shiwi Transit",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Massachusetts Bay Transportation Authority",
+        "count" : "25"
+      }, {
+        "item" : "Utah Transit Authority",
+        "count" : "24"
+      }, {
+        "item" : "New Jersey Transit Corporation",
+        "count" : "24"
+      }, {
+        "item" : "Los Angeles County",
+        "count" : "22"
+      }, {
+        "item" : "Transportation District Commission of Hampton Roads, dba: Hampton Roads Transit",
+        "count" : "21"
+      }, {
+        "item" : "Southeastern Pennsylvania Transportation Authority",
+        "count" : "21"
+      }, {
+        "item" : "Pace, the Suburban Bus Division of the Regional Transportation Authority, dba: Pace Suburban Bus",
+        "count" : "20"
+      }, {
+        "item" : "Dallas Area Rapid Transit",
+        "count" : "20"
+      }, {
+        "item" : "City and County of San Francisco, dba: San Francisco Municipal Transportation Agency",
+        "count" : "18"
+      }, {
+        "item" : "Pinellas Suncoast Transit Authority",
+        "count" : "18"
+      }, {
+        "item" : "Denton County Transportation Authority",
+        "count" : "18"
+      }, {
+        "item" : "Lane Transit District",
+        "count" : "18"
+      }, {
+        "item" : "Fort Worth Transportation Authority, dba: Trinity Metro",
+        "count" : "18"
+      }, {
+        "item" : "The Greater Cleveland Regional Transit Authority",
+        "count" : "18"
+      }, {
+        "item" : "San Diego Metropolitan Transit System",
+        "count" : "18"
+      }, {
+        "item" : "Jacksonville Transportation Authority",
+        "count" : "18"
+      }, {
+        "item" : "Kansas City Area Transportation Authority",
+        "count" : "18"
+      }, {
+        "item" : "King County, dba: King County Metro",
+        "count" : "16"
+      }, {
+        "item" : "Central Puget Sound Regional Transit Authority, dba: Sound Transit",
+        "count" : "16"
+      }, {
+        "item" : "Central Oklahoma Transportation and Parking Authority, dba: EMBARK",
+        "count" : "16"
+      } ],
+      "smallest" : "10-15 Regional Transit Agency",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233068,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "description" : "The city in which the agency is headquartered.",
+    "fieldName" : "city",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248882,
+    "cachedContents" : {
+      "non_null" : "11041",
+      "largest" : "Zuni",
+      "null" : "71",
+      "top" : [ {
+        "item" : "Jackson",
+        "count" : "53"
+      }, {
+        "item" : "Portland",
+        "count" : "47"
+      }, {
+        "item" : "Auburn",
+        "count" : "45"
+      }, {
+        "item" : "Rochester",
+        "count" : "44"
+      }, {
+        "item" : "Burlington",
+        "count" : "43"
+      }, {
+        "item" : "Seattle",
+        "count" : "43"
+      }, {
+        "item" : "Alhambra",
+        "count" : "42"
+      }, {
+        "item" : "Columbus",
+        "count" : "38"
+      }, {
+        "item" : "Los Angeles",
+        "count" : "36"
+      }, {
+        "item" : "Houston",
+        "count" : "36"
+      }, {
+        "item" : "Washington",
+        "count" : "36"
+      }, {
+        "item" : "Richmond",
+        "count" : "35"
+      }, {
+        "item" : "Madison",
+        "count" : "34"
+      }, {
+        "item" : "Tallahassee",
+        "count" : "33"
+      }, {
+        "item" : "San Francisco",
+        "count" : "33"
+      }, {
+        "item" : "Arlington Heights",
+        "count" : "31"
+      }, {
+        "item" : "Springfield",
+        "count" : "30"
+      }, {
+        "item" : "Baltimore",
+        "count" : "30"
+      }, {
+        "item" : "Lancaster",
+        "count" : "30"
+      }, {
+        "item" : "Oakland",
+        "count" : "30"
+      } ],
+      "smallest" : "Abbeville",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233069,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "description" : "The state in which the agency is headquartered.",
+    "fieldName" : "state",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248891,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "WY",
+      "null" : "0",
+      "top" : [ {
+        "item" : "CA",
+        "count" : "1280"
+      }, {
+        "item" : "TX",
+        "count" : "508"
+      }, {
+        "item" : "NC",
+        "count" : "475"
+      }, {
+        "item" : "FL",
+        "count" : "436"
+      }, {
+        "item" : "WA",
+        "count" : "422"
+      }, {
+        "item" : "NY",
+        "count" : "394"
+      }, {
+        "item" : "MI",
+        "count" : "388"
+      }, {
+        "item" : "OH",
+        "count" : "341"
+      }, {
+        "item" : "WI",
+        "count" : "338"
+      }, {
+        "item" : "OR",
+        "count" : "327"
+      }, {
+        "item" : "GA",
+        "count" : "323"
+      }, {
+        "item" : "IL",
+        "count" : "316"
+      }, {
+        "item" : "PA",
+        "count" : "312"
+      }, {
+        "item" : "KS",
+        "count" : "309"
+      }, {
+        "item" : "IN",
+        "count" : "289"
+      }, {
+        "item" : "CO",
+        "count" : "278"
+      }, {
+        "item" : "MN",
+        "count" : "236"
+      }, {
+        "item" : "PR",
+        "count" : "234"
+      }, {
+        "item" : "VA",
+        "count" : "225"
+      }, {
+        "item" : "AZ",
+        "count" : "199"
+      } ],
+      "smallest" : "AK",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233070,
+    "name" : "NTD ID",
+    "dataTypeName" : "text",
+    "description" : "A five-digit identifying number for each agency used in the current NTD system.",
+    "fieldName" : "ntd_id",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148928408,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "99475",
+      "null" : "0",
+      "top" : [ {
+        "item" : "10003",
+        "count" : "25"
+      }, {
+        "item" : "20080",
+        "count" : "24"
+      }, {
+        "item" : "30034",
+        "count" : "24"
+      }, {
+        "item" : "60008",
+        "count" : "24"
+      }, {
+        "item" : "00001",
+        "count" : "24"
+      }, {
+        "item" : "80001",
+        "count" : "24"
+      }, {
+        "item" : "30019",
+        "count" : "21"
+      }, {
+        "item" : "90154",
+        "count" : "21"
+      }, {
+        "item" : "40034",
+        "count" : "21"
+      }, {
+        "item" : "30083",
+        "count" : "21"
+      }, {
+        "item" : "50113",
+        "count" : "21"
+      }, {
+        "item" : "60056",
+        "count" : "20"
+      }, {
+        "item" : "80188",
+        "count" : "20"
+      }, {
+        "item" : "40027",
+        "count" : "18"
+      }, {
+        "item" : "60007",
+        "count" : "18"
+      }, {
+        "item" : "00007",
+        "count" : "18"
+      }, {
+        "item" : "60101",
+        "count" : "18"
+      }, {
+        "item" : "80006",
+        "count" : "18"
+      }, {
+        "item" : "40008",
+        "count" : "18"
+      }, {
+        "item" : "40040",
+        "count" : "18"
+      } ],
+      "smallest" : "00001",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233071,
+    "name" : "Organization Type",
+    "dataTypeName" : "text",
+    "description" : "Description of the agency's legal entity.",
+    "fieldName" : "organization_type",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248904,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "University",
+      "null" : "0",
+      "top" : [ {
+        "item" : "City, County or Local Government Unit or Department of Transportation",
+        "count" : "5258"
+      }, {
+        "item" : "Independent Public Agency or Authority of Transit Service",
+        "count" : "3194"
+      }, {
+        "item" : "Private-Non-Profit Corporation",
+        "count" : "1357"
+      }, {
+        "item" : "Tribe",
+        "count" : "430"
+      }, {
+        "item" : "MPO, COG or Other Planning Agency",
+        "count" : "260"
+      }, {
+        "item" : "Area Agency on Aging",
+        "count" : "139"
+      }, {
+        "item" : "State Government Unit or Department of Transportation",
+        "count" : "131"
+      }, {
+        "item" : "Other Publicly-Owned or Privately Chartered Corporation",
+        "count" : "99"
+      }, {
+        "item" : "University",
+        "count" : "85"
+      }, {
+        "item" : "Private-For-Profit Corporation",
+        "count" : "78"
+      }, {
+        "item" : "Subsidiary Unit of a Transit Agency, Reporting Separately",
+        "count" : "51"
+      }, {
+        "item" : "Private Provider Reporting on Behalf of a Public Entity",
+        "count" : "30"
+      } ],
+      "smallest" : "Area Agency on Aging",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233072,
+    "name" : "Reporter Type",
+    "dataTypeName" : "text",
+    "description" : "The type of NTD report that the agency completed this year.",
+    "fieldName" : "reporter_type",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248905,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "Rural Reporter",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Rural Reporter",
+        "count" : "4487"
+      }, {
+        "item" : "Full Reporter",
+        "count" : "3937"
+      }, {
+        "item" : "Reduced Reporter",
+        "count" : "2688"
+      } ],
+      "smallest" : "Full Reporter",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233073,
+    "name" : "Report Year",
+    "dataTypeName" : "text",
+    "description" : "The year in which the data was reported.",
+    "fieldName" : "report_year",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154746073,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "2024",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024",
+        "count" : "3738"
+      }, {
+        "item" : "2023",
+        "count" : "3687"
+      }, {
+        "item" : "2022",
+        "count" : "3687"
+      } ],
+      "smallest" : "2022",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233074,
+    "name" : "Primary UZA UACE Code",
+    "dataTypeName" : "text",
+    "description" : "UACE Code remains consistent across census years.",
+    "fieldName" : "uace_code",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148685215,
+    "cachedContents" : {
+      "non_null" : "6727",
+      "largest" : "99999",
+      "null" : "4385",
+      "top" : [ {
+        "item" : "51445",
+        "count" : "388"
+      }, {
+        "item" : "63217",
+        "count" : "195"
+      }, {
+        "item" : "79093",
+        "count" : "137"
+      }, {
+        "item" : "16264",
+        "count" : "106"
+      }, {
+        "item" : "56602",
+        "count" : "104"
+      }, {
+        "item" : "78904",
+        "count" : "93"
+      }, {
+        "item" : "80389",
+        "count" : "93"
+      }, {
+        "item" : "09271",
+        "count" : "77"
+      }, {
+        "item" : "92242",
+        "count" : "76"
+      }, {
+        "item" : "22042",
+        "count" : "74"
+      }, {
+        "item" : "03817",
+        "count" : "68"
+      }, {
+        "item" : "77068",
+        "count" : "66"
+      }, {
+        "item" : "69076",
+        "count" : "65"
+      }, {
+        "item" : "71317",
+        "count" : "64"
+      }, {
+        "item" : "04843",
+        "count" : "63"
+      }, {
+        "item" : "43912",
+        "count" : "51"
+      }, {
+        "item" : "69697",
+        "count" : "48"
+      }, {
+        "item" : "00053",
+        "count" : "48"
+      }, {
+        "item" : "00002",
+        "count" : "44"
+      }, {
+        "item" : "57628",
+        "count" : "43"
+      } ],
+      "smallest" : "00001",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233075,
+    "name" : "Primary UZA Name",
+    "dataTypeName" : "text",
+    "description" : "The name of the agency's Urbanized Area.",
+    "fieldName" : "uza_name",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148685214,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "Yuma, AZ--CA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Los Angeles--Long Beach--Anaheim, CA",
+        "count" : "387"
+      }, {
+        "item" : "California Non-UZA",
+        "count" : "263"
+      }, {
+        "item" : "Kansas Non-UZA",
+        "count" : "240"
+      }, {
+        "item" : "North Carolina Non-UZA",
+        "count" : "235"
+      }, {
+        "item" : "Michigan Non-UZA",
+        "count" : "216"
+      }, {
+        "item" : "Oregon Non-UZA",
+        "count" : "197"
+      }, {
+        "item" : "Wisconsin Non-UZA",
+        "count" : "197"
+      }, {
+        "item" : "New York--Jersey City--Newark, NY--NJ",
+        "count" : "195"
+      }, {
+        "item" : "Washington Non-UZA",
+        "count" : "193"
+      }, {
+        "item" : "Colorado Non-UZA",
+        "count" : "184"
+      }, {
+        "item" : "Georgia Non-UZA",
+        "count" : "182"
+      }, {
+        "item" : "Nebraska Non-UZA",
+        "count" : "171"
+      }, {
+        "item" : "New York Non-UZA",
+        "count" : "165"
+      }, {
+        "item" : "Minnesota Non-UZA",
+        "count" : "157"
+      }, {
+        "item" : "Ohio Non-UZA",
+        "count" : "150"
+      }, {
+        "item" : "Montana Non-UZA",
+        "count" : "144"
+      }, {
+        "item" : "Illinois Non-UZA",
+        "count" : "144"
+      }, {
+        "item" : "San Juan, PR",
+        "count" : "137"
+      }, {
+        "item" : "Indiana Non-UZA",
+        "count" : "136"
+      }, {
+        "item" : "Pennsylvania Non-UZA",
+        "count" : "108"
+      } ],
+      "smallest" : "Abilene, TX",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233076,
+    "name" : "Primary UZA Population",
+    "dataTypeName" : "number",
+    "description" : "The population of the urbanized area primarily served by the agency.",
+    "fieldName" : "primary_uza_population",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248877,
+    "cachedContents" : {
+      "non_null" : "6726",
+      "largest" : "19426449",
+      "null" : "4386",
+      "top" : [ {
+        "item" : "12237376",
+        "count" : "388"
+      }, {
+        "item" : "19426449",
+        "count" : "195"
+      }, {
+        "item" : "1844410",
+        "count" : "137"
+      }, {
+        "item" : "8671746",
+        "count" : "106"
+      }, {
+        "item" : "6077522",
+        "count" : "104"
+      }, {
+        "item" : "3544011",
+        "count" : "93"
+      }, {
+        "item" : "3515933",
+        "count" : "93"
+      }, {
+        "item" : "4382009",
+        "count" : "77"
+      }, {
+        "item" : "5174759",
+        "count" : "76"
+      }, {
+        "item" : "5732354",
+        "count" : "74"
+      }, {
+        "item" : "5100112",
+        "count" : "68"
+      }, {
+        "item" : "1946618",
+        "count" : "66"
+      }, {
+        "item" : "5696125",
+        "count" : "65"
+      }, {
+        "item" : "2104238",
+        "count" : "64"
+      }, {
+        "item" : "2212038",
+        "count" : "63"
+      }, {
+        "item" : "1674218",
+        "count" : "51"
+      }, {
+        "item" : "1895776",
+        "count" : "48"
+      }, {
+        "item" : "1745039",
+        "count" : "48"
+      }, {
+        "item" : "359299",
+        "count" : "43"
+      }, {
+        "item" : "2914866",
+        "count" : "43"
+      } ],
+      "smallest" : "25672",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233077,
+    "name" : "Agency VOMS",
+    "dataTypeName" : "number",
+    "description" : "The number of revenue vehicles operated across the whole agency to meet the annual maximum service requirement. This is the revenue vehicle count during the peak season of the year; on the week and day that maximum service is provided. Vehicles operated in maximum service (VOMS) exclude atypical days and one-time special events.",
+    "fieldName" : "agency_voms",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248875,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "10133",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2",
+        "count" : "484"
+      }, {
+        "item" : "6",
+        "count" : "416"
+      }, {
+        "item" : "4",
+        "count" : "408"
+      }, {
+        "item" : "5",
+        "count" : "390"
+      }, {
+        "item" : "7",
+        "count" : "387"
+      }, {
+        "item" : "3",
+        "count" : "359"
+      }, {
+        "item" : "8",
+        "count" : "347"
+      }, {
+        "item" : "10",
+        "count" : "334"
+      }, {
+        "item" : "12",
+        "count" : "304"
+      }, {
+        "item" : "9",
+        "count" : "289"
+      }, {
+        "item" : "11",
+        "count" : "286"
+      }, {
+        "item" : "13",
+        "count" : "268"
+      }, {
+        "item" : "14",
+        "count" : "267"
+      }, {
+        "item" : "18",
+        "count" : "239"
+      }, {
+        "item" : "1",
+        "count" : "226"
+      }, {
+        "item" : "15",
+        "count" : "211"
+      }, {
+        "item" : "17",
+        "count" : "191"
+      }, {
+        "item" : "16",
+        "count" : "181"
+      }, {
+        "item" : "24",
+        "count" : "169"
+      }, {
+        "item" : "22",
+        "count" : "162"
+      } ],
+      "smallest" : "0",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233078,
+    "name" : "Mode",
+    "dataTypeName" : "text",
+    "description" : "A system for carrying transit passengers described by specific right-of-way (ROW), technology and operational features.",
+    "fieldName" : "mode",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248889,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "YR",
+      "null" : "0",
+      "top" : [ {
+        "item" : "DR",
+        "count" : "6108"
+      }, {
+        "item" : "MB",
+        "count" : "3656"
+      }, {
+        "item" : "CB",
+        "count" : "488"
+      }, {
+        "item" : "VP",
+        "count" : "330"
+      }, {
+        "item" : "FB",
+        "count" : "123"
+      }, {
+        "item" : "CR",
+        "count" : "88"
+      }, {
+        "item" : "SR",
+        "count" : "75"
+      }, {
+        "item" : "LR",
+        "count" : "69"
+      }, {
+        "item" : "RB",
+        "count" : "54"
+      }, {
+        "item" : "HR",
+        "count" : "47"
+      }, {
+        "item" : "YR",
+        "count" : "19"
+      }, {
+        "item" : "MG",
+        "count" : "18"
+      }, {
+        "item" : "TB",
+        "count" : "13"
+      }, {
+        "item" : "IP",
+        "count" : "9"
+      }, {
+        "item" : "TR",
+        "count" : "6"
+      }, {
+        "item" : "PB",
+        "count" : "3"
+      }, {
+        "item" : "CC",
+        "count" : "3"
+      }, {
+        "item" : "AR",
+        "count" : "3"
+      } ],
+      "smallest" : "AR",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233263,
+    "name" : "Mode Name",
+    "dataTypeName" : "text",
+    "description" : "A system for carrying transit passengers described by specific right-of-way (ROW), technology and operational features.",
+    "fieldName" : "mode_name",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154812852,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "Vanpool",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Demand Response",
+        "count" : "6108"
+      }, {
+        "item" : "Bus",
+        "count" : "3656"
+      }, {
+        "item" : "Commuter Bus",
+        "count" : "488"
+      }, {
+        "item" : "Vanpool",
+        "count" : "330"
+      }, {
+        "item" : "Ferryboat",
+        "count" : "123"
+      }, {
+        "item" : "Commuter Rail",
+        "count" : "88"
+      }, {
+        "item" : "Streetcar Rail",
+        "count" : "75"
+      }, {
+        "item" : "Light Rail",
+        "count" : "69"
+      }, {
+        "item" : "Bus Rapid Transit",
+        "count" : "54"
+      }, {
+        "item" : "Heavy Rail",
+        "count" : "47"
+      }, {
+        "item" : "Hybrid Rail",
+        "count" : "19"
+      }, {
+        "item" : "Monorail/Automated Guideway",
+        "count" : "18"
+      }, {
+        "item" : "Trolleybus",
+        "count" : "13"
+      }, {
+        "item" : "Inclined Plane",
+        "count" : "9"
+      }, {
+        "item" : "Aerial Tramway",
+        "count" : "6"
+      }, {
+        "item" : "Cable Car",
+        "count" : "3"
+      }, {
+        "item" : "Alaska Railroad",
+        "count" : "3"
+      }, {
+        "item" : "Publico",
+        "count" : "3"
+      } ],
+      "smallest" : "Aerial Tramway",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233079,
+    "name" : "TOS",
+    "dataTypeName" : "text",
+    "description" : "Describes how public transportation services are provided by the transit agency: directly operated (DO) or purchased transportation (PT) services.",
+    "fieldName" : "type_of_service",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248878,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "TX",
+      "null" : "0",
+      "top" : [ {
+        "item" : "DO",
+        "count" : "7692"
+      }, {
+        "item" : "PT",
+        "count" : "3126"
+      }, {
+        "item" : "TX",
+        "count" : "244"
+      }, {
+        "item" : "TN",
+        "count" : "50"
+      } ],
+      "smallest" : "DO",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233080,
+    "name" : "Mode VOMS",
+    "dataTypeName" : "number",
+    "description" : "The number of revenue vehicles operated by the given mode and type of service to meet the annual maximum service requirement. This is the revenue vehicle count during the peak season of the year; on the week and day that maximum service is provided. Vehicles operated in maximum service (VOMS) exclude atypical days and one-time special events.",
+    "fieldName" : "mode_voms",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248880,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "5415",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2",
+        "count" : "1059"
+      }, {
+        "item" : "4",
+        "count" : "774"
+      }, {
+        "item" : "3",
+        "count" : "770"
+      }, {
+        "item" : "5",
+        "count" : "687"
+      }, {
+        "item" : "1",
+        "count" : "627"
+      }, {
+        "item" : "6",
+        "count" : "582"
+      }, {
+        "item" : "7",
+        "count" : "475"
+      }, {
+        "item" : "8",
+        "count" : "466"
+      }, {
+        "item" : "10",
+        "count" : "389"
+      }, {
+        "item" : "9",
+        "count" : "358"
+      }, {
+        "item" : "11",
+        "count" : "292"
+      }, {
+        "item" : "12",
+        "count" : "276"
+      }, {
+        "item" : "13",
+        "count" : "245"
+      }, {
+        "item" : "14",
+        "count" : "225"
+      }, {
+        "item" : "15",
+        "count" : "211"
+      }, {
+        "item" : "16",
+        "count" : "186"
+      }, {
+        "item" : "18",
+        "count" : "179"
+      }, {
+        "item" : "17",
+        "count" : "148"
+      }, {
+        "item" : "19",
+        "count" : "147"
+      }, {
+        "item" : "20",
+        "count" : "138"
+      } ],
+      "smallest" : "0",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233082,
+    "name" : "Fare Revenues per Unlinked Passenger Trip",
+    "dataTypeName" : "number",
+    "description" : "The average fare collected per passenger.",
+    "fieldName" : "fare_revenues_per_unlinked",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248906,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "334.92",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.00",
+        "count" : "1897"
+      }, {
+        "item" : "1.00",
+        "count" : "58"
+      }, {
+        "item" : "0.75",
+        "count" : "58"
+      }, {
+        "item" : "0.88",
+        "count" : "54"
+      }, {
+        "item" : "0.50",
+        "count" : "53"
+      }, {
+        "item" : "0.71",
+        "count" : "51"
+      }, {
+        "item" : "0.76",
+        "count" : "50"
+      }, {
+        "item" : "1.05",
+        "count" : "49"
+      }, {
+        "item" : "0.94",
+        "count" : "48"
+      }, {
+        "item" : "0.49",
+        "count" : "48"
+      }, {
+        "item" : "0.60",
+        "count" : "48"
+      }, {
+        "item" : "1.06",
+        "count" : "47"
+      }, {
+        "item" : "0.93",
+        "count" : "47"
+      }, {
+        "item" : "0.95",
+        "count" : "45"
+      }, {
+        "item" : "0.48",
+        "count" : "43"
+      }, {
+        "item" : "0.51",
+        "count" : "41"
+      }, {
+        "item" : "0.58",
+        "count" : "41"
+      }, {
+        "item" : "1.19",
+        "count" : "41"
+      }, {
+        "item" : "0.62",
+        "count" : "40"
+      }, {
+        "item" : "0.47",
+        "count" : "40"
+      } ],
+      "smallest" : "-5.51",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "decimalSeparator" : ".",
+      "precision" : "2",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233083,
+    "name" : "Fare Revenues per Unlinked Passenger Trip Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "fare_revenues_per_unlinked_1",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248873,
+    "cachedContents" : {
+      "non_null" : "169",
+      "largest" : "W",
+      "null" : "10943",
+      "top" : [ {
+        "item" : "W",
+        "count" : "86"
+      }, {
+        "item" : "Q",
+        "count" : "83"
+      } ],
+      "smallest" : "Q",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233084,
+    "name" : "Fare Revenues per Total Operating Expense (Recovery Ratio)",
+    "dataTypeName" : "number",
+    "description" : "The proportion of operating expenses that are paid for by fare revenues.",
+    "fieldName" : "fare_revenues_per_total",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248896,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "3.23",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "2217"
+      }, {
+        "item" : "0.02",
+        "count" : "971"
+      }, {
+        "item" : "0.03",
+        "count" : "850"
+      }, {
+        "item" : "0.04",
+        "count" : "797"
+      }, {
+        "item" : "0.01",
+        "count" : "755"
+      }, {
+        "item" : "0.05",
+        "count" : "676"
+      }, {
+        "item" : "0.06",
+        "count" : "584"
+      }, {
+        "item" : "0.07",
+        "count" : "528"
+      }, {
+        "item" : "0.08",
+        "count" : "401"
+      }, {
+        "item" : "0.09",
+        "count" : "349"
+      }, {
+        "item" : "0.1",
+        "count" : "299"
+      }, {
+        "item" : "0.11",
+        "count" : "246"
+      }, {
+        "item" : "0.12",
+        "count" : "219"
+      }, {
+        "item" : "0.13",
+        "count" : "171"
+      }, {
+        "item" : "0.14",
+        "count" : "122"
+      }, {
+        "item" : "0.15",
+        "count" : "120"
+      }, {
+        "item" : "0.16",
+        "count" : "120"
+      }, {
+        "item" : "0.18",
+        "count" : "93"
+      }, {
+        "item" : "0.17",
+        "count" : "92"
+      }, {
+        "item" : "0.2",
+        "count" : "79"
+      } ],
+      "smallest" : "-0.07",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "decimalSeparator" : ".",
+      "precision" : "2",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233085,
+    "name" : "Fare Revenues per Total Operating Expense (Recovery Ratio) Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "fare_revenues_per_total_1",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248898,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "11112",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233086,
+    "name" : "Cost per Hour",
+    "dataTypeName" : "number",
+    "description" : "The annual average operating expense incurred to operate one vehicle/passenger car for one hour of passenger service.",
+    "fieldName" : "cost_per_hour",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248908,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "9523.01",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.00",
+        "count" : "45"
+      }, {
+        "item" : "60.27",
+        "count" : "6"
+      }, {
+        "item" : "80.08",
+        "count" : "6"
+      }, {
+        "item" : "113.84",
+        "count" : "5"
+      }, {
+        "item" : "92.28",
+        "count" : "5"
+      }, {
+        "item" : "98.72",
+        "count" : "5"
+      }, {
+        "item" : "73.90",
+        "count" : "5"
+      }, {
+        "item" : "90.38",
+        "count" : "5"
+      }, {
+        "item" : "68.71",
+        "count" : "5"
+      }, {
+        "item" : "89.75",
+        "count" : "5"
+      }, {
+        "item" : "66.85",
+        "count" : "5"
+      }, {
+        "item" : "78.75",
+        "count" : "5"
+      }, {
+        "item" : "56.53",
+        "count" : "5"
+      }, {
+        "item" : "50.67",
+        "count" : "5"
+      }, {
+        "item" : "46.46",
+        "count" : "5"
+      }, {
+        "item" : "71.30",
+        "count" : "5"
+      }, {
+        "item" : "68.81",
+        "count" : "4"
+      }, {
+        "item" : "81.74",
+        "count" : "4"
+      }, {
+        "item" : "97.97",
+        "count" : "4"
+      }, {
+        "item" : "119.26",
+        "count" : "4"
+      } ],
+      "smallest" : "0.00",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "decimalSeparator" : ".",
+      "precision" : "2",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233087,
+    "name" : "Cost per Hour Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "cost_per_hour_questionable",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248874,
+    "cachedContents" : {
+      "non_null" : "94",
+      "largest" : "W",
+      "null" : "11018",
+      "top" : [ {
+        "item" : "Q",
+        "count" : "70"
+      }, {
+        "item" : "W",
+        "count" : "24"
+      } ],
+      "smallest" : "Q",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233088,
+    "name" : "Passengers per Vehicle Revenue Hour",
+    "dataTypeName" : "number",
+    "description" : "The average number of passengers to board a vehicle/passenger car in one hour of service. For trains, this number reflects passengers per one passenger car of the train.",
+    "fieldName" : "passengers_per_hour",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248879,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "812",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2",
+        "count" : "3017"
+      }, {
+        "item" : "1",
+        "count" : "1730"
+      }, {
+        "item" : "3",
+        "count" : "1476"
+      }, {
+        "item" : "4",
+        "count" : "899"
+      }, {
+        "item" : "5",
+        "count" : "571"
+      }, {
+        "item" : "6",
+        "count" : "419"
+      }, {
+        "item" : "7",
+        "count" : "352"
+      }, {
+        "item" : "8",
+        "count" : "295"
+      }, {
+        "item" : "9",
+        "count" : "255"
+      }, {
+        "item" : "10",
+        "count" : "181"
+      }, {
+        "item" : "11",
+        "count" : "163"
+      }, {
+        "item" : "0",
+        "count" : "162"
+      }, {
+        "item" : "12",
+        "count" : "159"
+      }, {
+        "item" : "13",
+        "count" : "134"
+      }, {
+        "item" : "14",
+        "count" : "128"
+      }, {
+        "item" : "15",
+        "count" : "113"
+      }, {
+        "item" : "16",
+        "count" : "99"
+      }, {
+        "item" : "17",
+        "count" : "75"
+      }, {
+        "item" : "18",
+        "count" : "71"
+      }, {
+        "item" : "19",
+        "count" : "70"
+      } ],
+      "smallest" : "0",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "precision" : "0",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233089,
+    "name" : "Passengers per Hour Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "passengers_per_hour_1",
+    "position" : 24,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248892,
+    "cachedContents" : {
+      "non_null" : "204",
+      "largest" : "W",
+      "null" : "10908",
+      "top" : [ {
+        "item" : "Q",
+        "count" : "102"
+      }, {
+        "item" : "W",
+        "count" : "102"
+      } ],
+      "smallest" : "Q",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233090,
+    "name" : "Cost per Passenger",
+    "dataTypeName" : "number",
+    "description" : "The annual average operating expense incurred to transport one passenger from the beginning of her trip to the end.",
+    "fieldName" : "cost_per_passenger",
+    "position" : 25,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248903,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "37852.50",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.00",
+        "count" : "45"
+      }, {
+        "item" : "10.93",
+        "count" : "10"
+      }, {
+        "item" : "15.61",
+        "count" : "9"
+      }, {
+        "item" : "24.87",
+        "count" : "9"
+      }, {
+        "item" : "7.24",
+        "count" : "8"
+      }, {
+        "item" : "12.14",
+        "count" : "8"
+      }, {
+        "item" : "20.03",
+        "count" : "8"
+      }, {
+        "item" : "9.06",
+        "count" : "7"
+      }, {
+        "item" : "17.53",
+        "count" : "7"
+      }, {
+        "item" : "8.19",
+        "count" : "7"
+      }, {
+        "item" : "8.56",
+        "count" : "7"
+      }, {
+        "item" : "6.16",
+        "count" : "7"
+      }, {
+        "item" : "5.97",
+        "count" : "7"
+      }, {
+        "item" : "12.52",
+        "count" : "7"
+      }, {
+        "item" : "22.31",
+        "count" : "7"
+      }, {
+        "item" : "8.91",
+        "count" : "7"
+      }, {
+        "item" : "15.63",
+        "count" : "7"
+      }, {
+        "item" : "14.19",
+        "count" : "7"
+      }, {
+        "item" : "25.76",
+        "count" : "7"
+      }, {
+        "item" : "15.06",
+        "count" : "7"
+      } ],
+      "smallest" : "0.00",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "decimalSeparator" : ".",
+      "precision" : "2",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233091,
+    "name" : "Cost per Passenger Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "cost_per_passenger_1",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248886,
+    "cachedContents" : {
+      "non_null" : "169",
+      "largest" : "W",
+      "null" : "10943",
+      "top" : [ {
+        "item" : "W",
+        "count" : "86"
+      }, {
+        "item" : "Q",
+        "count" : "83"
+      } ],
+      "smallest" : "Q",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233092,
+    "name" : "Cost per Passenger Mile",
+    "dataTypeName" : "number",
+    "description" : "The annual average operating expense incurred to transport one passenger one mile.",
+    "fieldName" : "cost_per_passenger_mile",
+    "position" : 27,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248890,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "3056.03",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.00",
+        "count" : "7192"
+      }, {
+        "item" : "0.13",
+        "count" : "19"
+      }, {
+        "item" : "0.14",
+        "count" : "17"
+      }, {
+        "item" : "0.15",
+        "count" : "15"
+      }, {
+        "item" : "2.00",
+        "count" : "14"
+      }, {
+        "item" : "2.64",
+        "count" : "13"
+      }, {
+        "item" : "2.14",
+        "count" : "13"
+      }, {
+        "item" : "2.49",
+        "count" : "12"
+      }, {
+        "item" : "2.60",
+        "count" : "12"
+      }, {
+        "item" : "1.97",
+        "count" : "12"
+      }, {
+        "item" : "2.27",
+        "count" : "12"
+      }, {
+        "item" : "2.17",
+        "count" : "12"
+      }, {
+        "item" : "0.12",
+        "count" : "12"
+      }, {
+        "item" : "0.11",
+        "count" : "12"
+      }, {
+        "item" : "2.08",
+        "count" : "12"
+      }, {
+        "item" : "1.59",
+        "count" : "12"
+      }, {
+        "item" : "3.48",
+        "count" : "12"
+      }, {
+        "item" : "1.91",
+        "count" : "12"
+      }, {
+        "item" : "0.18",
+        "count" : "11"
+      }, {
+        "item" : "1.88",
+        "count" : "11"
+      } ],
+      "smallest" : "0.00",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "decimalSeparator" : ".",
+      "precision" : "2",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233093,
+    "name" : "Cost per Passenger Mile Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "cost_per_passenger_mile_1",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248900,
+    "cachedContents" : {
+      "non_null" : "316",
+      "largest" : "W",
+      "null" : "10796",
+      "top" : [ {
+        "item" : "W",
+        "count" : "224"
+      }, {
+        "item" : "Q",
+        "count" : "91"
+      }, {
+        "item" : "D",
+        "count" : "1"
+      } ],
+      "smallest" : "D",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233095,
+    "name" : "Fare Revenues Earned",
+    "dataTypeName" : "number",
+    "description" : "Fares earned by the given mode/type of service.",
+    "fieldName" : "fare_revenues_earned",
+    "position" : 30,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248885,
+    "cachedContents" : {
+      "non_null" : "10771",
+      "largest" : "2891420498",
+      "null" : "341",
+      "top" : [ {
+        "item" : "0",
+        "count" : "1520"
+      }, {
+        "item" : "3525",
+        "count" : "4"
+      }, {
+        "item" : "10098",
+        "count" : "3"
+      }, {
+        "item" : "1944",
+        "count" : "3"
+      }, {
+        "item" : "2279",
+        "count" : "3"
+      }, {
+        "item" : "8326",
+        "count" : "3"
+      }, {
+        "item" : "8659",
+        "count" : "3"
+      }, {
+        "item" : "977",
+        "count" : "3"
+      }, {
+        "item" : "7892",
+        "count" : "3"
+      }, {
+        "item" : "30413",
+        "count" : "2"
+      }, {
+        "item" : "877",
+        "count" : "2"
+      }, {
+        "item" : "4048",
+        "count" : "2"
+      }, {
+        "item" : "19524",
+        "count" : "2"
+      }, {
+        "item" : "18124",
+        "count" : "2"
+      }, {
+        "item" : "1385",
+        "count" : "2"
+      }, {
+        "item" : "61742",
+        "count" : "2"
+      }, {
+        "item" : "6913",
+        "count" : "2"
+      }, {
+        "item" : "20278",
+        "count" : "2"
+      }, {
+        "item" : "11930",
+        "count" : "2"
+      }, {
+        "item" : "2",
+        "count" : "2"
+      } ],
+      "smallest" : "-77596",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "decimalSeparator" : ".",
+      "precision" : "0",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233096,
+    "name" : "Fare Revenues Earned Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "fare_revenues_earned_1",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248901,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "11112",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233097,
+    "name" : "Total Operating Expenses",
+    "dataTypeName" : "number",
+    "description" : "Total of all operating expenses for the mode/type of service.",
+    "fieldName" : "total_operating_expenses",
+    "position" : 32,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248897,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "6500549691",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "38"
+      }, {
+        "item" : "356873",
+        "count" : "2"
+      }, {
+        "item" : "299042",
+        "count" : "2"
+      }, {
+        "item" : "376796",
+        "count" : "2"
+      }, {
+        "item" : "149502",
+        "count" : "2"
+      }, {
+        "item" : "204965",
+        "count" : "2"
+      }, {
+        "item" : "142551",
+        "count" : "2"
+      }, {
+        "item" : "730122",
+        "count" : "2"
+      }, {
+        "item" : "523224",
+        "count" : "2"
+      }, {
+        "item" : "334274",
+        "count" : "2"
+      }, {
+        "item" : "171950",
+        "count" : "2"
+      }, {
+        "item" : "189485",
+        "count" : "2"
+      }, {
+        "item" : "450175",
+        "count" : "2"
+      }, {
+        "item" : "346248",
+        "count" : "2"
+      }, {
+        "item" : "238366",
+        "count" : "2"
+      }, {
+        "item" : "833784",
+        "count" : "2"
+      }, {
+        "item" : "109564",
+        "count" : "2"
+      }, {
+        "item" : "81398",
+        "count" : "2"
+      }, {
+        "item" : "93921",
+        "count" : "2"
+      }, {
+        "item" : "124715",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "precisionStyle" : "currency",
+      "decimalSeparator" : ".",
+      "precision" : "0",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233098,
+    "name" : "Total Operating Expenses Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "total_operating_expenses_1",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248893,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "11112",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233099,
+    "name" : "Unlinked Passenger Trips",
+    "dataTypeName" : "number",
+    "description" : "The number of passengers who boarded public transportation vehicles. Passengers are counted each time they board a vehicle no matter how many vehicles they use to travel from their origin to their destination.",
+    "fieldName" : "unlinked_passenger_trips",
+    "position" : 34,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248899,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "2207269846",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "44"
+      }, {
+        "item" : "13164",
+        "count" : "4"
+      }, {
+        "item" : "20068",
+        "count" : "4"
+      }, {
+        "item" : "5683",
+        "count" : "3"
+      }, {
+        "item" : "3049",
+        "count" : "3"
+      }, {
+        "item" : "10391",
+        "count" : "3"
+      }, {
+        "item" : "10168",
+        "count" : "3"
+      }, {
+        "item" : "11526",
+        "count" : "3"
+      }, {
+        "item" : "46922",
+        "count" : "3"
+      }, {
+        "item" : "292",
+        "count" : "3"
+      }, {
+        "item" : "6913",
+        "count" : "3"
+      }, {
+        "item" : "9778",
+        "count" : "3"
+      }, {
+        "item" : "52454",
+        "count" : "3"
+      }, {
+        "item" : "11825",
+        "count" : "3"
+      }, {
+        "item" : "3508",
+        "count" : "3"
+      }, {
+        "item" : "2954",
+        "count" : "3"
+      }, {
+        "item" : "3735",
+        "count" : "3"
+      }, {
+        "item" : "1440",
+        "count" : "3"
+      }, {
+        "item" : "8604",
+        "count" : "3"
+      }, {
+        "item" : "7665",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233100,
+    "name" : "Unlinked Passenger Trips Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "unlinked_passenger_trips_1",
+    "position" : 35,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248888,
+    "cachedContents" : {
+      "non_null" : "169",
+      "largest" : "W",
+      "null" : "10943",
+      "top" : [ {
+        "item" : "W",
+        "count" : "86"
+      }, {
+        "item" : "Q",
+        "count" : "83"
+      } ],
+      "smallest" : "Q",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233101,
+    "name" : "Vehicle Revenue Hours",
+    "dataTypeName" : "number",
+    "description" : "Total number of hours that vehicles/passenger cars traveled while in revenue service during the report year. Includes both typical and atypical service. Excludes deadhead.",
+    "fieldName" : "vehicle_revenue_hours",
+    "position" : 36,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248887,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "22030472",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "44"
+      }, {
+        "item" : "5095",
+        "count" : "6"
+      }, {
+        "item" : "3891",
+        "count" : "5"
+      }, {
+        "item" : "5676",
+        "count" : "5"
+      }, {
+        "item" : "4220",
+        "count" : "5"
+      }, {
+        "item" : "1640",
+        "count" : "4"
+      }, {
+        "item" : "1664",
+        "count" : "4"
+      }, {
+        "item" : "3078",
+        "count" : "4"
+      }, {
+        "item" : "3562",
+        "count" : "4"
+      }, {
+        "item" : "2313",
+        "count" : "4"
+      }, {
+        "item" : "6963",
+        "count" : "4"
+      }, {
+        "item" : "1800",
+        "count" : "4"
+      }, {
+        "item" : "1818",
+        "count" : "4"
+      }, {
+        "item" : "5368",
+        "count" : "4"
+      }, {
+        "item" : "3288",
+        "count" : "4"
+      }, {
+        "item" : "3563",
+        "count" : "4"
+      }, {
+        "item" : "3664",
+        "count" : "4"
+      }, {
+        "item" : "7300",
+        "count" : "4"
+      }, {
+        "item" : "1814",
+        "count" : "4"
+      }, {
+        "item" : "1662",
+        "count" : "4"
+      } ],
+      "smallest" : "0",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233102,
+    "name" : "Vehicle Revenue Hours Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "vehicle_revenue_hours_1",
+    "position" : 37,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248902,
+    "cachedContents" : {
+      "non_null" : "94",
+      "largest" : "W",
+      "null" : "11018",
+      "top" : [ {
+        "item" : "Q",
+        "count" : "70"
+      }, {
+        "item" : "W",
+        "count" : "24"
+      } ],
+      "smallest" : "Q",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233103,
+    "name" : "Passenger Miles",
+    "dataTypeName" : "number",
+    "description" : "The sum of the distances ridden by all passengers during the entire Fiscal Year.",
+    "fieldName" : "passenger_miles",
+    "position" : 38,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248907,
+    "cachedContents" : {
+      "non_null" : "8691",
+      "largest" : "8001949426",
+      "null" : "2421",
+      "top" : [ {
+        "item" : "0",
+        "count" : "4771"
+      }, {
+        "item" : "291961",
+        "count" : "2"
+      }, {
+        "item" : "684252",
+        "count" : "1"
+      }, {
+        "item" : "54542418",
+        "count" : "1"
+      }, {
+        "item" : "547932",
+        "count" : "1"
+      }, {
+        "item" : "5887456",
+        "count" : "1"
+      }, {
+        "item" : "855886",
+        "count" : "1"
+      }, {
+        "item" : "9727136",
+        "count" : "1"
+      }, {
+        "item" : "2670379",
+        "count" : "1"
+      }, {
+        "item" : "2890640",
+        "count" : "1"
+      }, {
+        "item" : "705746",
+        "count" : "1"
+      }, {
+        "item" : "10850748",
+        "count" : "1"
+      }, {
+        "item" : "6269956",
+        "count" : "1"
+      }, {
+        "item" : "17057",
+        "count" : "1"
+      }, {
+        "item" : "5824210",
+        "count" : "1"
+      }, {
+        "item" : "748105",
+        "count" : "1"
+      }, {
+        "item" : "1062212",
+        "count" : "1"
+      }, {
+        "item" : "901828",
+        "count" : "1"
+      }, {
+        "item" : "10995755",
+        "count" : "1"
+      }, {
+        "item" : "6172149",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233104,
+    "name" : "Passenger Miles Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "passenger_miles_questionable",
+    "position" : 39,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248894,
+    "cachedContents" : {
+      "non_null" : "316",
+      "largest" : "W",
+      "null" : "10796",
+      "top" : [ {
+        "item" : "W",
+        "count" : "224"
+      }, {
+        "item" : "Q",
+        "count" : "91"
+      }, {
+        "item" : "D",
+        "count" : "1"
+      } ],
+      "smallest" : "D",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  }, {
+    "id" : 599233105,
+    "name" : "Vehicle Revenue Miles",
+    "dataTypeName" : "number",
+    "description" : "The miles that vehicles (or passenger cars, for rail service) travel while in revenue service. Vehicle revenue miles exclude deadhead, operator training, maintenance testing, and school bus and charter services.",
+    "fieldName" : "vehicle_revenue_miles",
+    "position" : 40,
+    "renderTypeName" : "number",
+    "tableColumnId" : 148248872,
+    "cachedContents" : {
+      "non_null" : "11112",
+      "largest" : "348953066",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "44"
+      }, {
+        "item" : "73177",
+        "count" : "2"
+      }, {
+        "item" : "78991",
+        "count" : "2"
+      }, {
+        "item" : "82981",
+        "count" : "2"
+      }, {
+        "item" : "27294",
+        "count" : "2"
+      }, {
+        "item" : "81508",
+        "count" : "2"
+      }, {
+        "item" : "41381",
+        "count" : "2"
+      }, {
+        "item" : "16980",
+        "count" : "2"
+      }, {
+        "item" : "178494",
+        "count" : "2"
+      }, {
+        "item" : "5489",
+        "count" : "2"
+      }, {
+        "item" : "85335",
+        "count" : "2"
+      }, {
+        "item" : "125393",
+        "count" : "2"
+      }, {
+        "item" : "300714",
+        "count" : "2"
+      }, {
+        "item" : "88609",
+        "count" : "2"
+      }, {
+        "item" : "25101",
+        "count" : "2"
+      }, {
+        "item" : "77380",
+        "count" : "2"
+      }, {
+        "item" : "297088",
+        "count" : "2"
+      }, {
+        "item" : "256641",
+        "count" : "2"
+      }, {
+        "item" : "20647",
+        "count" : "2"
+      }, {
+        "item" : "231490",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 599233106,
+    "name" : "Vehicle Revenue Miles Questionable",
+    "dataTypeName" : "text",
+    "description" : "FTA marks a data point as Questionable when there is reason to believe it is incorrect, but the reporting agency has been unable to correct the data or offer an explanation for its anomalous appearance.",
+    "fieldName" : "vehicle_revenue_miles_1",
+    "position" : 41,
+    "renderTypeName" : "text",
+    "tableColumnId" : 148248881,
+    "cachedContents" : {
+      "non_null" : "106",
+      "largest" : "W",
+      "null" : "11006",
+      "top" : [ {
+        "item" : "Q",
+        "count" : "74"
+      }, {
+        "item" : "W",
+        "count" : "32"
+      } ],
+      "smallest" : "Q",
+      "count" : "11112",
+      "cardinality" : "11112"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain U.S. Government",
+    "termsLink" : "https://www.usa.gov/government-works"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Common Core" : {
+        "Contact Email" : "NTDHelp@dot.gov",
+        "Update Frequency\t" : "R/P1Y",
+        "Contact Name" : "NTD Program Support",
+        "License" : "http://www.usa.gov/publicdomain/label/1.0/",
+        "Program Code" : "021:000",
+        "Publisher" : "Federal Transit Administration",
+        "Bureau Code" : "021:36"
+      },
+      "Common Core 3" : {
+        "Contact Email" : "NTDHelp@dot.gov",
+        "Contact Name" : "NTD Program Support",
+        "Program Code" : "021:000",
+        "Publisher" : "Federal Transit Administration",
+        "Bureau Code" : "021:36"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "cvni-9g72",
+    "createdAt" : 1709228343,
+    "displayName" : "FTA-NTD Data Team",
+    "screenName" : "FTA-NTD Data Team",
+    "type" : "team",
+    "members" : [ {
+      "id" : "pte6-s9dk",
+      "createdAt" : 1716577537,
+      "displayName" : "a.phillips.ctr",
+      "screenName" : "a.phillips.ctr",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wjqh-6sh7",
+      "createdAt" : 1683740401,
+      "displayName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "screenName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "bnfr-p7th",
+      "createdAt" : 1717160775,
+      "displayName" : "Balakrishna Kolasani",
+      "screenName" : "Balakrishna Kolasani",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ib8z-c8q7",
+      "createdAt" : 1771593611,
+      "displayName" : "Bailey Krouse",
+      "screenName" : "Bailey Krouse",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ffmf-p2ua",
+      "createdAt" : 1589982645,
+      "displayName" : "Carl Eason",
+      "screenName" : "Carl Eason",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rgry-k9x7",
+      "createdAt" : 1680197265,
+      "displayName" : "Champlin, Chelsea (FTA)",
+      "screenName" : "Champlin, Chelsea (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "6qyz-3fwg",
+      "createdAt" : 1595956497,
+      "displayName" : "Florence Iglesias",
+      "screenName" : "Florence Iglesias",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "sgq7-emmi",
+      "createdAt" : 1769454350,
+      "displayName" : "Geoffrey Fouad",
+      "screenName" : "Geoffrey Fouad",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dgh7-evqj",
+      "createdAt" : 1776429496,
+      "displayName" : "Hailey Sparks",
+      "screenName" : "Hailey Sparks",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "84x7-3b3t",
+      "createdAt" : 1694606629,
+      "displayName" : "Chekired, Hayet CTR (FTA)",
+      "screenName" : "Chekired, Hayet CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "qhh4-z94p",
+      "createdAt" : 1713898982,
+      "displayName" : "Janice Holcombe",
+      "screenName" : "Janice Holcombe",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wgmx-gj5u",
+      "createdAt" : 1566248956,
+      "displayName" : "Joseph Eldredge",
+      "screenName" : "Joseph Eldredge",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rx4j-3g9k",
+      "createdAt" : 1686768218,
+      "displayName" : "Joe Gallagher",
+      "screenName" : "Joe Gallagher",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "yhkk-phq8",
+      "createdAt" : 1712164051,
+      "displayName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "screenName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dj7g-6u44",
+      "createdAt" : 1781206209,
+      "displayName" : "Praneeth Chandra Movva",
+      "screenName" : "Praneeth Chandra Movva",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "mn7p-43dn",
+      "createdAt" : 1562336333,
+      "displayName" : "Schrecongost, Todd CTR (FTA)",
+      "screenName" : "Schrecongost, Todd CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "gbdg-6v2w",
+      "createdAt" : 1743023675,
+      "displayName" : "Thomas Montenegro",
+      "screenName" : "Thomas Montenegro",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    } ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "cvni-9g72",
+    "createdAt" : 1709228343,
+    "displayName" : "FTA-NTD Data Team",
+    "screenName" : "FTA-NTD Data Team",
+    "type" : "team",
+    "members" : [ {
+      "id" : "pte6-s9dk",
+      "createdAt" : 1716577537,
+      "displayName" : "a.phillips.ctr",
+      "screenName" : "a.phillips.ctr",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wjqh-6sh7",
+      "createdAt" : 1683740401,
+      "displayName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "screenName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "bnfr-p7th",
+      "createdAt" : 1717160775,
+      "displayName" : "Balakrishna Kolasani",
+      "screenName" : "Balakrishna Kolasani",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ib8z-c8q7",
+      "createdAt" : 1771593611,
+      "displayName" : "Bailey Krouse",
+      "screenName" : "Bailey Krouse",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ffmf-p2ua",
+      "createdAt" : 1589982645,
+      "displayName" : "Carl Eason",
+      "screenName" : "Carl Eason",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rgry-k9x7",
+      "createdAt" : 1680197265,
+      "displayName" : "Champlin, Chelsea (FTA)",
+      "screenName" : "Champlin, Chelsea (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "6qyz-3fwg",
+      "createdAt" : 1595956497,
+      "displayName" : "Florence Iglesias",
+      "screenName" : "Florence Iglesias",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "sgq7-emmi",
+      "createdAt" : 1769454350,
+      "displayName" : "Geoffrey Fouad",
+      "screenName" : "Geoffrey Fouad",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dgh7-evqj",
+      "createdAt" : 1776429496,
+      "displayName" : "Hailey Sparks",
+      "screenName" : "Hailey Sparks",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "84x7-3b3t",
+      "createdAt" : 1694606629,
+      "displayName" : "Chekired, Hayet CTR (FTA)",
+      "screenName" : "Chekired, Hayet CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "qhh4-z94p",
+      "createdAt" : 1713898982,
+      "displayName" : "Janice Holcombe",
+      "screenName" : "Janice Holcombe",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wgmx-gj5u",
+      "createdAt" : 1566248956,
+      "displayName" : "Joseph Eldredge",
+      "screenName" : "Joseph Eldredge",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rx4j-3g9k",
+      "createdAt" : 1686768218,
+      "displayName" : "Joe Gallagher",
+      "screenName" : "Joe Gallagher",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "yhkk-phq8",
+      "createdAt" : 1712164051,
+      "displayName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "screenName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dj7g-6u44",
+      "createdAt" : 1781206209,
+      "displayName" : "Praneeth Chandra Movva",
+      "screenName" : "Praneeth Chandra Movva",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "mn7p-43dn",
+      "createdAt" : 1562336333,
+      "displayName" : "Schrecongost, Todd CTR (FTA)",
+      "screenName" : "Schrecongost, Todd CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "gbdg-6v2w",
+      "createdAt" : 1743023675,
+      "displayName" : "Thomas Montenegro",
+      "screenName" : "Thomas Montenegro",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    } ]
+  },
+  "tags" : [ "cost per hour", "fare recovery ratio", "average fares per trip", "trips per mile", "transit kpis", "transit metrics" ],
+  "flags" : [ "default", "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

@@ -1,0 +1,10 @@
+county,homes_per_acre,near_limit,n,farm_or_sparse_vacant,developed_vacant,vacant_unknown,clustered_developed_vacant,clustered_vacant
+DuPage,0.5,150,1391,117,247,0,115,191
+Kane,0.5,150,3412,2672,544,0,448,1203
+Will,0.5,150,4829,2597,1773,0,1412,2304
+DuPage,1.0,300,1391,125,239,0,115,191
+Kane,1.0,300,3412,2857,359,0,289,1203
+Will,1.0,300,4829,3575,795,0,565,2304
+DuPage,2.0,500,1391,281,83,0,13,191
+Kane,2.0,500,3412,3101,115,0,83,1203
+Will,2.0,500,4829,4139,231,0,124,2304

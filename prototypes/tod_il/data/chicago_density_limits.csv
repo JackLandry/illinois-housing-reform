@@ -1,0 +1,28 @@
+# Homes and floor area allowed by right under the Chicago Zoning Ordinance. Read 2026-12-14 from a third-party mirror
+# (zoneomics.com/code/chicago-IL, chapters 2-4), not the official text: verify before formal use.
+# lot_sf_per_home: Sec. 17-2-0303-A, 17-3-0402-A, 17-4-0404-A. far: Sec. 17-2-0304-A, 17-3-0403-A, 17-4-0405-A.
+# max_homes: use-table cap (RS1-RS2 detached house only; RS3 two-flat only). homes_allowed = 0 where dwellings are barred (C3, DS, M, POS, T).
+# RT4A has no row of its own in the mirror; RT4 values are used. Affordable-housing and transit bonuses are not included.
+code,lot_sf_per_home,far,max_homes
+RS1,6250,0.50,1
+RS2,5000,0.65,1
+RS3,2500,0.90,2
+RT3.5,1250,1.05,
+RT4,1000,1.20,
+RT4A,1000,1.20,
+RM4.5,700,1.70,
+RM5,400,2.00,
+RM5.5,400,2.50,
+RM6,300,4.40,
+RM6.5,300,6.60,
+BC1,2500,1.2,
+BC1.5,1350,1.5,
+BC2,1000,2.2,
+BC3,400,3.0,
+BC5,200,5.0,
+D3,400,3.0,
+D5,200,5.0,
+D7,145,7.0,
+D10,115,10.0,
+D12,115,12.0,
+D16,100,16.0,

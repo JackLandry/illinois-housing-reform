@@ -1,0 +1,309 @@
+{
+  "retrieved_at_utc": "2026-10-18T22:44:06.801166+00:00",
+  "queries": [
+    {
+      "query": "additional dwelling",
+      "url": "https://api.us.socrata.com/api/catalog/v1?search_context=data.cityofchicago.org&domains=data.cityofchicago.org&q=additional+dwelling&limit=100",
+      "count": 8,
+      "results": [
+        {
+          "id": "n8dk-kjjn",
+          "name": "Additional Dwelling Unit Areas - Map",
+          "type": "map",
+          "description": "Map of areas eligible for Additional Dwelling Unit permits.",
+          "url": "https://data.cityofchicago.org/d/n8dk-kjjn",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "pzvt-tadb",
+          "name": "Additional Dwelling Unit Preapprovals Issued - Historical",
+          "type": "filter",
+          "description": "The dataset on which this filtered view is based is historical-only.\n\nThis filtered view contains applications for preapprovals for Additional Dwelling Units (ADUs) that have been successfully processed and have an \"Issued\" status.\n\nSee the <a href=\"https://data.cityofchicago.org/d/xbwc-ntpx\">full dataset</a> for all applications and more information about the ADU program.",
+          "url": "https://data.cityofchicago.org/d/pzvt-tadb",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "xbwc-ntpx",
+          "name": "Additional Dwelling Unit Preapproval Applications - Historical",
+          "type": "dataset",
+          "description": "This dataset has been <a href=\"https://data.cityofchicago.org/stories/s/pkyu-f77p\" target=_blank\">retired</a> and is historical-only. We have launched a <a href=\"https://data.cityofchicago.org/d/j4h8-ug9m\" target=_blank\">new dataset</a> with current data. -- Applications for preapprovals for Additional Dwelling Units (ADUs) received by the Department of Housing pursuant to the December 2020 ADU Ordinance. After issuance of an ADU preapproval, the owner must obtain a building permit from the Department of Buildings before constructing an ADU.\n\nFor a map of the eligible areas, please see https://data.cityofchicago.org/d/n8dk-kjjn.\n\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.",
+          "url": "https://data.cityofchicago.org/d/xbwc-ntpx",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "ttjb-ayff",
+          "name": "Additional Dwelling Unit Areas",
+          "type": "dataset",
+          "description": "Areas eligible for Additional Dwelling Unit permits. <a href=\"https://www.chicago.gov/content/dam/city/depts/doh/adu/adu_ordinance.pdf\">Ordinance O2020-2850</a>, passed in December 2020, creates five pilot area zones within which property owners can apply for additional dwelling units under the ADU program.\r\n\r\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.\r\n\r\n\u200b\u200b\u200b\u200b\u200bThis dataset is in a forma\u200b\u200bt for spatial datasets that is inherently tabular but allows for a map as a derived view. Please click the indicated link below for such a map.\r\n\r\nTo export the data in either tabular or geographic format, please use the Export button on this dataset.",
+          "url": "https://data.cityofchicago.org/d/ttjb-ayff",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "smqg-b5t3",
+          "name": "Additional Dwelling Unit Preapproval Applications - Map by Community Area",
+          "type": "map",
+          "description": "Count of applications by Community Area",
+          "url": "https://data.cityofchicago.org/d/smqg-b5t3",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "j4h8-ug9m",
+          "name": "Additional Dwelling Unit Preapproval Applications",
+          "type": "dataset",
+          "description": "Applications for preapprovals for Additional Dwelling Units (ADUs) received by the Department of Housing pursuant to the December 2020 ADU Ordinance. After issuance of an ADU preapproval, the owner must obtain a building permit from the Department of Buildings before constructing an ADU.\n\nDue to changes in the underlying data, the previous version of <a href=\"https://data.cityofchicago.org/Buildings/Additional-Dwelling-Unit-Preapproval-Applications-/xbwc-ntpx/about_data\" target=\"_blank\" rel=\"noopener noreferrer\">ADU Preapproval Applications Dataset</a> is being retired. The historical dataset is still available for viewing but will no longer be updated. \n\nFor a map of the eligible areas, please see https://data.cityofchicago.org/Buildings/Additional-Dwelling-Unit-Areas-Map/n8dk-kjjn\n\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.",
+          "url": "https://data.cityofchicago.org/d/j4h8-ug9m",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "pkyu-f77p",
+          "name": "Dataset Retirement/Replacement: Additional Dwelling Unit Preapproval Applications - 5/11/2026 (Updated With New Dataset Link)",
+          "type": "story",
+          "description": "The original Additional Dwelling Unit Preapproval Applications dataset is historical-only and has been  succeeded by a new dataset.",
+          "url": "https://data.cityofchicago.org/stories/s/pkyu-f77p",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "b77m-uuhb",
+          "name": "Lending Equity - Residential Lending",
+          "type": "dataset",
+          "description": "Pursuant to the City of Chicago <a href=\"https://chicago.legistar.com/LegislationDetail.aspx?ID=4994405&GUID=F8A03263-48F8-49BF-94B5-13AB94F33B02&Options=Advanced&Search=\">Municipal Code</a>, certain banks are required to report, and the City of Chicago Comptroller is required to make public, information related to lending equity. The <a href=\"https://data.cityofchicago.org/browse?limitTo=datasets&q=&sortBy=alpha&tags=lending+equity\">datasets in this series</a> and <a href=\"https://www.chicago.gov/city/en/depts/fin/supp_info/municipal-depositories-rfp.html\">additional information</a> on the Department of Finance portion of the City Web site, make up that public sharing of the data.\n\nThis dataset shows residential loan applications processed by responding banks.\n\nAnswers in some columns are coded. Please see the \"Filing Instructions Guide\" section of https://ffiec.cfpb.gov for the translations.\n\nFor some Number columns, nonsensical text values (e.g., values apparently answering different questions or those indicating no answer available, e.g., \"N/A\") have been removed in order to maintain the column type and therefore the ability to do numeric analysis of the responses. For original values, as submitted by each bank, please see the actual documents submitted at the \"additional information\" link above.",
+          "url": "https://data.cityofchicago.org/d/b77m-uuhb",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        }
+      ]
+    },
+    {
+      "query": "accessory dwelling",
+      "url": "https://api.us.socrata.com/api/catalog/v1?search_context=data.cityofchicago.org&domains=data.cityofchicago.org&q=accessory+dwelling&limit=100",
+      "count": 0,
+      "results": []
+    },
+    {
+      "query": "ADU",
+      "url": "https://api.us.socrata.com/api/catalog/v1?search_context=data.cityofchicago.org&domains=data.cityofchicago.org&q=ADU&limit=100",
+      "count": 4,
+      "results": [
+        {
+          "id": "pzvt-tadb",
+          "name": "Additional Dwelling Unit Preapprovals Issued - Historical",
+          "type": "filter",
+          "description": "The dataset on which this filtered view is based is historical-only.\n\nThis filtered view contains applications for preapprovals for Additional Dwelling Units (ADUs) that have been successfully processed and have an \"Issued\" status.\n\nSee the <a href=\"https://data.cityofchicago.org/d/xbwc-ntpx\">full dataset</a> for all applications and more information about the ADU program.",
+          "url": "https://data.cityofchicago.org/d/pzvt-tadb",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "xbwc-ntpx",
+          "name": "Additional Dwelling Unit Preapproval Applications - Historical",
+          "type": "dataset",
+          "description": "This dataset has been <a href=\"https://data.cityofchicago.org/stories/s/pkyu-f77p\" target=_blank\">retired</a> and is historical-only. We have launched a <a href=\"https://data.cityofchicago.org/d/j4h8-ug9m\" target=_blank\">new dataset</a> with current data. -- Applications for preapprovals for Additional Dwelling Units (ADUs) received by the Department of Housing pursuant to the December 2020 ADU Ordinance. After issuance of an ADU preapproval, the owner must obtain a building permit from the Department of Buildings before constructing an ADU.\n\nFor a map of the eligible areas, please see https://data.cityofchicago.org/d/n8dk-kjjn.\n\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.",
+          "url": "https://data.cityofchicago.org/d/xbwc-ntpx",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "ttjb-ayff",
+          "name": "Additional Dwelling Unit Areas",
+          "type": "dataset",
+          "description": "Areas eligible for Additional Dwelling Unit permits. <a href=\"https://www.chicago.gov/content/dam/city/depts/doh/adu/adu_ordinance.pdf\">Ordinance O2020-2850</a>, passed in December 2020, creates five pilot area zones within which property owners can apply for additional dwelling units under the ADU program.\r\n\r\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.\r\n\r\n\u200b\u200b\u200b\u200b\u200bThis dataset is in a forma\u200b\u200bt for spatial datasets that is inherently tabular but allows for a map as a derived view. Please click the indicated link below for such a map.\r\n\r\nTo export the data in either tabular or geographic format, please use the Export button on this dataset.",
+          "url": "https://data.cityofchicago.org/d/ttjb-ayff",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "j4h8-ug9m",
+          "name": "Additional Dwelling Unit Preapproval Applications",
+          "type": "dataset",
+          "description": "Applications for preapprovals for Additional Dwelling Units (ADUs) received by the Department of Housing pursuant to the December 2020 ADU Ordinance. After issuance of an ADU preapproval, the owner must obtain a building permit from the Department of Buildings before constructing an ADU.\n\nDue to changes in the underlying data, the previous version of <a href=\"https://data.cityofchicago.org/Buildings/Additional-Dwelling-Unit-Preapproval-Applications-/xbwc-ntpx/about_data\" target=\"_blank\" rel=\"noopener noreferrer\">ADU Preapproval Applications Dataset</a> is being retired. The historical dataset is still available for viewing but will no longer be updated. \n\nFor a map of the eligible areas, please see https://data.cityofchicago.org/Buildings/Additional-Dwelling-Unit-Areas-Map/n8dk-kjjn\n\nFor more information about ADUs in Chicago, visit http://www.chicago.gov/ADU.",
+          "url": "https://data.cityofchicago.org/d/j4h8-ug9m",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        }
+      ]
+    },
+    {
+      "query": "certificate of occupancy",
+      "url": "https://api.us.socrata.com/api/catalog/v1?search_context=data.cityofchicago.org&domains=data.cityofchicago.org&q=certificate+of+occupancy&limit=100",
+      "count": 1,
+      "results": [
+        {
+          "id": "vz8e-347q",
+          "name": "Performance Metrics - City Colleges of Chicago - Course Success Rates",
+          "type": "dataset",
+          "description": "Course Success rate is the percent of students obtaining grades A\u2010C and P out of the total number of students enrolled at the beginning of the term.\r\nCourse success is the building block toward student program completion. Without successful completion of courses, City Colleges of Chicago students will not be able to earn credits toward a degree or certificate, nor will they progress from remedial to college-level coursework.",
+          "url": "https://data.cityofchicago.org/d/vz8e-347q",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City Colleges of Chicago"
+        }
+      ]
+    },
+    {
+      "query": "building inspections",
+      "url": "https://api.us.socrata.com/api/catalog/v1?search_context=data.cityofchicago.org&domains=data.cityofchicago.org&q=building+inspections&limit=100",
+      "count": 17,
+      "results": [
+        {
+          "id": "22u3-xenr",
+          "name": "Building Violations",
+          "type": "dataset",
+          "description": "Violations issued by the Department of Buildings from 2006 to the present.  Lenders and title companies, please note: These data are historical in nature and should not be relied upon for real estate transactions. For transactional purposes such as closings, please consult the title commitment for outstanding enforcement actions in the Circuit Court of Cook County or the Chicago Department of Administrative Hearings. Violations are always associated to an inspection and there can be multiple violation records to one inspection record. Related Applications: Building Data Warehouse http://www.cityofchicago.org/city/en/depts/bldgs/provdrs/inspect/svcs/building_violationsonline.html. The information presented on this website is informational only and does not necessarily reflect the current condition of the building or property. The dataset contains cases where a respondent has been found to be liable as well as cases where the respondent has been found to be not liable.",
+          "url": "https://data.cityofchicago.org/d/22u3-xenr",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "qqqh-hgyw",
+          "name": "Life Safety Evaluations (Deprecated 2015)",
+          "type": "dataset",
+          "description": "OUTDATED. This dataset is not updated after 2015 due to changes in how the source data are maintained. For current information about high-rise buildings required to comply with the Life Safety Evaluation (LSE) Ordinance adopted in 2004, please visit the <a href=\"https://www.chicago.gov/dob\" target=\"_blank\">Department of Buildings section</a> of the City of Chicago Web site and in the main menu select: Department Records and Data > Life Safety Evaluation (LSE) Building Status. --  This dataset is a listing of the report status of all residential buildings required to submit a Life Safety Evaluation under city ordinance. Because the Chicago building code has since 1975 required new high-rise residential buildings to be constructed with sprinkler systems, the Life Safety Ordinance mostly impacted high-rise residential buildings constructed prior to 1975.  This dataset does not describe the overall safety of a building, only whether or not the life safety evaluation was submitted and approved by the City of Chicago. Please note that the majority of reports \u201cfailed\u201d initially as a result of a new reporting process and changes to building standards.",
+          "url": "https://data.cityofchicago.org/d/qqqh-hgyw",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "qusp-ve3r",
+          "name": "BR1001",
+          "type": "filter",
+          "description": "Violations issued by the Department of Buildings in the City of Chicago from 2006 to the present. The dataset contains more than 1 million records/rows of data and cannot be viewed in full in Microsoft Excel. Therefore, when downloading the file, select CSV from the Export menu. Open the file in an ASCII text editor, such as Wordpad, to view and search. Violations are always associated to an inspection and there can be multiple violation records to one(1) inspection record. Data fields requiring description are detailed below. VIOLATION DATE: The date the violation was cited. INSPECTION CATEGORY: Inspections are categorized by one of the following: COMPLAINT \u2013 Inspection is a result of a 311 Complaint PERIODIC \u2013 Inspection is a result of recurring inspection (typically on an annual cycle) PERMIT \u2013 Inspection is a result of a Permit REGISTRATION \u2013 Inspection is a result of a Registration (typically Vacant Building Registration) PROPERTY GROUP: Properties (lots) in the City of Chicago can typically have multiple point addresses, range addresses and buildings. Examples are corner lots, large lots, lots with front and rear buildings, etc.. As a result, inspections (and their associated violations), permits and complaints related to a single property could have different addresses. This problem can be reconciled by using Property Group. All point and range addresses for a property are assigned the same Property Group key. Data Owner: Buildings Time Period: January 1, 2006 to present Frequency: Data is updated daily Related Applications: Building Data Warehouse http://www.cityofchicago.org/city/en/depts/bldgs/provdrs/inspect/svcs/building_violationsonline.html",
+          "url": "https://data.cityofchicago.org/d/qusp-ve3r",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "i9rk-duva",
+          "name": "DOE Environmental Inspections",
+          "type": "dataset",
+          "description": "Inspections conducted by the Department of Environment (DOE) before January 2012 and after April 2026, and by the Department of Public Health (CDPH) from January 2012 through April 2026. On January 1, 2012, the DOE was disbanded and all its inspection, permitting, and enforcement authorities were transferred to the CDPH. On May 1, 2026, the DOE was fully restored and took on those responsibilities once again.",
+          "url": "https://data.cityofchicago.org/d/i9rk-duva",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "crg5-4zyp",
+          "name": "Building Code Scofflaw List",
+          "type": "dataset",
+          "description": "Chicago's Building Code Scofflaw Ordinance (Section 2-92-416 of the Municipal Code of Chicago) prohibits the owners of buildings that are identified as \"priority buildings with serious and chronic code violations\" from being awarded City contracts, receiving financial assistance from the City, or having certain applications accepted or processed by the City. Buildings on the list are also subject to follow-up inspections by the Department of Buildings at least every 12 months, and once removed from the list, continuing inspections until the building receives two consecutive inspections, at least six months apart, during which no serious violations are found. The owners of buildings included on the list are designated as \"building code scofflaws.\"\n\nPursuant to the ordinance, as amended in 2021, lists of buildings are published on September 1 and March 1 of each year and lists of owners associated with those buildings are published one month later. \n\nThe structure of this dataset was modified on 9/1/2021 to be consistent with the amended ordinance.",
+          "url": "https://data.cityofchicago.org/d/crg5-4zyp",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "ujwc-724r",
+          "name": "Micro-Market Recovery Program - Violations and Inspections",
+          "type": "dataset",
+          "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets.  This MMRP Violations and Inspections dataset contains Department of Buildings (DOB) Violations and associated Inspections that have occured at properties falling within an MMRP Zone.  Permits, Cases and Violations can be linked to the MMRP Geographies dataset using ADDRKEY or ADDRGRPKEY.  To link Violations and Inspections to their Permits and Cases use Violation PERMITORCASEKEY and link to Permits APKEY_PERMIT and Cases APKEY_CASE.  *Note: Inspections are included only when at least one violation was written.  Inspections without violations are not included in this dataset.",
+          "url": "https://data.cityofchicago.org/d/ujwc-724r",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "jceb-56vc",
+          "name": "Micro-Market Recovery Program - Violations and Inspections - Map",
+          "type": "map",
+          "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets.  This MMRP Violations and Inspections dataset contains Department of Buildings (DOB) Violations and associated Inspections that have occured at properties falling within an MMRP Zone.  Permits, Cases and Violations can be linked to the MMRP Geographies dataset using ADDRKEY or ADDRGRPKEY.  To link Violations and Inspections to their Permits and Cases use Violation PERMITORCASEKEY and link to Permits APKEY_PERMIT and Cases APKEY_CASE.  *Note: Inspections are included only when at least one violation was written.  Inspections without violations are not included in this dataset.",
+          "url": "https://data.cityofchicago.org/d/jceb-56vc",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "9s9s-g3t5",
+          "name": "Building Violations on N Elaine Place (1-block Roscoe to Cornelia)",
+          "type": "filter",
+          "description": "Violations issued by the Department of Buildings in the City of Chicago from 2006 to the present. The dataset contains more than 1 million records/rows of data and cannot be viewed in full in Microsoft Excel. Therefore, when downloading the file, select CSV from the Export menu. Open the file in an ASCII text editor, such as Wordpad, to view and search. Violations are always associated to an inspection and there can be multiple violation records to one(1) inspection record. Data fields requiring description are detailed below. VIOLATION DATE: The date the violation was cited. INSPECTION CATEGORY: Inspections are categorized by one of the following: COMPLAINT \u2013 Inspection is a result of a 311 Complaint PERIODIC \u2013 Inspection is a result of recurring inspection (typically on an annual cycle) PERMIT \u2013 Inspection is a result of a Permit REGISTRATION \u2013 Inspection is a result of a Registration (typically Vacant Building Registration) PROPERTY GROUP: Properties (lots) in the City of Chicago can typically have multiple point addresses, range addresses and buildings. Examples are corner lots, large lots, lots with front and rear buildings, etc.. As a result, inspections (and their associated violations), permits and complaints related to a single property could have different addresses. This problem can be reconciled by using Property Group. All point and range addresses for a property are assigned the same Property Group key. Data Owner: Buildings Time Period: January 1, 2006 to present Frequency: Data is updated daily Related Applications: Building Data Warehouse http://www.cityofchicago.org/city/en/depts/bldgs/provdrs/inspect/svcs/building_violationsonline.html",
+          "url": "https://data.cityofchicago.org/d/9s9s-g3t5",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "3mg2-a24n",
+          "name": "Performance Metrics - Public Health - Lead Inspections Performed",
+          "type": "dataset",
+          "description": "To combat lead poisoning through the Childhood Lead Poisoning Prevention and Healthy Homes Program, the Chicago Department of Public Health (CDPH) works to enforce city and state laws regarding lead paint by dispatching building inspectors to identify lead hazards in homes and apartments and hold property owners accountable for making repairs required by law.  This metric tracks the total number of initial lead inspections CDPH performs per month.  The performance goal is 100 inspections per month.  For more information about CDPH\u2019s lead poisoning prevention programs, or to report elevated blood lead levels, see the Environmental Health Division at http://www.cityofchicago.org/city/en/depts/cdph/provdrs/environ_health.html",
+          "url": "https://data.cityofchicago.org/d/3mg2-a24n",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "4dpw-9rts",
+          "name": "Micro-Market Recovery Program - Permits",
+          "type": "dataset",
+          "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets.  This MMRP Permits dataset contains all Department of Buildings (DOB) Permits that have occured at properties falling within any MMRP Zone.  Permits, Cases and Violations can be linked to the MMRP Geographies dataset using ADDRKEY or ADDRGRPKEY.  To link Violations and Inspections to their Permits and Cases use Violation PERMITORCASEKEY to link to Permits APKEY_PERMIT and Cases APKEY_CASE.  For more information on the MMRP program, please see http://www.regionalhopi.org/content/city-chicago-micro-market-recovery-program-overview.",
+          "url": "https://data.cityofchicago.org/d/4dpw-9rts",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "9sji-v3t9",
+          "name": "Micro-Market Recovery Program - Permits - Map",
+          "type": "map",
+          "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets.  This MMRP Permits dataset contains all Department of Buildings (DOB) Permits that have occured at properties falling within any MMRP Zone.  Permits, Cases and Violations can be linked to the MMRP Geographies dataset using ADDRKEY or ADDRGRPKEY.  To link Violations and Inspections to their Permits and Cases use Violation PERMITORCASEKEY to link to Permits APKEY_PERMIT and Cases APKEY_CASE.  For more information on the MMRP program, please see http://www.regionalhopi.org/content/city-chicago-micro-market-recovery-program-overview.",
+          "url": "https://data.cityofchicago.org/d/9sji-v3t9",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "gm9b-bwv5",
+          "name": "Micro-Market Recovery Program - Cases",
+          "type": "dataset",
+          "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets. This MMRP Case dataset contains all Department of Buildings (DOB) Cases that have occured at properties falling within any MMRP Zone.  Permits, Cases and Violations can be linked to the MMRP Geographies dataset using ADDRKEY or ADDRGRPKEY.  To link Violations and Inspections to their Permits and Cases use Violation PERMITORCASEKEY to link to Permits APKEY_PERMIT and Cases APKEY_CASE.   For more information on the MMRP program, please see http://www.regionalhopi.org/content/city-chicago-micro-market-recovery-program-overview.",
+          "url": "https://data.cityofchicago.org/d/gm9b-bwv5",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "kx4h-p9ph",
+          "name": "Micro-Market Recovery Program - Cases - Map",
+          "type": "map",
+          "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets. This MMRP Case dataset contains all Department of Buildings (DOB) Cases that have occured at properties falling within any MMRP Zone.  Permits, Cases and Violations can be linked to the MMRP Geographies dataset using ADDRKEY or ADDRGRPKEY.  To link Violations and Inspections to their Permits and Cases use Violation PERMITORCASEKEY to link to Permits APKEY_PERMIT and Cases APKEY_CASE.   For more information on the MMRP program, please see http://www.regionalhopi.org/content/city-chicago-micro-market-recovery-program-overview.",
+          "url": "https://data.cityofchicago.org/d/kx4h-p9ph",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "np6m-dynq",
+          "name": "Boundaries - Micro-Market Recovery Program - Zones",
+          "type": "map",
+          "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets. This dataset shows the areas covered by the MMRP program. The data can be viewed on the Chicago Data Portal with a web browser. However, to view or use the files outside of a web browser, you will need to use compression software and special GIS software, such as ESRI ArcGIS (shapefile) or Google Earth (KML or KMZ).  For more information on the MMRP program, please see http://www.regionalhopi.org/content/city-chicago-micro-market-recovery-program-overview.",
+          "url": "https://data.cityofchicago.org/d/np6m-dynq",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "ir7v-8mc8",
+          "name": "DOE Environmental Permits",
+          "type": "dataset",
+          "description": "Permits issued by the Department of Environment (DOE) before January 2012 and after April 2026, and by the Department of Public Health (CDPH) from January 2012 through April 2026. On January 1, 2012, the DOE was disbanded and all its inspection, permitting, and enforcement authorities were transferred to the CDPH. On May 1, 2026, the DOE was fully restored and took on those responsibilities once again.",
+          "url": "https://data.cityofchicago.org/d/ir7v-8mc8",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "cf2f-mmzv",
+          "name": "Micro-Market Recovery Program - Addresses",
+          "type": "dataset",
+          "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets. This address dataset contains additional geographies, such as Fire and Police Districts, Census Tract and TIF Zones, that can be linked to MMRP Permit, Case and Violation data using the ADDRKEY or ADDRGRPKEY.",
+          "url": "https://data.cityofchicago.org/d/cf2f-mmzv",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        },
+        {
+          "id": "d3i8-zirn",
+          "name": "MMRP_AREAS_OCT2013",
+          "type": "dataset",
+          "description": "The City of Chicago launched the Micro-Market Recovery Program (MMRP), a coordinated effort among the City, not-for-profit intermediaries, and non-profit and for-profit capital sources to improve conditions, strengthen property values, and create environments supportive of private investment in targeted markets throughout the city. The goal of MMRP is to improve conditions, strengthen property values, and create environments supportive of private investment in targeted areas by strategically deploying public and private capital and other tools and resources in well-defined micro-markets. This dataset shows the areas covered by the MMRP program. The data can be viewed on the Chicago Data Portal with a web browser. However, to view or use the files outside of a web browser, you will need to use compression software and special GIS software, such as ESRI ArcGIS (shapefile) or Google Earth (KML or KMZ).  For more information on the MMRP program, please see http://www.regionalhopi.org/content/city-chicago-micro-market-recovery-program-overview.",
+          "url": "https://data.cityofchicago.org/d/d3i8-zirn",
+          "domain": "data.cityofchicago.org",
+          "attribution": "City of Chicago"
+        }
+      ]
+    }
+  ]
+}

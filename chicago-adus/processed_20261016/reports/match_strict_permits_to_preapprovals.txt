@@ -1,0 +1,179 @@
+SUMMARY
+preapproval_records_for_match 1325 
+strict_permits 251 
+strict_permits_matching_exact_normalized_address 196 
+preapproval_records_with_exact_normalized_address_match 201 
+strict_permits_with_fuzzy_same_number_direction_match 1 
+preapproval_records_with_fuzzy_same_number_direction_match 1 
+strict_permits_with_any_exact_or_fuzzy_match 197 
+preapproval_records_with_any_exact_or_fuzzy_match 202 
+strict_permits_matching_exact_within_365_days_issue 168 
+preapproval_records_matching_exact_within_365_days_issue 170 
+
+MATCH COVERAGE BY PREAPPROVAL STATUS SOURCE
+# A tibble: 2 × 4
+  preapproval_stage     preapproval_records exact_address_matches
+  <chr>                               <int>                 <int>
+1 issued_historical                     816                   186
+2 pre_certified_current                 509                    15
+  fuzzy_address_matches
+                  <int>
+1                     1
+2                     0
+MATCHED WITHIN 365 DAYS
+# A tibble: 30 × 9
+   address              preapproval_stage     preapproval_date permit_number
+   <chr>                <chr>                 <date>           <chr>        
+ 1 3116 N CLIFTON AVE   pre_certified_current 2026-05-18       101086864    
+ 2 4912 N HOYNE AVE     pre_certified_current 2026-08-09       101085865    
+ 3 937 N HOYNE AVE      pre_certified_current 2026-06-08       101084527    
+ 4 1922 N HUMBOLDT BLVD pre_certified_current 2026-04-01       101079142    
+ 5 7844 S PEORIA ST     pre_certified_current 2026-05-04       101085003    
+ 6 4350 S ROCKWELL ST   pre_certified_current 2026-07-30       101083445    
+ 7 1448 W DIVERSEY PKWY pre_certified_current 2026-04-01       101082163    
+ 8 5455 N Glenwood Av   issued_historical     2026-01-12       101082835    
+ 9 2250 W AINSLIE ST    pre_certified_current 2026-04-23       101084649    
+10 2549 W LOGAN BLVD    pre_certified_current 2026-04-21       101083100    
+11 3651 W PALMER ST     pre_certified_current 2026-05-13       101084528    
+12 1527 N WESTERN AVE   pre_certified_current 2026-04-01       101079823    
+13 2709 N Sacramento Av issued_historical     2025-11-07       101083533    
+14 2530 N ROCKWELL ST   pre_certified_current 2026-04-02       101082305    
+15 2527 W Ainslie St    issued_historical     2025-11-04       101081053    
+16 2655 N Mozart St     issued_historical     2026-02-11       101079308    
+17 2237 N BISSELL ST    pre_certified_current 2026-04-02       101080892    
+18 4040 W Lexington St  issued_historical     2025-08-11       101069904    
+19 2917 W McLean Av     issued_historical     2025-09-18       101074365    
+20 4425 N Winchester Av issued_historical     2025-07-07       101074186    
+21 2868 W McLean Av     issued_historical     2025-09-12       101075414    
+22 1515 W Rosemont Av   issued_historical     2025-05-07       101073803    
+23 2442 W Wilson Av     issued_historical     2025-09-12       101077532    
+24 5800 N Maplewood Av  issued_historical     2025-11-04       101076149    
+25 1821 W Haddon Av     issued_historical     2025-10-01       101077062    
+26 3726 N Racine Av     issued_historical     2025-02-18       101072637    
+27 8033 S Morgan St     issued_historical     2025-06-18       101072688    
+28 1406 W Hollywood Av  issued_historical     2025-09-05       101074077    
+29 3521 N Wilton Av     issued_historical     2025-08-18       101072400    
+30 2213 W Leland Av     issued_historical     2025-04-07       101071060    
+   canonical_permit app_date   issue_date days_from_preapproval_to_permit_issue
+   <chr>            <date>     <date>                                     <dbl>
+ 1 101086864        2026-08-04 2026-10-15                                   150
+ 2 101085865        2026-07-13 2026-10-14                                    66
+ 3 101084527        2026-06-10 2026-10-13                                   127
+ 4 101079142        2026-02-01 2026-10-09                                   191
+ 5 101085003        2026-06-25 2026-09-29                                   148
+ 6 101083445        2026-07-01 2026-09-22                                    54
+ 7 101082163        2026-04-20 2026-09-21                                   173
+ 8 101082835        2026-05-15 2026-08-26                                   226
+ 9 101084649        2026-06-15 2026-08-21                                   120
+10 101083100        2026-05-06 2026-08-18                                   119
+11 101076192        2026-06-10 2026-08-17                                    96
+12 101079823        2026-04-01 2026-07-27                                   117
+13 101083533        2026-05-19 2026-07-21                                   256
+14 101082305        2026-04-21 2026-05-27                                    55
+15 101081053        2026-03-18 2026-05-20                                   197
+16 101079308        2026-02-19 2026-05-14                                    92
+17 101080892        2026-03-26 2026-05-11                                    39
+18 101069904        2025-06-05 2026-04-15                                   247
+19 101074365        2025-10-21 2026-03-25                                   188
+20 101074186        2025-09-12 2026-03-23                                   259
+21 101075414        2025-10-19 2026-03-13                                   182
+22 101073803        2025-11-05 2026-03-03                                   300
+23 101077532        2025-12-22 2026-02-11                                   152
+24 101076149        2025-11-04 2026-01-27                                    84
+25 101077062        2025-12-02 2026-01-26                                   117
+26 101072637        2025-08-05 2026-01-13                                   329
+27 101072688        2025-08-28 2025-11-20                                   155
+28 101074077        2025-09-10 2025-11-03                                    59
+29 101072400        2025-07-30 2025-10-29                                    72
+30 101071060        2025-08-01 2025-10-15                                   191
+   work_description                                                             
+   <chr>                                                                        
+ 1 INTERIOR WORK ONLY; PROPOSED 1 BASEMENT UNIT UNDER ADDITIONAL DWELLING UNIT …
+ 2 SPR 2019 CBRC CONSTRUCT A 2 STORY REAR TYPE VA FRAME ADU COACH HOUSE WITH A …
+ 3 2019 SPR: (1) NEW BASEMENT UNIT THROUGH ADU PROGRAM FOR AN EXISTING 3 STORY …
+ 4 SPR 2019 CBRC - CONVERT EXISTING 3 D.U. TO 6 D.U. (4 D.U.'S  AS OF RIGHT, 5T…
+ 5 SPR 2019 CBC: FRONT BUILDING - CONVERT 2 D.U. TO 3 D.U. BY ADDING UNIT IN TH…
+ 6 SPR 2019 CBRC: INTERIOR RENOVATIONS AT EXISTING 3-STORY + BSMT BRICK & FRAME…
+ 7 CONSTRUCTION OF NEW ADU OVER EXISTING 2 CAR FRAME GARAGE INCLUDING MECHANICA…
+ 8 SPR 2019 CBC: BASEMENT BUILD-OUT OF AN EXISTING GARDEN UNIT TO CREATE AN ADD…
+ 9 SPR 2019 CBRC. INTERIOR ALTERATIONS TO THE EXISTING 3 STORY 12 DWELLING UNIT…
+10 SPR - 2019 CBC - NEW 2-CAR  FRAME PRIVATE GARAGE WITH NEW ADDITIONAL DWELLIN…
+11 SPR CBRC 2019, REVISION TO PERMIT #101076192, INTERIOR ALTERATIONS AND NEW A…
+12 PROPOSED WHEEL STOPS FOR PARKING SPACES, REAR STAIRS, EXTERIOR IMPROVEMENTS …
+13 SPR 2019 CBC INTERIOR ALTERATIONS FOR A NEW ADU RESIDENTIAL UNIT IN THE BASE…
+14 SELF-CERT 2019 CBC: NEW CONSTRUCTION COACH HOUSE ADU. ONE DWELLING UNIT OVER…
+15 2019 SPR CBC. NEW ADU UNIT AT BASEMENT LEVEL FOR A TOTAL OF 4D.U. AS PER ARC…
+16 PROPOSED 2 CAR GARAGE, INTERIOR RENOVATIONS TO CONVERT AN EXISTING 2 STORY/2…
+17 SPR 2019 CBRC ALTERATION TO EXISTING BASEMENT SPACES AND ADDITION OF 4 NEW A…
+18 PROPOSED REAR 2ND FLOOR ADDITION W/BASEMENT, FRONT CANOPY, FRONT BASEMENT ST…
+19 SPR 2019 CBC: (1) NEW ADU TYPE V-A CONSTRUCTION OVER EXISTING 2-CAR MASONRY …
+20 PROPOSED 2 STORY COACH HOUSE W/GROUND FLOOR 3 CAR GARAGE (PER ADU ORDINANCE)…
+21 SPR 2019 CBRC: INTERIOR ALTERATIONS TO CONVERT 2 D.U. TO 3 D.U. BY ADDING UN…
+22 REPLACEMENT OF EXISTING REAR PORCH & STAIR WITH NEW ADDITION; NEW ADU IN BAS…
+23 SPR 2019 CBRC: NEW ADDITIONAL DWELLING UNIT IN EXISTING 3-STORY BRICK BUILDI…
+24 2019 SPR: ADU NORTH ZONE, 3 A.D.U. (AT BASEMENT LEVEL) IN AN EXISTING TWO ST…
+25 SPR 2019 CBRC: PARTIAL INTERIOR REMODEL OF EXISTING BASEMENT FOR EXISTING 2-…
+26 SPR 2019 CBC: FULL BUILDING PERMIT FOR NEW 3-CAR MASONRY GARAGE WITH ADDITIO…
+27 2019 CBC - BUILD-OUT OF BASEMENT FOR NEW ADDITIONAL DWELLING UNIT (ADU) IN E…
+28 2019 SPR - ADU NORTH ZONE.  CONVERT PROPERTY FROM 2 DU TO 3 DU INCLUDING MEP…
+29 SPR CBRC 2019: CONVERSION FROM 6 D.U. TO 7 D.U. IN BASEMENT FOR ADDITIONAL D…
+30 SPR 2019 CBC - NEW DETACHED 2-STORY ADU(COACH HOUSE) TO BE CONSTRUCTED ON TH…
+
+FUZZY MATCH SAMPLE
+# A tibble: 1 × 8
+  address          preapproval_stage permit_number canonical_permit
+  <chr>            <chr>             <chr>         <chr>           
+1 2407 N Kedzie Av issued_historical 101010395     101010395       
+  permit_address     root_distance issue_date
+  <chr>                      <int> <date>    
+1 2407 N KEDZIE BLVD             0 2023-05-24
+  work_description                                                              
+  <chr>                                                                         
+1 ADDITION OF AN ACCESSORY DWELLING UNIT AS PART OF THE ADU ORDINANCE TO AN EXI…
+
+STRICT PERMITS WITH NO ISSUED OR PRE-CERTIFIED ADDRESS MATCH SAMPLE
+# A tibble: 20 × 6
+   issue_date permit_number canonical_permit address_key            ward
+   <date>     <chr>         <chr>            <chr>                 <int>
+ 1 2026-09-08 101081982     101081982        1953 S CHRISTIANA AVE    24
+ 2 2026-07-24 101079809     101079809        3821 W 18TH ST           24
+ 3 2026-07-20 101076655     101076655        4416 N ST LOUIS AVE      33
+ 4 2026-01-21 101070251     101070251        4031 N BROADWAY          46
+ 5 2026-01-12 101071228     101071228        912 N RICHMOND ST        26
+ 6 2025-12-22 101074570     101051379        2923 W LAWRENCE AVE      40
+ 7 2025-12-09 101076470     101076470        3709 N OAKLEY AVE        47
+ 8 2025-12-03 101045936     101045936        6829 S CLYDE AVE          5
+ 9 2025-10-28 101073033     101073033        3820 N DAMEN AVE         47
+10 2025-10-06 101042955     101042955        1713 W SCHOOL ST         32
+11 2025-09-05 101065506     101065506        3647 N ST LOUIS AVE      35
+12 2025-07-24 101067051     101067051        6123 N RAVENSWOOD AVE    40
+13 2025-06-11 101065300     101065300        1832 N HUMBOLDT BLVD     26
+14 2025-04-01 101063867     101063867        1926 N HUMBOLDT BLVD     26
+15 2025-02-05 101062660     101062660        2921 N SEELEY AVE        32
+16 2025-01-22 101049443     101049443        2219 N KIMBALL AVE       35
+17 2024-11-08 101053292     101053292        2763 N SAWYER AVE        35
+18 2024-10-17 101051602     101051602        2719 W ST GEORGES CT      1
+19 2024-07-17 101042832     101042832        1819 W 33RD PL           11
+20 2024-07-08 101051320     101051320        1714 W BALMORAL AVE      40
+   WORK_DESCRIPTION                                                             
+   <chr>                                                                        
+ 1 SPR 2019 CBRC: INTERIOR ALTERATION OF EXISTING 2 STORY BRICK BLDG, COMBINE 1…
+ 2 SPR 2019 CBRC: GUT-REHAB + INTERIOR ALTERATIONS TO EXISTING 3-STORY TIER OF …
+ 3 INTERIOR RENOVATIONS TO CONVERT SECTION OF BASEMENT OF AN EXISTING 3 STORY/3…
+ 4 2019 SPR ADU NORTH ZONE, 6 A.D.U. (AT BASEMENT LEVEL) IN AN EXISTING THREE S…
+ 5 SPR 2019 CBRC: ADDITIONAL DWELLING UNIT IN BASEMENT IN AN EXISTING 6 DWELLIN…
+ 6 DDS / 2019 CBC: REVISION TO PERMIT 101051379 TO INCLUDE INTERIOR & EXTERIOR …
+ 7 PROPOSED 2 STORY COACH HOUSE W/1ST FLOOR 3 CAR GARAGE (PER ADU ORDINANCE) SE…
+ 8 SPR 2019 CBRC - PARTIAL 1ST FLOOR EMPTY SPACE CONVERSION TO ADDITIONAL DWELL…
+ 9 PROPOSED COACH HOUSE (PER ADU ORDINANCE) WITH GROUND FLOOR 3 CAR GARAGE SERV…
+10 CBC 2019ERECT 3 CAR DETACHED FRAME GARAGE WITH ADU COACH HOUSE AS PER PLAN.F…
+11 SPR 2019 CBRC: FULL BUILDING PERMIT FOR NEW ADDITIONAL DWELLING UNIT CONVERS…
+12 2019 SPR: ADU NORTH ZONE, CONVERT PROPERTY FROM 5 DU TO 6 DU, INCLUDING MEP …
+13 SPR 2019 CBRC - INTERIOR AND EXTERIOR REHAB. TO CONVERT 45 DWELLING UNITS TO…
+14 SPR 2019 CBRC: INTERIOR BASEMENT REMODEL OF EXISTING 3-STORY, TYPE IIIA MASO…
+15 BUILD NEW TYPE V-A, METAL FRAME, OCCUPANCY U, TWO-CAR GARAGE, IN THE REAR YA…
+16 SPR 2019 CBC: NEW CONSTRUCTION OF COACH HOUSE ACCESSORY DWELLING UNIT (ADU) …
+17 SPR 2019 CBRC: LEVEL 2 INTERIOR ALTERATION OF EXISTING FORMER MANAGEMENT OFF…
+18 ALTERATIONS OF EXISTING 2 DWELLING UNITS WITH NEW ADDITIONAL DWELLING UNIT I…
+19 SPR 2019 CBRC: INTERIOR RENOVATION IN EXISTING 1 STORY MASONRY BUILDING AND …
+20 INTERIOR REHAB, CONVERT 2 DWELLING UNITS TO 3 DWELLING UNITS PER THE (ADU) T…

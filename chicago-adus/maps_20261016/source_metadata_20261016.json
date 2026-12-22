@@ -1,0 +1,33 @@
+{
+  "downloaded_at_utc": "2026-10-16T22:45:00.212907+00:00",
+  "snapshot_date": "2026-10-16",
+  "sources": {
+    "pilot_areas": {
+      "url": "https://data.cityofchicago.org/d/ttjb-ayff",
+      "dataset_id": "ttjb-ayff",
+      "description": "Original five ADU pilot area polygons (2020 ordinance; effective May 1, 2021)."
+    },
+    "current_rs_areas": {
+      "url": "https://gisapps.chicago.gov/arcgis/rest/services/ExternalApps/Zoning/MapServer/17",
+      "description": "Final current Additional Dwelling Unit-Allowed RS Area polygons, Zones 1-10."
+    },
+    "expanded_zoning": {
+      "url": "https://data.cityofchicago.org/d/7cve-jgbp",
+      "arcgis_layer": "https://gisapps.chicago.gov/arcgis/rest/services/ExternalApps/Zoning/MapServer/15",
+      "description": "Current RT/RM and B1/B2/B3/C1/C2 zoning polygons used for the expanded 2026 map context. This is a zoning-level visualization, not parcel-level eligibility advice."
+    },
+    "community_areas": {
+      "url": "https://data.cityofchicago.org/d/igwz-8jzy",
+      "dataset_id": "igwz-8jzy",
+      "description": "Current City community area boundaries for map context."
+    }
+  },
+  "expanded_zoning_filter": "ZONE_CLASS LIKE 'RT%' OR ZONE_CLASS LIKE 'RM%' OR ZONE_CLASS LIKE 'B1%' OR ZONE_CLASS LIKE 'B2%' OR ZONE_CLASS LIKE 'B3%' OR ZONE_CLASS LIKE 'C1%' OR ZONE_CLASS LIKE 'C2%'",
+  "notes": [
+    "The original pilot polygon source is the City of Chicago Socrata dataset ttjb-ayff.",
+    "The current RS area layer is the City of Chicago ExternalApps/Zoning ArcGIS MapServer layer 17.",
+    "The zoning district context is City of Chicago ExternalApps/Zoning ArcGIS MapServer layer 15.",
+    "The 2025 ordinance took effect April 1, 2026. December 2025 and February 2026 amendments share that effective date; the current layer reflects the final codified RS-area boundaries, not the superseded intermediate proposal.",
+    "The zoning-level map does not account for parcel-level, building, permit, administrative-adjustment, or other code-specific constraints."
+  ]
+}

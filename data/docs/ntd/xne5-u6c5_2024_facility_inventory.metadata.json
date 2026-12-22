@@ -1,0 +1,2790 @@
+{
+  "id" : "xne5-u6c5",
+  "name" : "2024 NTD Annual Data - Facility Inventory",
+  "assetType" : "dataset",
+  "attribution" : "Federal Transit Administration",
+  "attributionLink" : "https://www.transit.dot.gov/ntd/ntd-data",
+  "averageRating" : 0,
+  "category" : "Public Transit",
+  "createdAt" : 1757533412,
+  "description" : "The Facility Inventory dataset details all facilities supporting public transit service as reported to the National Transit Database (NTD) by each public transit agency in the 2024 report year.\n\nThis file is also published at https://www.transit.dot.gov/ntd/ntd-data, under the Product Type of \"Annual Database (Excel).\" Equivalent datasets from 2018 through 2022 can also be found using that link.\n\nIf you have any other questions about this table, please contact the NTD Help Desk at NTDHelp@dot.gov.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "domainCName" : "data.transportation.gov",
+  "downloadCount" : 9747,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "USGOV_WORKS",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41971061,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1771941890,
+  "publicationGroup" : 20087908,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1771941878,
+  "rowsUpdatedBy" : "wjqh-6sh7",
+  "tableId" : 20289266,
+  "totalTimesRated" : 0,
+  "viewCount" : 623,
+  "viewLastModified" : 1788406107,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1778621539,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 7467380,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1778621288,
+    "targetAudience" : "public",
+    "workflowId" : 568,
+    "reviewer" : {
+      "id" : "ua8u-nz9s",
+      "displayName" : "Adam Zuiderveld"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1778621539,
+      "failureCount" : 0,
+      "startedAt" : 1778621539,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "rqx6-65ta",
+      "displayName" : "Tracey Chung"
+    }
+  }, {
+    "message" : "The `strict_permissions` flag must be on to enable internal approvals.",
+    "state" : "unsubmittable",
+    "targetAudience" : "internal",
+    "workflowId" : 5258
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 627428153,
+    "name" : "State/Parent NTD ID",
+    "dataTypeName" : "text",
+    "description" : "The entity, usually a State, submitting an NTD report on behalf of another entity, usually a subrecipient of the State. ",
+    "fieldName" : "state_parent_ntd_id",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605062,
+    "cachedContents" : {
+      "non_null" : "1049",
+      "largest" : "A0018",
+      "null" : "13740",
+      "top" : [ {
+        "item" : "5R03",
+        "count" : "78"
+      }, {
+        "item" : "8R01",
+        "count" : "78"
+      }, {
+        "item" : "4R06",
+        "count" : "77"
+      }, {
+        "item" : "0R03",
+        "count" : "55"
+      }, {
+        "item" : "9R02",
+        "count" : "54"
+      }, {
+        "item" : "0R02",
+        "count" : "44"
+      }, {
+        "item" : "5R01",
+        "count" : "44"
+      }, {
+        "item" : "5R04",
+        "count" : "38"
+      }, {
+        "item" : "7R01",
+        "count" : "37"
+      }, {
+        "item" : "6R05",
+        "count" : "35"
+      }, {
+        "item" : "4R04",
+        "count" : "35"
+      }, {
+        "item" : "8R04",
+        "count" : "34"
+      }, {
+        "item" : "5R02",
+        "count" : "27"
+      }, {
+        "item" : "3R04",
+        "count" : "25"
+      }, {
+        "item" : "8R02",
+        "count" : "22"
+      }, {
+        "item" : "5R05",
+        "count" : "20"
+      }, {
+        "item" : "8R05",
+        "count" : "20"
+      }, {
+        "item" : "3R03",
+        "count" : "19"
+      }, {
+        "item" : "6R04",
+        "count" : "18"
+      }, {
+        "item" : "3R06",
+        "count" : "15"
+      } ],
+      "smallest" : "0R01",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428154,
+    "name" : "NTD ID",
+    "dataTypeName" : "text",
+    "description" : "FTA assigns each reporter a unique five-digit NTD Identification Number. The first digit of the NTD ID corresponds to the FTA Region where the reporter is located (e.g., 9#### indicates Region IX). The code will have a four-to-five digit prefix for any entity submitting the report on behalf of the reporter. For example, State Departments of Transportation (usually indicated as #R##) submit on behalf of their subrecipients.",
+    "fieldName" : "ntd_id",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605063,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "99456",
+      "null" : "0",
+      "top" : [ {
+        "item" : "50118",
+        "count" : "1180"
+      }, {
+        "item" : "10003",
+        "count" : "733"
+      }, {
+        "item" : "20100",
+        "count" : "729"
+      }, {
+        "item" : "20008",
+        "count" : "581"
+      }, {
+        "item" : "20080",
+        "count" : "532"
+      }, {
+        "item" : "30019",
+        "count" : "475"
+      }, {
+        "item" : "90154",
+        "count" : "437"
+      }, {
+        "item" : "30030",
+        "count" : "321"
+      }, {
+        "item" : "80001",
+        "count" : "303"
+      }, {
+        "item" : "50066",
+        "count" : "253"
+      }, {
+        "item" : "00001",
+        "count" : "250"
+      }, {
+        "item" : "30034",
+        "count" : "247"
+      }, {
+        "item" : "20078",
+        "count" : "247"
+      }, {
+        "item" : "00008",
+        "count" : "235"
+      }, {
+        "item" : "80006",
+        "count" : "215"
+      }, {
+        "item" : "50113",
+        "count" : "170"
+      }, {
+        "item" : "50027",
+        "count" : "151"
+      }, {
+        "item" : "90003",
+        "count" : "148"
+      }, {
+        "item" : "00029",
+        "count" : "146"
+      }, {
+        "item" : "50015",
+        "count" : "145"
+      } ],
+      "smallest" : "00001",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428155,
+    "name" : "Agency Name",
+    "dataTypeName" : "text",
+    "description" : "The agency name is the full legal name of the agency. If reporting is required under an FTA grant program, this must reflect the legal name of the funding recipient.",
+    "fieldName" : "agency_name",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605066,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "Zia Therapy Center, Inc.",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Northeast Illinois Regional Commuter Railroad Corporation",
+        "count" : "1180"
+      }, {
+        "item" : "Massachusetts Bay Transportation Authority",
+        "count" : "733"
+      }, {
+        "item" : "MTA Long Island Rail Road",
+        "count" : "729"
+      }, {
+        "item" : "MTA New York City Transit",
+        "count" : "581"
+      }, {
+        "item" : "New Jersey Transit Corporation",
+        "count" : "532"
+      }, {
+        "item" : "Southeastern Pennsylvania Transportation Authority",
+        "count" : "475"
+      }, {
+        "item" : "Los Angeles County Metropolitan Transportation Authority",
+        "count" : "437"
+      }, {
+        "item" : "Washington Metropolitan Area Transit Authority",
+        "count" : "321"
+      }, {
+        "item" : "Utah Transit Authority",
+        "count" : "303"
+      }, {
+        "item" : "Chicago Transit Authority",
+        "count" : "253"
+      }, {
+        "item" : "King County",
+        "count" : "250"
+      }, {
+        "item" : "Metro-North Commuter Railroad Company, dba: MTA Metro-North Railroad",
+        "count" : "247"
+      }, {
+        "item" : "Maryland Transit Administration",
+        "count" : "247"
+      }, {
+        "item" : "Tri-County Metropolitan Transportation District of Oregon",
+        "count" : "235"
+      }, {
+        "item" : "Denver Regional Transportation District",
+        "count" : "215"
+      }, {
+        "item" : "Pace, the Suburban Bus Division of the Regional Transportation Authority",
+        "count" : "170"
+      }, {
+        "item" : "Metro Transit",
+        "count" : "151"
+      }, {
+        "item" : "San Francisco Bay Area Rapid Transit District",
+        "count" : "148"
+      }, {
+        "item" : "Snohomish County Public Transportation Benefit Area Corporation",
+        "count" : "146"
+      }, {
+        "item" : "The Greater Cleveland Regional Transit Authority",
+        "count" : "145"
+      } ],
+      "smallest" : "10-15 Regional Transit Agency",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428156,
+    "name" : "Reporter Type",
+    "dataTypeName" : "text",
+    "description" : "Reporter Type will be based on where they operate and the reporting requirements associated with their agency. Much more discussion is provided in the NTD Data Publications Guide.  Agencies that receive Chapter 53 funds and own, operate, or manage capital assets in public transportation are also required to file an annual report, even if they do not receive §5307 or §5311 funds. Agencies that do not receive or benefit from FTA funding may elect to submit their data to the NTD as Voluntary Reporter but are still assigned a reporter type. ",
+    "fieldName" : "reporter_type",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605069,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "Small Systems Reporter",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Full Reporter: Operating",
+        "count" : "12312"
+      }, {
+        "item" : "Rural Reporter",
+        "count" : "991"
+      }, {
+        "item" : "Full Reporter: Operating/Building",
+        "count" : "741"
+      }, {
+        "item" : "Small Systems Reporter",
+        "count" : "676"
+      }, {
+        "item" : "Reduced Asset Reporter",
+        "count" : "64"
+      }, {
+        "item" : "Building Reporter",
+        "count" : "5"
+      } ],
+      "smallest" : "Building Reporter",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428157,
+    "name" : "Reporting Module",
+    "dataTypeName" : "text",
+    "description" : "A general classification that will determine which, if any, FTA formula programs will use the NTD data. For example, Tribes and Native Villages will have data included in the in the §5311j Tribal Transit Program. Reporters receiving Chapter 53 funds but not receiving or benefiting from §5307 and §5311 AND not electing to report service data are classified as Asset due to the requirement to report asset inventory data. These agencies are not presently included in formula program datasets.",
+    "fieldName" : "reporting_module",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605078,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "Urban",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Urban",
+        "count" : "13650"
+      }, {
+        "item" : "Rural",
+        "count" : "991"
+      }, {
+        "item" : "Tribe",
+        "count" : "84"
+      }, {
+        "item" : "Asset",
+        "count" : "64"
+      } ],
+      "smallest" : "Asset",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428158,
+    "name" : "Sponsor NTD ID",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "sponsor_ntd_id",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605061,
+    "cachedContents" : {
+      "non_null" : "1716",
+      "largest" : "A0029",
+      "null" : "13073",
+      "top" : [ {
+        "item" : "4R06",
+        "count" : "100"
+      }, {
+        "item" : "4R09",
+        "count" : "91"
+      }, {
+        "item" : "0R02",
+        "count" : "90"
+      }, {
+        "item" : "5R01",
+        "count" : "89"
+      }, {
+        "item" : "A0013",
+        "count" : "88"
+      }, {
+        "item" : "3R04",
+        "count" : "85"
+      }, {
+        "item" : "5R03",
+        "count" : "84"
+      }, {
+        "item" : "8R01",
+        "count" : "83"
+      }, {
+        "item" : "3R06",
+        "count" : "67"
+      }, {
+        "item" : "6R05",
+        "count" : "66"
+      }, {
+        "item" : "3R03",
+        "count" : "58"
+      }, {
+        "item" : "8R04",
+        "count" : "40"
+      }, {
+        "item" : "7R01",
+        "count" : "38"
+      }, {
+        "item" : "4R04",
+        "count" : "38"
+      }, {
+        "item" : "5R04",
+        "count" : "38"
+      }, {
+        "item" : "7R03",
+        "count" : "35"
+      }, {
+        "item" : "2R02",
+        "count" : "31"
+      }, {
+        "item" : "5R02",
+        "count" : "28"
+      }, {
+        "item" : "A0003",
+        "count" : "28"
+      }, {
+        "item" : "4R03",
+        "count" : "28"
+      } ],
+      "smallest" : "0R01",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428159,
+    "name" : "Sponsor Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "sponsor_name",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605081,
+    "cachedContents" : {
+      "non_null" : "1716",
+      "largest" : "Wyoming Department of Transportation",
+      "null" : "13073",
+      "top" : [ {
+        "item" : "North Carolina Department of Transportation",
+        "count" : "100"
+      }, {
+        "item" : "Puerto Rico Highway and Transportation Authority",
+        "count" : "91"
+      }, {
+        "item" : "Oregon Department of Transportation",
+        "count" : "90"
+      }, {
+        "item" : "Illinois Department of Transportation",
+        "count" : "89"
+      }, {
+        "item" : "Metropolitan Transportation Commission",
+        "count" : "88"
+      }, {
+        "item" : "Pennsylvania Department of Transportation",
+        "count" : "85"
+      }, {
+        "item" : "Michigan Department of Transportation",
+        "count" : "84"
+      }, {
+        "item" : "Colorado Department of Transportation",
+        "count" : "83"
+      }, {
+        "item" : "Virginia Department of Rail and Public Transportation",
+        "count" : "67"
+      }, {
+        "item" : "Texas Department of Transportation",
+        "count" : "66"
+      }, {
+        "item" : "Maryland Department of Transportation",
+        "count" : "58"
+      }, {
+        "item" : "South Dakota Department of Transportation",
+        "count" : "40"
+      }, {
+        "item" : "Minnesota Department of Transportation",
+        "count" : "38"
+      }, {
+        "item" : "Iowa Department of Transportation",
+        "count" : "38"
+      }, {
+        "item" : "Kentucky Transportation Cabinet",
+        "count" : "38"
+      }, {
+        "item" : "Missouri Department of Transportation",
+        "count" : "35"
+      }, {
+        "item" : "New York Department of Transportation",
+        "count" : "31"
+      }, {
+        "item" : "Georgia Department of Transportation",
+        "count" : "28"
+      }, {
+        "item" : "Indiana Department of Transportation",
+        "count" : "28"
+      }, {
+        "item" : "Los Angeles County Metropolitan Transportation Authority",
+        "count" : "28"
+      } ],
+      "smallest" : "Alabama Department of Transportation",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428160,
+    "name" : "Report Year",
+    "dataTypeName" : "text",
+    "description" : "The year for which the data was reported.",
+    "fieldName" : "report_year",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605067,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "2024",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024",
+        "count" : "14789"
+      } ],
+      "smallest" : "2024",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428161,
+    "name" : "Primary Mode Served",
+    "dataTypeName" : "text",
+    "description" : "The mode in which the facility is predominantly used.",
+    "fieldName" : "primary_mode_served",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605057,
+    "cachedContents" : {
+      "non_null" : "14756",
+      "largest" : "YR",
+      "null" : "33",
+      "top" : [ {
+        "item" : "MB",
+        "count" : "4637"
+      }, {
+        "item" : "CR",
+        "count" : "4039"
+      }, {
+        "item" : "HR",
+        "count" : "1826"
+      }, {
+        "item" : "LR",
+        "count" : "1654"
+      }, {
+        "item" : "DR",
+        "count" : "937"
+      }, {
+        "item" : "SR",
+        "count" : "384"
+      }, {
+        "item" : "RB",
+        "count" : "335"
+      }, {
+        "item" : "FB",
+        "count" : "306"
+      }, {
+        "item" : "CB",
+        "count" : "287"
+      }, {
+        "item" : "AR",
+        "count" : "102"
+      }, {
+        "item" : "PB",
+        "count" : "72"
+      }, {
+        "item" : "YR",
+        "count" : "70"
+      }, {
+        "item" : "MG",
+        "count" : "62"
+      }, {
+        "item" : "TB",
+        "count" : "17"
+      }, {
+        "item" : "VP",
+        "count" : "14"
+      }, {
+        "item" : "TR",
+        "count" : "5"
+      }, {
+        "item" : "IP",
+        "count" : "5"
+      }, {
+        "item" : "CC",
+        "count" : "4"
+      } ],
+      "smallest" : "AR",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428162,
+    "name" : "Secondary Modes Served",
+    "dataTypeName" : "text",
+    "description" : "Other modes in which the facility is used, however to a lesser degree than the primary mode.",
+    "fieldName" : "secondary_modes_served",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605070,
+    "cachedContents" : {
+      "non_null" : "2836",
+      "largest" : "YR",
+      "null" : "11953",
+      "top" : [ {
+        "item" : "DR",
+        "count" : "1109"
+      }, {
+        "item" : "MB",
+        "count" : "934"
+      }, {
+        "item" : "CB",
+        "count" : "210"
+      }, {
+        "item" : "CB, DR",
+        "count" : "93"
+      }, {
+        "item" : "RB",
+        "count" : "58"
+      }, {
+        "item" : "DR, FB",
+        "count" : "46"
+      }, {
+        "item" : "DR, VP",
+        "count" : "42"
+      }, {
+        "item" : "DR, MB",
+        "count" : "37"
+      }, {
+        "item" : "LR",
+        "count" : "36"
+      }, {
+        "item" : "HR",
+        "count" : "27"
+      }, {
+        "item" : "VP",
+        "count" : "22"
+      }, {
+        "item" : "CB, MB",
+        "count" : "21"
+      }, {
+        "item" : "SR",
+        "count" : "19"
+      }, {
+        "item" : "TB",
+        "count" : "19"
+      }, {
+        "item" : "DR, RB",
+        "count" : "19"
+      }, {
+        "item" : "FB",
+        "count" : "17"
+      }, {
+        "item" : "CR, FB, LR, MB, RB",
+        "count" : "14"
+      }, {
+        "item" : "YR",
+        "count" : "12"
+      }, {
+        "item" : "CR, MB",
+        "count" : "11"
+      }, {
+        "item" : "MB, SR",
+        "count" : "10"
+      } ],
+      "smallest" : "CB",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428163,
+    "name" : "Facility ID",
+    "dataTypeName" : "number",
+    "description" : "Unique ID number assigned to each facility. This number is only generated once the facility is created and saved.",
+    "fieldName" : "facility_id",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605060,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "21291",
+      "null" : "0",
+      "top" : [ {
+        "item" : "16560",
+        "count" : "1"
+      }, {
+        "item" : "15760",
+        "count" : "1"
+      }, {
+        "item" : "20594",
+        "count" : "1"
+      }, {
+        "item" : "19106",
+        "count" : "1"
+      }, {
+        "item" : "21232",
+        "count" : "1"
+      }, {
+        "item" : "17844",
+        "count" : "1"
+      }, {
+        "item" : "11167",
+        "count" : "1"
+      }, {
+        "item" : "3446",
+        "count" : "1"
+      }, {
+        "item" : "19635",
+        "count" : "1"
+      }, {
+        "item" : "18926",
+        "count" : "1"
+      }, {
+        "item" : "8479",
+        "count" : "1"
+      }, {
+        "item" : "17280",
+        "count" : "1"
+      }, {
+        "item" : "10907",
+        "count" : "1"
+      }, {
+        "item" : "10861",
+        "count" : "1"
+      }, {
+        "item" : "17817",
+        "count" : "1"
+      }, {
+        "item" : "6406",
+        "count" : "1"
+      }, {
+        "item" : "16459",
+        "count" : "1"
+      }, {
+        "item" : "17057",
+        "count" : "1"
+      }, {
+        "item" : "10821",
+        "count" : "1"
+      }, {
+        "item" : "16336",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 627428164,
+    "name" : "Facility Type",
+    "dataTypeName" : "text",
+    "description" : "Each facility must be defined as a specific type. There are three categories: Administrative, Maintenance, and Passenger/Parking. Each category has multiple selections available.",
+    "fieldName" : "facility_type",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605072,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "Vehicle Washing Facility",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Surface Parking Lot",
+        "count" : "3335"
+      }, {
+        "item" : "At-Grade Fixed Guideway Station",
+        "count" : "2091"
+      }, {
+        "item" : "Bus Transfer Center",
+        "count" : "1210"
+      }, {
+        "item" : "Simple At-Grade Platform Station",
+        "count" : "1065"
+      }, {
+        "item" : "Administrative Office / Sales Office",
+        "count" : "859"
+      }, {
+        "item" : "General Purpose Maintenance Facility/Depot",
+        "count" : "833"
+      }, {
+        "item" : "Other, Administrative & Maintenance (describe in Notes)",
+        "count" : "831"
+      }, {
+        "item" : "Combined Administrative and Maintenance Facility (describe in Notes)",
+        "count" : "825"
+      }, {
+        "item" : "Elevated Fixed Guideway Station",
+        "count" : "731"
+      }, {
+        "item" : "Maintenance Facility (Service and Inspection)",
+        "count" : "684"
+      }, {
+        "item" : "Underground Fixed Guideway Station",
+        "count" : "597"
+      }, {
+        "item" : "Exclusive Platform Station",
+        "count" : "418"
+      }, {
+        "item" : "Parking Structure",
+        "count" : "301"
+      }, {
+        "item" : "Ferryboat Terminal",
+        "count" : "232"
+      }, {
+        "item" : "Other, Passenger or Parking (describe in Notes)",
+        "count" : "225"
+      }, {
+        "item" : "Vehicle Washing Facility",
+        "count" : "222"
+      }, {
+        "item" : "Vehicle Fueling Facility",
+        "count" : "199"
+      }, {
+        "item" : "Heavy Maintenance & Overhaul (Backshop)",
+        "count" : "91"
+      }, {
+        "item" : "Revenue Collection Facility",
+        "count" : "29"
+      }, {
+        "item" : "Vehicle Blow-Down Facility",
+        "count" : "6"
+      } ],
+      "smallest" : "Administrative Office / Sales Office",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428165,
+    "name" : "Facility Name",
+    "dataTypeName" : "text",
+    "description" : "Unique description provided by the agency for each facility.",
+    "fieldName" : "facility_name",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605064,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "Zweig Building",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Operator Restrooms",
+        "count" : "36"
+      }, {
+        "item" : "Transit Center",
+        "count" : "31"
+      }, {
+        "item" : "Bus Wash",
+        "count" : "22"
+      }, {
+        "item" : "Maintenance Facility",
+        "count" : "20"
+      }, {
+        "item" : "Garage",
+        "count" : "18"
+      }, {
+        "item" : "Bus Barn",
+        "count" : "16"
+      }, {
+        "item" : "Maintenance Building",
+        "count" : "16"
+      }, {
+        "item" : "Admin/Maint/Storage",
+        "count" : "15"
+      }, {
+        "item" : "Administration",
+        "count" : "15"
+      }, {
+        "item" : "Maintenance",
+        "count" : "14"
+      }, {
+        "item" : "Public Terminal",
+        "count" : "13"
+      }, {
+        "item" : "Administrative Office",
+        "count" : "13"
+      }, {
+        "item" : "Downtown Transit Center",
+        "count" : "13"
+      }, {
+        "item" : "Transfer Center",
+        "count" : "11"
+      }, {
+        "item" : "Riverside",
+        "count" : "9"
+      }, {
+        "item" : "Storage",
+        "count" : "9"
+      }, {
+        "item" : "Transfer Station",
+        "count" : "9"
+      }, {
+        "item" : "Administration Building",
+        "count" : "9"
+      }, {
+        "item" : "Admin/Maint",
+        "count" : "8"
+      }, {
+        "item" : "Admin",
+        "count" : "8"
+      } ],
+      "smallest" : "0001-A: Division 1 Transportation Building",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428166,
+    "name" : "Street Address",
+    "dataTypeName" : "text",
+    "description" : "Street address of the facility.",
+    "fieldName" : "street_address",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605068,
+    "cachedContents" : {
+      "non_null" : "12380",
+      "largest" : "Zinfandel Station",
+      "null" : "2409",
+      "top" : [ {
+        "item" : "n/a",
+        "count" : "61"
+      }, {
+        "item" : "1148 Newark-Jersey City Turnpike",
+        "count" : "22"
+      }, {
+        "item" : "3990 Zanker Road",
+        "count" : "22"
+      }, {
+        "item" : "585 Lenzen Avenue",
+        "count" : "21"
+      }, {
+        "item" : "1664 Hyde Park Ave",
+        "count" : "18"
+      }, {
+        "item" : "St. Edward Road",
+        "count" : "16"
+      }, {
+        "item" : "275 Dorchester Ave.",
+        "count" : "16"
+      }, {
+        "item" : "1600 Ludlow St.",
+        "count" : "15"
+      }, {
+        "item" : "210 W 79th St",
+        "count" : "14"
+      }, {
+        "item" : "3369 Santa Anita Ave.",
+        "count" : "14"
+      }, {
+        "item" : "6601 NW 72nd AVENUE",
+        "count" : "14"
+      }, {
+        "item" : "21 Arlington Ave.",
+        "count" : "14"
+      }, {
+        "item" : "1 Hudson Place",
+        "count" : "14"
+      }, {
+        "item" : "4700 Garden City Drive",
+        "count" : "14"
+      }, {
+        "item" : "70R Third Ave",
+        "count" : "14"
+      }, {
+        "item" : "37 Revere Beach Pkwy.",
+        "count" : "13"
+      }, {
+        "item" : "1011 Andersen Dr",
+        "count" : "13"
+      }, {
+        "item" : "South Busway",
+        "count" : "13"
+      }, {
+        "item" : "1 Raymond Plaza West and Market Street",
+        "count" : "12"
+      }, {
+        "item" : "335 Grove St.",
+        "count" : "12"
+      } ],
+      "smallest" : "0051 Service Center Drive",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428167,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "description" : "City where the facility is located.",
+    "fieldName" : "city",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605059,
+    "cachedContents" : {
+      "non_null" : "12412",
+      "largest" : "Zion",
+      "null" : "2377",
+      "top" : [ {
+        "item" : "Chicago",
+        "count" : "387"
+      }, {
+        "item" : "Los Angeles",
+        "count" : "232"
+      }, {
+        "item" : "Portland",
+        "count" : "204"
+      }, {
+        "item" : "Boston",
+        "count" : "178"
+      }, {
+        "item" : "San Jose",
+        "count" : "143"
+      }, {
+        "item" : "Seattle",
+        "count" : "136"
+      }, {
+        "item" : "Houston",
+        "count" : "129"
+      }, {
+        "item" : "Miami",
+        "count" : "129"
+      }, {
+        "item" : "Baltimore",
+        "count" : "118"
+      }, {
+        "item" : "Pittsburgh",
+        "count" : "108"
+      }, {
+        "item" : "Washington",
+        "count" : "98"
+      }, {
+        "item" : "San Francisco",
+        "count" : "96"
+      }, {
+        "item" : "Oakland",
+        "count" : "91"
+      }, {
+        "item" : "Dallas",
+        "count" : "81"
+      }, {
+        "item" : "Atlanta",
+        "count" : "78"
+      }, {
+        "item" : "San Diego",
+        "count" : "78"
+      }, {
+        "item" : "Everett",
+        "count" : "77"
+      }, {
+        "item" : "DENVER",
+        "count" : "73"
+      }, {
+        "item" : "New York",
+        "count" : "71"
+      }, {
+        "item" : "Brooklyn",
+        "count" : "64"
+      } ],
+      "smallest" : "Abbeville",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428168,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "description" : "State where the facility is located.",
+    "fieldName" : "state",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605080,
+    "cachedContents" : {
+      "non_null" : "12397",
+      "largest" : "WY",
+      "null" : "2392",
+      "top" : [ {
+        "item" : "CA",
+        "count" : "2165"
+      }, {
+        "item" : "IL",
+        "count" : "960"
+      }, {
+        "item" : "MA",
+        "count" : "817"
+      }, {
+        "item" : "WA",
+        "count" : "740"
+      }, {
+        "item" : "NY",
+        "count" : "665"
+      }, {
+        "item" : "NJ",
+        "count" : "587"
+      }, {
+        "item" : "TX",
+        "count" : "575"
+      }, {
+        "item" : "MD",
+        "count" : "468"
+      }, {
+        "item" : "FL",
+        "count" : "425"
+      }, {
+        "item" : "OR",
+        "count" : "401"
+      }, {
+        "item" : "CO",
+        "count" : "322"
+      }, {
+        "item" : "UT",
+        "count" : "319"
+      }, {
+        "item" : "OH",
+        "count" : "302"
+      }, {
+        "item" : "VA",
+        "count" : "285"
+      }, {
+        "item" : "PA",
+        "count" : "260"
+      }, {
+        "item" : "MN",
+        "count" : "256"
+      }, {
+        "item" : "CT",
+        "count" : "228"
+      }, {
+        "item" : "NC",
+        "count" : "219"
+      }, {
+        "item" : "GA",
+        "count" : "203"
+      }, {
+        "item" : "PR",
+        "count" : "194"
+      } ],
+      "smallest" : "AK",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428169,
+    "name" : "ZIP Code",
+    "dataTypeName" : "number",
+    "description" : "Zip Code where the facility is located.",
+    "fieldName" : "zip_code",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605058,
+    "cachedContents" : {
+      "non_null" : "12398",
+      "largest" : "99950",
+      "null" : "2391",
+      "top" : [ {
+        "item" : "90012",
+        "count" : "47"
+      }, {
+        "item" : "95110",
+        "count" : "47"
+      }, {
+        "item" : "84119",
+        "count" : "46"
+      }, {
+        "item" : "20785",
+        "count" : "42"
+      }, {
+        "item" : "2127",
+        "count" : "38"
+      }, {
+        "item" : "21230",
+        "count" : "35"
+      }, {
+        "item" : "95134",
+        "count" : "35"
+      }, {
+        "item" : "99501",
+        "count" : "35"
+      }, {
+        "item" : "60612",
+        "count" : "31"
+      }, {
+        "item" : "98134",
+        "count" : "30"
+      }, {
+        "item" : "84101",
+        "count" : "29"
+      }, {
+        "item" : "98204",
+        "count" : "29"
+      }, {
+        "item" : "85281",
+        "count" : "29"
+      }, {
+        "item" : "2128",
+        "count" : "28"
+      }, {
+        "item" : "98168",
+        "count" : "28"
+      }, {
+        "item" : "2140",
+        "count" : "28"
+      }, {
+        "item" : "91731",
+        "count" : "26"
+      }, {
+        "item" : "6519",
+        "count" : "26"
+      }, {
+        "item" : "7102",
+        "count" : "25"
+      }, {
+        "item" : "97209",
+        "count" : "25"
+      } ],
+      "smallest" : "602",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 627428170,
+    "name" : "Latitude",
+    "dataTypeName" : "number",
+    "description" : "Latitude of the physical location of the facility.",
+    "fieldName" : "latitude",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605051,
+    "cachedContents" : {
+      "non_null" : "9872",
+      "largest" : "64.855592",
+      "null" : "4917",
+      "top" : [ {
+        "item" : "37.33978",
+        "count" : "19"
+      }, {
+        "item" : "25.83796",
+        "count" : "13"
+      }, {
+        "item" : "40.3523",
+        "count" : "12"
+      }, {
+        "item" : "32.063659",
+        "count" : "9"
+      }, {
+        "item" : "41.07691",
+        "count" : "8"
+      }, {
+        "item" : "41.22323",
+        "count" : "8"
+      }, {
+        "item" : "40.52",
+        "count" : "8"
+      }, {
+        "item" : "37.6174",
+        "count" : "7"
+      }, {
+        "item" : "33.983217",
+        "count" : "7"
+      }, {
+        "item" : "30.331",
+        "count" : "7"
+      }, {
+        "item" : "36.07612",
+        "count" : "7"
+      }, {
+        "item" : "63.43516",
+        "count" : "7"
+      }, {
+        "item" : "37.94711",
+        "count" : "7"
+      }, {
+        "item" : "41.88814",
+        "count" : "7"
+      }, {
+        "item" : "41.89382",
+        "count" : "7"
+      }, {
+        "item" : "41.04661",
+        "count" : "6"
+      }, {
+        "item" : "41.02128",
+        "count" : "6"
+      }, {
+        "item" : "41.09673",
+        "count" : "6"
+      }, {
+        "item" : "39.79156",
+        "count" : "6"
+      }, {
+        "item" : "34.1087485",
+        "count" : "6"
+      } ],
+      "smallest" : "13.5019",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428171,
+    "name" : "Longitude",
+    "dataTypeName" : "number",
+    "description" : "Longitude of the physical location of the facility.",
+    "fieldName" : "longitude",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605071,
+    "cachedContents" : {
+      "non_null" : "9872",
+      "largest" : "145.7426",
+      "null" : "4917",
+      "top" : [ {
+        "item" : "-121.9101",
+        "count" : "19"
+      }, {
+        "item" : "-80.32043",
+        "count" : "13"
+      }, {
+        "item" : "-73.5829",
+        "count" : "12"
+      }, {
+        "item" : "-81.082214",
+        "count" : "9"
+      }, {
+        "item" : "-73.47297",
+        "count" : "8"
+      }, {
+        "item" : "-73.05765",
+        "count" : "8"
+      }, {
+        "item" : "-73.5454",
+        "count" : "8"
+      }, {
+        "item" : "-117.351248",
+        "count" : "7"
+      }, {
+        "item" : "-148.54487",
+        "count" : "7"
+      }, {
+        "item" : "-119.0447",
+        "count" : "7"
+      }, {
+        "item" : "-122.0467",
+        "count" : "7"
+      }, {
+        "item" : "-122.3583",
+        "count" : "7"
+      }, {
+        "item" : "-87.69659",
+        "count" : "7"
+      }, {
+        "item" : "-87.73367",
+        "count" : "7"
+      }, {
+        "item" : "-117.325595",
+        "count" : "6"
+      }, {
+        "item" : "-122.2656",
+        "count" : "6"
+      }, {
+        "item" : "-73.62462",
+        "count" : "6"
+      }, {
+        "item" : "-149.5248",
+        "count" : "6"
+      }, {
+        "item" : "-149.53262",
+        "count" : "6"
+      }, {
+        "item" : "-107.3562735",
+        "count" : "6"
+      } ],
+      "smallest" : "-160.793629",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428172,
+    "name" : "Non-Agency Mode Served",
+    "dataTypeName" : "text",
+    "description" : "Modes of public transit that the reporting transit agency does not operate.",
+    "fieldName" : "non_agency_mode_served",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605076,
+    "cachedContents" : {
+      "non_null" : "33",
+      "largest" : "PB",
+      "null" : "14756",
+      "top" : [ {
+        "item" : "CR",
+        "count" : "14"
+      }, {
+        "item" : "CB",
+        "count" : "9"
+      }, {
+        "item" : "MB",
+        "count" : "7"
+      }, {
+        "item" : "HR",
+        "count" : "1"
+      }, {
+        "item" : "OR",
+        "count" : "1"
+      }, {
+        "item" : "PB",
+        "count" : "1"
+      } ],
+      "smallest" : "CB",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428173,
+    "name" : "Private Modes Served",
+    "dataTypeName" : "text",
+    "description" : "Non-public transit modes that serve the facility",
+    "fieldName" : "private_modes_served",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605056,
+    "cachedContents" : {
+      "non_null" : "405",
+      "largest" : "Shared With Non-Public Mode: Private Water Transit",
+      "null" : "14384",
+      "top" : [ {
+        "item" : "Shared With Non-Public Mode: Airport, Private Bus Transit",
+        "count" : "198"
+      }, {
+        "item" : "Shared With Non-Public Mode: Private Rail Transit",
+        "count" : "153"
+      }, {
+        "item" : "Shared With Non-Public Mode: Private Water Transit",
+        "count" : "54"
+      } ],
+      "smallest" : "Shared With Non-Public Mode: Airport, Private Bus Transit",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428174,
+    "name" : "Administrative/Maintenance Facility Flag",
+    "dataTypeName" : "number",
+    "description" : "Flag denotes whether a facility serves administrative/maintenance purposes.",
+    "fieldName" : "administrative_maintenance",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605079,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "10205"
+      }, {
+        "item" : "1",
+        "count" : "4584"
+      } ],
+      "smallest" : "0",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428175,
+    "name" : "Passenger/Parking Facility Flag",
+    "dataTypeName" : "number",
+    "description" : "Flag denotes whether a facility serves passenger/parking purposes.",
+    "fieldName" : "passenger_parking_facility",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605049,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "10205"
+      }, {
+        "item" : "0",
+        "count" : "4584"
+      } ],
+      "smallest" : "0",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428176,
+    "name" : "Square Feet",
+    "dataTypeName" : "number",
+    "description" : "The square footage of the facility.",
+    "fieldName" : "square_feet",
+    "position" : 24,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605055,
+    "cachedContents" : {
+      "non_null" : "11514",
+      "largest" : "2787840",
+      "null" : "3275",
+      "top" : [ {
+        "item" : "100",
+        "count" : "125"
+      }, {
+        "item" : "10000",
+        "count" : "121"
+      }, {
+        "item" : "4000",
+        "count" : "100"
+      }, {
+        "item" : "400",
+        "count" : "95"
+      }, {
+        "item" : "1000",
+        "count" : "88"
+      }, {
+        "item" : "960",
+        "count" : "88"
+      }, {
+        "item" : "1200",
+        "count" : "87"
+      }, {
+        "item" : "5000",
+        "count" : "78"
+      }, {
+        "item" : "6000",
+        "count" : "69"
+      }, {
+        "item" : "3000",
+        "count" : "69"
+      }, {
+        "item" : "15000",
+        "count" : "64"
+      }, {
+        "item" : "2000",
+        "count" : "64"
+      }, {
+        "item" : "1500",
+        "count" : "63"
+      }, {
+        "item" : "600",
+        "count" : "63"
+      }, {
+        "item" : "2801",
+        "count" : "63"
+      }, {
+        "item" : "500",
+        "count" : "63"
+      }, {
+        "item" : "8000",
+        "count" : "61"
+      }, {
+        "item" : "20000",
+        "count" : "55"
+      }, {
+        "item" : "25000",
+        "count" : "54"
+      }, {
+        "item" : "12000",
+        "count" : "52"
+      } ],
+      "smallest" : "1",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428177,
+    "name" : "Number of Parking Spaces",
+    "dataTypeName" : "number",
+    "description" : "The number of parking spaces at the facility.",
+    "fieldName" : "number_of_parking_spaces",
+    "position" : 25,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605075,
+    "cachedContents" : {
+      "non_null" : "3275",
+      "largest" : "4069",
+      "null" : "11514",
+      "top" : [ {
+        "item" : "100",
+        "count" : "52"
+      }, {
+        "item" : "20",
+        "count" : "47"
+      }, {
+        "item" : "30",
+        "count" : "40"
+      }, {
+        "item" : "25",
+        "count" : "39"
+      }, {
+        "item" : "50",
+        "count" : "36"
+      }, {
+        "item" : "75",
+        "count" : "26"
+      }, {
+        "item" : "35",
+        "count" : "26"
+      }, {
+        "item" : "10",
+        "count" : "26"
+      }, {
+        "item" : "12",
+        "count" : "24"
+      }, {
+        "item" : "40",
+        "count" : "24"
+      }, {
+        "item" : "23",
+        "count" : "23"
+      }, {
+        "item" : "29",
+        "count" : "23"
+      }, {
+        "item" : "15",
+        "count" : "22"
+      }, {
+        "item" : "13",
+        "count" : "21"
+      }, {
+        "item" : "150",
+        "count" : "21"
+      }, {
+        "item" : "200",
+        "count" : "20"
+      }, {
+        "item" : "22",
+        "count" : "20"
+      }, {
+        "item" : "28",
+        "count" : "19"
+      }, {
+        "item" : "17",
+        "count" : "19"
+      }, {
+        "item" : "16",
+        "count" : "19"
+      } ],
+      "smallest" : "0",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428178,
+    "name" : "Section of a Larger Facility",
+    "dataTypeName" : "number",
+    "description" : "A section of a facility that varies in age from the rest of the main facility due to significant rebuilding, addition, or retrofitting. Agencies are encouraged to report sections of the facility in multiple entries to more accurately represent its age and function in the inventory. Facilities that are adjacent to one another must be reported separately.",
+    "fieldName" : "section_of_a_larger_facility",
+    "position" : 26,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605073,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "12686"
+      }, {
+        "item" : "1",
+        "count" : "2103"
+      } ],
+      "smallest" : "0",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428179,
+    "name" : "Year Built or Reconstructed as New",
+    "dataTypeName" : "text",
+    "description" : "The year in which facility was built or the year the transit agency reinvested in the facility to enhance its reliability or extend its useful life.",
+    "fieldName" : "year_built_or_reconstructed",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605074,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "2024",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2003",
+        "count" : "543"
+      }, {
+        "item" : "2005",
+        "count" : "462"
+      }, {
+        "item" : "2000",
+        "count" : "447"
+      }, {
+        "item" : "2004",
+        "count" : "433"
+      }, {
+        "item" : "2007",
+        "count" : "410"
+      }, {
+        "item" : "2009",
+        "count" : "403"
+      }, {
+        "item" : "2010",
+        "count" : "391"
+      }, {
+        "item" : "2001",
+        "count" : "389"
+      }, {
+        "item" : "2012",
+        "count" : "382"
+      }, {
+        "item" : "2002",
+        "count" : "347"
+      }, {
+        "item" : "2008",
+        "count" : "345"
+      }, {
+        "item" : "2013",
+        "count" : "344"
+      }, {
+        "item" : "2006",
+        "count" : "333"
+      }, {
+        "item" : "2016",
+        "count" : "317"
+      }, {
+        "item" : "2018",
+        "count" : "316"
+      }, {
+        "item" : "1995",
+        "count" : "315"
+      }, {
+        "item" : "1992",
+        "count" : "313"
+      }, {
+        "item" : "1998",
+        "count" : "310"
+      }, {
+        "item" : "2015",
+        "count" : "301"
+      }, {
+        "item" : "1997",
+        "count" : "298"
+      } ],
+      "smallest" : "1900",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428180,
+    "name" : "Percent Agency Capital Responsibility",
+    "dataTypeName" : "number",
+    "description" : "The percentage of capital responsibility the agency is responsible for. Transit agencies have direct capital responsibility for assets that they own, jointly own with another entity, or for assets that they are responsible for replacing, overhauling, refurbishing, or conducting major repairs on that asset, or the cost of those activities are itemized as a capital line item in the agency’s budget. ",
+    "fieldName" : "percent_agency_capital",
+    "position" : 28,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161605054,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "largest" : "100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "100",
+        "count" : "12464"
+      }, {
+        "item" : "0",
+        "count" : "2208"
+      }, {
+        "item" : "50",
+        "count" : "66"
+      }, {
+        "item" : "20",
+        "count" : "12"
+      }, {
+        "item" : "25",
+        "count" : "7"
+      }, {
+        "item" : "10",
+        "count" : "4"
+      }, {
+        "item" : "30",
+        "count" : "3"
+      }, {
+        "item" : "1",
+        "count" : "3"
+      }, {
+        "item" : "40",
+        "count" : "2"
+      }, {
+        "item" : "60",
+        "count" : "1"
+      }, {
+        "item" : "33",
+        "count" : "1"
+      }, {
+        "item" : "36.3",
+        "count" : "1"
+      }, {
+        "item" : "54.8",
+        "count" : "1"
+      }, {
+        "item" : "38",
+        "count" : "1"
+      }, {
+        "item" : "47",
+        "count" : "1"
+      }, {
+        "item" : "1.3",
+        "count" : "1"
+      }, {
+        "item" : "51",
+        "count" : "1"
+      }, {
+        "item" : "80",
+        "count" : "1"
+      }, {
+        "item" : "15",
+        "count" : "1"
+      }, {
+        "item" : "36",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428181,
+    "name" : "Cross Agency Facility Flag",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "cross_agency_facility_flag",
+    "position" : 29,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 161605077,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "null" : "0",
+      "top" : [ {
+        "item" : false,
+        "count" : "14789"
+      } ],
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428182,
+    "name" : "Condition Assessment Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date the condition assessment was completed. If not recorded, can be estimated.",
+    "fieldName" : "condition_assessment_date",
+    "position" : 30,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 161605052,
+    "cachedContents" : {
+      "non_null" : "12495",
+      "largest" : "9444-10-30T00:00:00.000",
+      "null" : "2294",
+      "top" : [ {
+        "item" : "2022-12-31T00:00:00.000",
+        "count" : "787"
+      }, {
+        "item" : "2024-06-30T00:00:00.000",
+        "count" : "501"
+      }, {
+        "item" : "2022-06-30T00:00:00.000",
+        "count" : "467"
+      }, {
+        "item" : "2023-06-29T00:00:00.000",
+        "count" : "441"
+      }, {
+        "item" : "2024-12-31T00:00:00.000",
+        "count" : "265"
+      }, {
+        "item" : "2023-12-31T00:00:00.000",
+        "count" : "258"
+      }, {
+        "item" : "2023-06-30T00:00:00.000",
+        "count" : "199"
+      }, {
+        "item" : "2024-06-01T00:00:00.000",
+        "count" : "160"
+      }, {
+        "item" : "2022-09-30T00:00:00.000",
+        "count" : "149"
+      }, {
+        "item" : "2021-04-06T00:00:00.000",
+        "count" : "130"
+      }, {
+        "item" : "2021-06-30T00:00:00.000",
+        "count" : "121"
+      }, {
+        "item" : "2022-02-13T00:00:00.000",
+        "count" : "119"
+      }, {
+        "item" : "2023-09-12T00:00:00.000",
+        "count" : "117"
+      }, {
+        "item" : "2021-12-31T00:00:00.000",
+        "count" : "112"
+      }, {
+        "item" : "2023-06-01T00:00:00.000",
+        "count" : "104"
+      }, {
+        "item" : "2022-03-23T00:00:00.000",
+        "count" : "88"
+      }, {
+        "item" : "2022-04-01T00:00:00.000",
+        "count" : "78"
+      }, {
+        "item" : "2024-03-18T00:00:00.000",
+        "count" : "77"
+      }, {
+        "item" : "2024-06-28T00:00:00.000",
+        "count" : "73"
+      }, {
+        "item" : "2022-12-15T00:00:00.000",
+        "count" : "70"
+      } ],
+      "smallest" : "2018-07-13T00:00:00.000",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "view" : "date_ymonthd"
+    }
+  }, {
+    "id" : 627428183,
+    "name" : "Condition Assessment",
+    "dataTypeName" : "text",
+    "description" : "Transit agencies are required to report a condition assessment for all facilities for which they have capital replacement responsibility. The condition assessment is based on FTA’s Transit Economic Requirements Model or TERM scale. Blank: Agency is not reporting a condition assessment for this asset yet (applies until Report Year 2022). N/A: Agency is not required to report a condition assessment because the agency has no capital replacement responsibility. ",
+    "fieldName" : "condition_assessment",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605135,
+    "cachedContents" : {
+      "non_null" : "12581",
+      "largest" : "NA",
+      "null" : "2208",
+      "top" : [ {
+        "item" : "4",
+        "count" : "5254"
+      }, {
+        "item" : "3",
+        "count" : "4976"
+      }, {
+        "item" : "5",
+        "count" : "1311"
+      }, {
+        "item" : "2",
+        "count" : "824"
+      }, {
+        "item" : "1",
+        "count" : "130"
+      }, {
+        "item" : "NA",
+        "count" : "86"
+      } ],
+      "smallest" : "1",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 627428184,
+    "name" : "Separate Asset Flag",
+    "dataTypeName" : "checkbox",
+    "description" : "",
+    "fieldName" : "separate_asset_flag",
+    "position" : 32,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 161605065,
+    "cachedContents" : {
+      "non_null" : "14789",
+      "null" : "0",
+      "top" : [ {
+        "item" : false,
+        "count" : "14755"
+      }, {
+        "item" : true,
+        "count" : "34"
+      } ],
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428185,
+    "name" : "Notes",
+    "dataTypeName" : "text",
+    "description" : "Additional information about the facility or description if \"Other\" or a combined facility type is selected.",
+    "fieldName" : "notes",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161605053,
+    "cachedContents" : {
+      "non_null" : "7399",
+      "largest" : "Zero emission bus vehicle receipt, post-build delivery, validation, and commissioning",
+      "null" : "7390",
+      "top" : [ {
+        "item" : "Capital Responsibility subject to change when agreements are revised",
+        "count" : "812"
+      }, {
+        "item" : "Station",
+        "count" : "493"
+      }, {
+        "item" : "Parking",
+        "count" : "242"
+      }, {
+        "item" : "Stations",
+        "count" : "121"
+      }, {
+        "item" : "Capital responsibility belongs to Metra.",
+        "count" : "88"
+      }, {
+        "item" : "CT",
+        "count" : "72"
+      }, {
+        "item" : "Section of Maintenance Facility",
+        "count" : "50"
+      }, {
+        "item" : "This is a Pump Room.",
+        "count" : "46"
+      }, {
+        "item" : "Restroom for operator.",
+        "count" : "35"
+      }, {
+        "item" : "Parking Town of Hempstead owned",
+        "count" : "30"
+      }, {
+        "item" : "UNDER ASSESSMENT BY ENGINEERING FIRM, TO BE COMPLETED BY MARCH 2025.",
+        "count" : "30"
+      }, {
+        "item" : "Capital responsibility belongs to CTA.",
+        "count" : "29"
+      }, {
+        "item" : "Surface Parking Lot",
+        "count" : "29"
+      }, {
+        "item" : "Parking Town of Oyster Bay owned",
+        "count" : "28"
+      }, {
+        "item" : "Facilties",
+        "count" : "27"
+      }, {
+        "item" : "Leased",
+        "count" : "26"
+      }, {
+        "item" : "Parking Village of Rockville Centre owned",
+        "count" : "23"
+      }, {
+        "item" : "Bus Depot",
+        "count" : "20"
+      }, {
+        "item" : "Metrolink Station",
+        "count" : "20"
+      }, {
+        "item" : "Customers use this facility to travel on ferry vessels",
+        "count" : "19"
+      } ],
+      "smallest" : "0% capital responsibility.",
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428187,
+    "name" : "lat_long_geo_reference",
+    "dataTypeName" : "point",
+    "description" : "",
+    "fieldName" : "lat_long_geo_reference",
+    "position" : 34,
+    "renderTypeName" : "point",
+    "tableColumnId" : 165694146,
+    "cachedContents" : {
+      "non_null" : "14328",
+      "null" : "461",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -74.09096, 40.74427 ],
+          "type" : "Point"
+        },
+        "count" : "22"
+      }, {
+        "item" : {
+          "coordinates" : [ -121.9101, 37.33978 ],
+          "type" : "Point"
+        },
+        "count" : "19"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.63002, 41.75212 ],
+          "type" : "Point"
+        },
+        "count" : "14"
+      }, {
+        "item" : {
+          "coordinates" : [ -80.32043, 25.83796 ],
+          "type" : "Point"
+        },
+        "count" : "13"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.87168, 38.94771 ],
+          "type" : "Point"
+        },
+        "count" : "13"
+      }, {
+        "item" : {
+          "coordinates" : [ -122.50357, 37.95556 ],
+          "type" : "Point"
+        },
+        "count" : "13"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.1637, 40.73487 ],
+          "type" : "Point"
+        },
+        "count" : "12"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.5829, 40.3523 ],
+          "type" : "Point"
+        },
+        "count" : "12"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.72199, 42.02451 ],
+          "type" : "Point"
+        },
+        "count" : "10"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.165, 39.11756 ],
+          "type" : "Point"
+        },
+        "count" : "10"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.76443, 41.98441 ],
+          "type" : "Point"
+        },
+        "count" : "9"
+      }, {
+        "item" : {
+          "coordinates" : [ -81.082214, 32.063659 ],
+          "type" : "Point"
+        },
+        "count" : "9"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.75332, 35.87144 ],
+          "type" : "Point"
+        },
+        "count" : "9"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.87865, 38.9389 ],
+          "type" : "Point"
+        },
+        "count" : "9"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.77629, 40.70657 ],
+          "type" : "Point"
+        },
+        "count" : "9"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.05765, 41.22323 ],
+          "type" : "Point"
+        },
+        "count" : "8"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.47297, 41.07691 ],
+          "type" : "Point"
+        },
+        "count" : "8"
+      }, {
+        "item" : {
+          "coordinates" : [ -121.27903, 37.95678 ],
+          "type" : "Point"
+        },
+        "count" : "8"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.5454, 40.52 ],
+          "type" : "Point"
+        },
+        "count" : "8"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.08675, 38.80314 ],
+          "type" : "Point"
+        },
+        "count" : "7"
+      } ],
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  }, {
+    "id" : 627428186,
+    "name" : "street_address_geo_reference",
+    "dataTypeName" : "point",
+    "description" : "",
+    "fieldName" : "street_address_geo_reference",
+    "position" : 35,
+    "renderTypeName" : "point",
+    "tableColumnId" : 165694145,
+    "cachedContents" : {
+      "non_null" : "11158",
+      "null" : "3631",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -74.09096, 40.74427 ],
+          "type" : "Point"
+        },
+        "count" : "22"
+      }, {
+        "item" : {
+          "coordinates" : [ -121.93563, 37.41915 ],
+          "type" : "Point"
+        },
+        "count" : "22"
+      }, {
+        "item" : {
+          "coordinates" : [ -121.91007, 37.33883 ],
+          "type" : "Point"
+        },
+        "count" : "21"
+      }, {
+        "item" : {
+          "coordinates" : [ -71.13055, 42.24211 ],
+          "type" : "Point"
+        },
+        "count" : "18"
+      }, {
+        "item" : {
+          "coordinates" : [ -71.0587, 42.34001 ],
+          "type" : "Point"
+        },
+        "count" : "16"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.60025, 39.27095 ],
+          "type" : "Point"
+        },
+        "count" : "15"
+      }, {
+        "item" : {
+          "coordinates" : [ -87.63002, 41.75212 ],
+          "type" : "Point"
+        },
+        "count" : "14"
+      }, {
+        "item" : {
+          "coordinates" : [ -80.31386, 25.83352 ],
+          "type" : "Point"
+        },
+        "count" : "14"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.02896, 40.73583 ],
+          "type" : "Point"
+        },
+        "count" : "14"
+      }, {
+        "item" : {
+          "coordinates" : [ -71.07382, 42.38665 ],
+          "type" : "Point"
+        },
+        "count" : "14"
+      }, {
+        "item" : {
+          "coordinates" : [ -76.87168, 38.94771 ],
+          "type" : "Point"
+        },
+        "count" : "14"
+      }, {
+        "item" : {
+          "coordinates" : [ -71.07821, 42.37742 ],
+          "type" : "Point"
+        },
+        "count" : "14"
+      }, {
+        "item" : {
+          "coordinates" : [ -118.04219, 34.07038 ],
+          "type" : "Point"
+        },
+        "count" : "14"
+      }, {
+        "item" : {
+          "coordinates" : [ -122.50357, 37.95556 ],
+          "type" : "Point"
+        },
+        "count" : "13"
+      }, {
+        "item" : {
+          "coordinates" : [ -71.0774, 42.40176 ],
+          "type" : "Point"
+        },
+        "count" : "13"
+      }, {
+        "item" : {
+          "coordinates" : [ -71.25338, 42.3363 ],
+          "type" : "Point"
+        },
+        "count" : "13"
+      }, {
+        "item" : {
+          "coordinates" : [ -111.72902, 40.277 ],
+          "type" : "Point"
+        },
+        "count" : "12"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.97505, 40.58863 ],
+          "type" : "Point"
+        },
+        "count" : "12"
+      }, {
+        "item" : {
+          "coordinates" : [ -71.11007, 42.30331 ],
+          "type" : "Point"
+        },
+        "count" : "12"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.1637, 40.73487 ],
+          "type" : "Point"
+        },
+        "count" : "12"
+      } ],
+      "count" : "14789",
+      "cardinality" : "14789"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain U.S. Government",
+    "termsLink" : "https://www.usa.gov/government-works"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Common Core" : {
+        "Contact Email" : "NTDHelp@dot.gov",
+        "Update Frequency\t" : "R/P1Y",
+        "Contact Name" : "NTD Program Support",
+        "License" : "http://www.usa.gov/publicdomain/label/1.0/",
+        "Program Code" : "021:000",
+        "Publisher" : "Federal Transit Administration",
+        "Bureau Code" : "021:36",
+        "Public Access Level" : "public"
+      },
+      "Common Core 3" : {
+        "Contact Email" : "NTDHelp@dot.gov",
+        "Rights" : "public",
+        "Contact Name" : "NTD Program Support",
+        "Program Code" : "021:000",
+        "Publisher" : "Federal Transit Administration",
+        "Bureau Code" : "021:36"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "cvni-9g72",
+    "createdAt" : 1709228343,
+    "displayName" : "FTA-NTD Data Team",
+    "screenName" : "FTA-NTD Data Team",
+    "type" : "team",
+    "members" : [ {
+      "id" : "pte6-s9dk",
+      "createdAt" : 1716577537,
+      "displayName" : "a.phillips.ctr",
+      "screenName" : "a.phillips.ctr",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wjqh-6sh7",
+      "createdAt" : 1683740401,
+      "displayName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "screenName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "bnfr-p7th",
+      "createdAt" : 1717160775,
+      "displayName" : "Balakrishna Kolasani",
+      "screenName" : "Balakrishna Kolasani",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ib8z-c8q7",
+      "createdAt" : 1771593611,
+      "displayName" : "Bailey Krouse",
+      "screenName" : "Bailey Krouse",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ffmf-p2ua",
+      "createdAt" : 1589982645,
+      "displayName" : "Carl Eason",
+      "screenName" : "Carl Eason",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rgry-k9x7",
+      "createdAt" : 1680197265,
+      "displayName" : "Champlin, Chelsea (FTA)",
+      "screenName" : "Champlin, Chelsea (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "6qyz-3fwg",
+      "createdAt" : 1595956497,
+      "displayName" : "Florence Iglesias",
+      "screenName" : "Florence Iglesias",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "sgq7-emmi",
+      "createdAt" : 1769454350,
+      "displayName" : "Geoffrey Fouad",
+      "screenName" : "Geoffrey Fouad",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dgh7-evqj",
+      "createdAt" : 1776429496,
+      "displayName" : "Hailey Sparks",
+      "screenName" : "Hailey Sparks",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "84x7-3b3t",
+      "createdAt" : 1694606629,
+      "displayName" : "Chekired, Hayet CTR (FTA)",
+      "screenName" : "Chekired, Hayet CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "qhh4-z94p",
+      "createdAt" : 1713898982,
+      "displayName" : "Janice Holcombe",
+      "screenName" : "Janice Holcombe",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wgmx-gj5u",
+      "createdAt" : 1566248956,
+      "displayName" : "Joseph Eldredge",
+      "screenName" : "Joseph Eldredge",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rx4j-3g9k",
+      "createdAt" : 1686768218,
+      "displayName" : "Joe Gallagher",
+      "screenName" : "Joe Gallagher",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "yhkk-phq8",
+      "createdAt" : 1712164051,
+      "displayName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "screenName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dj7g-6u44",
+      "createdAt" : 1781206209,
+      "displayName" : "Praneeth Chandra Movva",
+      "screenName" : "Praneeth Chandra Movva",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "mn7p-43dn",
+      "createdAt" : 1562336333,
+      "displayName" : "Schrecongost, Todd CTR (FTA)",
+      "screenName" : "Schrecongost, Todd CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "gbdg-6v2w",
+      "createdAt" : 1743023675,
+      "displayName" : "Thomas Montenegro",
+      "screenName" : "Thomas Montenegro",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    } ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "cvni-9g72",
+    "createdAt" : 1709228343,
+    "displayName" : "FTA-NTD Data Team",
+    "screenName" : "FTA-NTD Data Team",
+    "type" : "team",
+    "members" : [ {
+      "id" : "pte6-s9dk",
+      "createdAt" : 1716577537,
+      "displayName" : "a.phillips.ctr",
+      "screenName" : "a.phillips.ctr",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wjqh-6sh7",
+      "createdAt" : 1683740401,
+      "displayName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "screenName" : "Walton-Hawthorne, Amanda CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "bnfr-p7th",
+      "createdAt" : 1717160775,
+      "displayName" : "Balakrishna Kolasani",
+      "screenName" : "Balakrishna Kolasani",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ib8z-c8q7",
+      "createdAt" : 1771593611,
+      "displayName" : "Bailey Krouse",
+      "screenName" : "Bailey Krouse",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "ffmf-p2ua",
+      "createdAt" : 1589982645,
+      "displayName" : "Carl Eason",
+      "screenName" : "Carl Eason",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rgry-k9x7",
+      "createdAt" : 1680197265,
+      "displayName" : "Champlin, Chelsea (FTA)",
+      "screenName" : "Champlin, Chelsea (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "6qyz-3fwg",
+      "createdAt" : 1595956497,
+      "displayName" : "Florence Iglesias",
+      "screenName" : "Florence Iglesias",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "sgq7-emmi",
+      "createdAt" : 1769454350,
+      "displayName" : "Geoffrey Fouad",
+      "screenName" : "Geoffrey Fouad",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dgh7-evqj",
+      "createdAt" : 1776429496,
+      "displayName" : "Hailey Sparks",
+      "screenName" : "Hailey Sparks",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "84x7-3b3t",
+      "createdAt" : 1694606629,
+      "displayName" : "Chekired, Hayet CTR (FTA)",
+      "screenName" : "Chekired, Hayet CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "qhh4-z94p",
+      "createdAt" : 1713898982,
+      "displayName" : "Janice Holcombe",
+      "screenName" : "Janice Holcombe",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "wgmx-gj5u",
+      "createdAt" : 1566248956,
+      "displayName" : "Joseph Eldredge",
+      "screenName" : "Joseph Eldredge",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "rx4j-3g9k",
+      "createdAt" : 1686768218,
+      "displayName" : "Joe Gallagher",
+      "screenName" : "Joe Gallagher",
+      "teamId" : 1582542,
+      "teamRole" : "owner",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "yhkk-phq8",
+      "createdAt" : 1712164051,
+      "displayName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "screenName" : "Abdul Karim, Mohammed CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "dj7g-6u44",
+      "createdAt" : 1781206209,
+      "displayName" : "Praneeth Chandra Movva",
+      "screenName" : "Praneeth Chandra Movva",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "mn7p-43dn",
+      "createdAt" : 1562336333,
+      "displayName" : "Schrecongost, Todd CTR (FTA)",
+      "screenName" : "Schrecongost, Todd CTR (FTA)",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    }, {
+      "id" : "gbdg-6v2w",
+      "createdAt" : 1743023675,
+      "displayName" : "Thomas Montenegro",
+      "screenName" : "Thomas Montenegro",
+      "teamId" : 1582542,
+      "teamRole" : "member",
+      "type" : "interactive",
+      "flags" : [ "siteMember" ]
+    } ]
+  },
+  "tags" : [ "public transit", "transit facilities", "transit stations", "maintenance facilities", "passenger facilities", "transit administrative facilities" ],
+  "flags" : [ "default", "federated", "internalToPublicFederatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

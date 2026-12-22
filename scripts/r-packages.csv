@@ -1,0 +1,38 @@
+package,version,license,class,role,used_in
+data.table,1.18.6.1,MPL-2.0 | file LICENSE,Weak copyleft,tests and models,adu_uptake_benchmarks; adu_uptake_ca; replication; scripts; septic
+DBI,1.4.0,LGPL (>= 2.1),Weak copyleft,models only,tod_il
+digest,0.6.39,GPL (>= 2),Strong copyleft,models only,tod_il
+dplyr,1.2.1,MIT + file LICENSE,Permissive,tests and models,adu_uptake_benchmarks; adu_uptake_ca; adu_uptake_il; chicago-adus; completion_timing; market_environment; outcomes_il; parking_demand; supply_elasticity; tod_il; transit_frequency_il
+fixest,0.14.2,GPL-3,Strong copyleft,models only,replication; tod_il
+ggplot2,4.0.5,MIT + file LICENSE,Permissive,models only,adu_uptake_benchmarks; chicago-adus; missing_middle; scripts; tod_il
+glue,1.8.1,MIT + file LICENSE,Permissive,models only,chicago-adus; parking_demand
+haven,2.6.0,MIT + file LICENSE,Permissive,models only,supply_elasticity
+htmlwidgets,1.6.4,MIT + file LICENSE,Permissive,models only,tod_il
+httr2,1.3.0,MIT + file LICENSE,Permissive,models only,adu_uptake_ca; fees_il; new_construction_values_il
+janitor,2.2.1,MIT + file LICENSE,Permissive,models only,chicago-adus
+jsonlite,2.0.0,MIT + file LICENSE,Permissive,tests and models,adu_uptake_benchmarks; adu_uptake_ca; adu_uptake_il; app; completion_timing; fees_il; market_environment; outcomes_il; parking_demand; parking_il; tod_il
+knitr,1.52,GPL,Strong copyleft,models only,adu_uptake_ca
+leaflet,2.2.3,MIT + file LICENSE,Permissive,models only,tod_il
+lmtest,0.9-40,GPL-2 | GPL-3,Strong copyleft,models only,adu_uptake_benchmarks; adu_uptake_ca; septic
+lubridate,1.9.5,MIT + file LICENSE,Permissive,tests and models,adu_uptake_benchmarks; adu_uptake_il; chicago-adus; scripts
+MASS,7.3-66,GPL-2 | GPL-3,Strong copyleft,models only,tod_il
+mgcv,1.9-5,GPL (>= 2),Strong copyleft,models only,adu_uptake_benchmarks
+patchwork,1.3.2,MIT + file LICENSE,Permissive,models only,chicago-adus
+pdftools,3.9.1,MIT + file LICENSE,Permissive,models only,fees_il
+purrr,1.2.2,MIT + file LICENSE,Permissive,tests and models,adu_uptake_ca; chicago-adus; completion_timing; market_environment; new_construction_values_il; outcomes_il; supply_elasticity; tod_il; transit_frequency_il
+readr,2.2.0,MIT + file LICENSE,Permissive,tests and models,adu_uptake_ca; chicago-adus; completion_timing; new_construction_values_il; outcomes_il; parking_demand; supply_elasticity; tod_il; transit_frequency_il
+readxl,1.6.0,MIT + file LICENSE,Permissive,tests and models,completion_timing; fees_il
+RSQLite,3.54.1,LGPL (>= 2.1),Weak copyleft,models only,tod_il
+sandwich,3.1-3,GPL-2 | GPL-3,Strong copyleft,models only,adu_uptake_benchmarks; adu_uptake_ca; septic
+scales,1.4.0,MIT + file LICENSE,Permissive,models only,chicago-adus; fee_proforma; fees_il; market_environment; new_construction_values_il; parking_demand; scripts; supply_elasticity; tod_il
+sf,1.1-4,GPL-2 | MIT + file LICENSE,Permissive,tests and models,adu_uptake_benchmarks; adu_uptake_ca; chicago-adus; fees_il; new_construction_values_il; parking_demand; parking_il; replication; septic; tod_il; transit_frequency_il
+stringr,1.6.0,MIT + file LICENSE,Permissive,models only,adu_uptake_ca; chicago-adus; new_construction_values_il; outcomes_il; replication; tod_il; transit_frequency_il
+terra,1.9-60,GPL (>= 3),Strong copyleft,models only,fees_il
+testthat,3.3.2,MIT + file LICENSE,Permissive,tests and models,adu_uptake_benchmarks; fee_proforma; fees_il; market_environment; new_construction_values_il; outcomes_il; parking_demand; parking_il; scripts; tod_il
+tibble,3.3.1,MIT + file LICENSE,Permissive,tests and models,fee_proforma; market_environment; outcomes_il; parking_demand
+tidyr,1.3.2,MIT + file LICENSE,Permissive,tests and models,adu_uptake_ca; chicago-adus; completion_timing; outcomes_il; tod_il; transit_frequency_il
+tidyselect,1.2.1,MIT + file LICENSE,Permissive,models only,chicago-adus
+tidyverse,2.0.0,MIT + file LICENSE,Permissive,tests and models,adu_uptake_benchmarks; adu_uptake_ca; app; completion_timing; fee_proforma; fees_il; market_environment; new_construction_values_il; parking_demand; parking_il; septic; supply_elasticity; tod_il
+tigris,2.3.0,MIT + file LICENSE,Permissive,models only,adu_uptake_benchmarks
+units,1.1-0,GPL-2,Strong copyleft,models only,parking_demand
+yaml,2.3.12,BSD_3_clause + file LICENSE,Permissive,tests and models,fee_proforma; fees_il; market_environment; new_construction_values_il; parking_il; supply_elasticity; tod_il

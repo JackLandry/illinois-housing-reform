@@ -1,0 +1,23 @@
+# Indiana. Every key below is a STATE-INPUT; this file is the single place a state is configured.
+state_name: Indiana
+state_abbr: in
+state_fips: "18"
+bps_years: [2021, 2022, 2023, 2024, 2025]     # Building Permits Survey years averaged for the baseline
+window_start: 2027                             # illustrative first year of the five-year outcome window
+acs1_years: [2022, 2023, 2024, 2025]  # ACS one-year B25001, scripts/download_data.py acs_b25001
+adu:
+  # CHECK-LOCAL: permits per year that Indiana already issues for ADUs under current law, in places where
+  # they are already legal. Unknown, so no deduction is taken (this overstates the *additional* permits).
+  # State law needs no deduction: enrolled HEA 1001 (2026) defines ADUs but no by-right rule was found in it.
+  existing_law_deduction_per_year: 0
+  law_note: >-
+    Enrolled HEA 1001 (2026) defines ADUs, but a search of its full text found no rule making them legal by right and no
+    local opt-out, so there is no statewide change to deduct. Places that already allow ADUs are **not** deducted because
+    their permits have not been counted (**CHECK-LOCAL**); the estimate is therefore somewhat high.
+elasticity:
+  source: computed_from_baum_snow_han     # computed by states/_template/R/elasticity.R; Indiana has no strict-sample tracts
+parking_sensitivities:
+  # CHECK-LOCAL extreme case: assume Indianapolis has no minimums; configured by Census place code.
+  - label: Indianapolis already has no minimums
+    place_keys: ["36003"]
+    required: 0

@@ -1,0 +1,32 @@
+{
+  "dataset_id": "csik-bsws",
+  "source_url": "https://datacatalog.cookcountyil.gov/d/csik-bsws",
+  "downloaded_at_utc": "2026-10-18T19:55:41.575011+00:00",
+  "rows_updated_at_utc": "2025-12-30T00:08:33+00:00",
+  "fields": [
+    "keypin",
+    "pins",
+    "year",
+    "class_es",
+    "yearbuilt",
+    "apt",
+    "tot_units",
+    "model",
+    "property_type_use",
+    "subclass2"
+  ],
+  "where": "township in ('Jefferson','Lake','Lake View','North Chicago','Rogers Park','South Chicago','West Chicago','Hyde Park')",
+  "years_and_counts": [
+    {
+      "year": "2021",
+      "n": "35182"
+    },
+    {
+      "year": "2024",
+      "n": "32930"
+    }
+  ],
+  "row_count": 68112,
+  "sha256": "aadfe72b59e36ae41645d91a6d924f04ad9ef971dc8e0a4bfc276dcddf64cfad",
+  "note": "Select latest valuation year no later than each stock year; use a consensus year-built on the key PIN's site, never sum portfolio unit counts"
+}

@@ -1,0 +1,49 @@
+# Market-environment presets. See docs/market_environment_plan.md.
+#
+# Each preset describes a sustained Illinois building market, already in place before
+# year one, taken from one five-year window of Census Building Permits Survey history.
+# The multipliers are NOT typed here: apply_market.R reads the exact ratios for each
+# window from output/il_five_year_windows_by_type.csv (written by il_permit_cycle.R).
+#   m_sf = that window's single-family permits / 2021-25 single-family permits  (observed)
+#   m_mf = that window's 2+ unit permits     / 2021-25 2+ unit permits         (observed)
+# Applying those ratios to the baseline and to each reform is an ASSUMPTION
+# (proportional scaling by building type; see the plan, sections 3 and 5).
+#
+# To add a custom setting, give m_sf and m_mf directly instead of a window, e.g.
+#   - name: Custom
+#     m_sf: 0.9
+#     m_mf: 0.8
+#     note: User-chosen; no historical episode.
+
+# ASSUMED (choice): the baseline's 'current market' is the 2021-25 BPS average.
+reference_window: "2021-2025"   # Current market and the full five-year baseline pace (95,947 permits)
+
+presets:
+  - name: Severe downturn
+    window: "2009-2013"
+    note: Trough after the 2008 crash
+  - name: Weak
+    window: "2010-2014"
+    note: Slow recovery after the crash
+  - name: Current
+    window: "2021-2025"
+    note: Default; the market the baseline already describes
+  - name: Multifamily boom
+    window: "2015-2019"
+    note: Apartment peak; single-family slightly below today
+
+# How each scenario's extra homes respond (assumed). Shares are of the scenario's
+# central net permits; a scenario's own model output by type is used where it exists.
+scenario_types:
+  ADUs: single          # assumed: ADU uptake tracks single-family activity (m_sf)
+  Transit-oriented density (4-5 stories): multi   # block rates fitted on 2021-25 Chicago apartments
+  Parking reduction: multi                         # all extra permits are in 2+ unit buildings
+  Development fees ($25,000 cut): by_type          # read from prototypes/fees_il/output/by_county.csv
+  # ASSUMED: every Missing Middle channel follows single-family activity (m_sf). Planned switches are driven by
+  # one-unit permits (51,403 in 2021-25), so the displaced one-unit permits and the new multi-unit permits both
+  # scale by m_sf and the model's net result scales by m_sf too. The redevelopment and vacant-lot channels are
+  # sized from Chicago activity rates applied to baseline small-site projects, also treated as single-family-driven.
+  # About 5,700 of the 6,450 net finished homes come from planned switches; the other two channels add about 750.
+  Missing Middle (up to six homes): single
+
+# For each market, add the change in projected gross completions relative to the current market to the ACS trend. Other sources of stock change stay fixed.

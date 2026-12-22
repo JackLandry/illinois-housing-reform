@@ -1,0 +1,1286 @@
+{
+  "id" : "s6ha-ppgi",
+  "name" : "Affordable Rental Housing Developments",
+  "assetType" : "dataset",
+  "attribution" : "City of Chicago",
+  "attributionLink" : "http://www.cityofchicago.org",
+  "averageRating" : 0,
+  "category" : "Community & Economic Development",
+  "createdAt" : 1363295129,
+  "description" : "The rental housing developments listed below are among the thousands of affordable units that are supported by City of Chicago programs to maintain affordability in local neighborhoods. The list is updated periodically when construction is completed for new projects or when the compliance period for older projects expire, typically after 30 years. The list is provided as a courtesy to the public. It does not include every City-assisted affordable housing unit that may be available for rent, nor does it include the hundreds of thousands of naturally occurring affordable housing units located throughout Chicago without City subsidies. For information on rents, income requirements and availability for the projects listed, contact each property directly. For information on other affordable rental properties in Chicago and Illinois, call (877) 428-8844, or visit www.ILHousingSearch.org.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 78248,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1539792711,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 29200553,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1530562705,
+  "publicationGroup" : 733688,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1735596697,
+  "tableId" : 15358118,
+  "totalTimesRated" : 0,
+  "viewCount" : 579564,
+  "viewLastModified" : 1735596694,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1530562705,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 950735,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1530562705,
+    "targetAudience" : "public",
+    "workflowId" : 2226,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "scy9-9wg4",
+      "displayName" : "cocadmin"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 365696347,
+    "name" : "Community Area Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "community_area",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8623896,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "Woodlawn",
+      "non_null" : "598",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Humboldt Park",
+        "count" : "45"
+      }, {
+        "item" : "Uptown",
+        "count" : "39"
+      }, {
+        "item" : "West Town",
+        "count" : "36"
+      }, {
+        "item" : "North Lawndale",
+        "count" : "35"
+      }, {
+        "item" : "Near West Side",
+        "count" : "35"
+      }, {
+        "item" : "Logan Square",
+        "count" : "32"
+      }, {
+        "item" : "Grand Boulevard",
+        "count" : "30"
+      }, {
+        "item" : "Near North Side",
+        "count" : "24"
+      }, {
+        "item" : "Lake View",
+        "count" : "24"
+      }, {
+        "item" : "Oakland",
+        "count" : "18"
+      }, {
+        "item" : "Washington Park",
+        "count" : "18"
+      }, {
+        "item" : "Woodlawn",
+        "count" : "17"
+      }, {
+        "item" : "Douglas",
+        "count" : "17"
+      }, {
+        "item" : "Lower West Side",
+        "count" : "15"
+      }, {
+        "item" : "East Garfield Park",
+        "count" : "14"
+      }, {
+        "item" : "Austin",
+        "count" : "13"
+      }, {
+        "item" : "Near South Side",
+        "count" : "11"
+      }, {
+        "item" : "Rogers Park",
+        "count" : "10"
+      }, {
+        "item" : "Englewood",
+        "count" : "10"
+      }, {
+        "item" : "Belmont Cragin",
+        "count" : "8"
+      } ],
+      "smallest" : "Albany Park",
+      "not_null" : "428",
+      "count" : "598",
+      "cardinality" : "68"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left",
+      "aggregate" : "count"
+    }
+  }, {
+    "id" : 365696348,
+    "name" : "Community Area Number",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "community_area_number",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 8649647,
+    "width" : 146,
+    "cachedContents" : {
+      "largest" : "77",
+      "non_null" : "598",
+      "average" : "31.87917737789203",
+      "null" : "0",
+      "top" : [ {
+        "item" : "23",
+        "count" : "48"
+      }, {
+        "item" : "3",
+        "count" : "39"
+      }, {
+        "item" : "29",
+        "count" : "36"
+      }, {
+        "item" : "22",
+        "count" : "35"
+      }, {
+        "item" : "28",
+        "count" : "35"
+      }, {
+        "item" : "24",
+        "count" : "34"
+      }, {
+        "item" : "38",
+        "count" : "30"
+      }, {
+        "item" : "6",
+        "count" : "24"
+      }, {
+        "item" : "8",
+        "count" : "24"
+      }, {
+        "item" : "36",
+        "count" : "18"
+      }, {
+        "item" : "40",
+        "count" : "18"
+      }, {
+        "item" : "42",
+        "count" : "17"
+      }, {
+        "item" : "35",
+        "count" : "17"
+      }, {
+        "item" : "31",
+        "count" : "15"
+      }, {
+        "item" : "27",
+        "count" : "14"
+      }, {
+        "item" : "33",
+        "count" : "12"
+      }, {
+        "item" : "25",
+        "count" : "12"
+      }, {
+        "item" : "1",
+        "count" : "10"
+      }, {
+        "item" : "68",
+        "count" : "10"
+      }, {
+        "item" : "19",
+        "count" : "9"
+      } ],
+      "smallest" : "1",
+      "not_null" : "428",
+      "count" : "598",
+      "sum" : "12401",
+      "cardinality" : "66"
+    },
+    "format" : { }
+  }, {
+    "id" : 365696349,
+    "name" : "Property Type",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "property_type",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8623897,
+    "width" : 117,
+    "cachedContents" : {
+      "largest" : "Women's Supportive",
+      "non_null" : "598",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Multifamily",
+        "count" : "259"
+      }, {
+        "item" : "ARO",
+        "count" : "156"
+      }, {
+        "item" : "Senior",
+        "count" : "106"
+      }, {
+        "item" : "Supportive Housing",
+        "count" : "27"
+      }, {
+        "item" : "Senior HUD 202",
+        "count" : "6"
+      }, {
+        "item" : "People with Disabilities",
+        "count" : "5"
+      }, {
+        "item" : "Supportive",
+        "count" : "5"
+      }, {
+        "item" : "Supportive/Veterans",
+        "count" : "4"
+      }, {
+        "item" : "Senior Supportive Living",
+        "count" : "3"
+      }, {
+        "item" : "SRO",
+        "count" : "3"
+      }, {
+        "item" : "Inter-generational",
+        "count" : "2"
+      }, {
+        "item" : "Mutifamily",
+        "count" : "2"
+      }, {
+        "item" : "Multfamily",
+        "count" : "2"
+      }, {
+        "item" : "Veterans",
+        "count" : "2"
+      }, {
+        "item" : "SRO/Supportive",
+        "count" : "1"
+      }, {
+        "item" : "Seniors",
+        "count" : "1"
+      }, {
+        "item" : "Artist Live/Work Space",
+        "count" : "1"
+      }, {
+        "item" : "Disabled/Homeless",
+        "count" : "1"
+      }, {
+        "item" : "Supportive/Youth/Kinship Families",
+        "count" : "1"
+      }, {
+        "item" : "Artist/Family",
+        "count" : "1"
+      } ],
+      "smallest" : "65+/Supportive",
+      "not_null" : "428",
+      "count" : "598",
+      "cardinality" : "30"
+    },
+    "format" : { }
+  }, {
+    "id" : 365696350,
+    "name" : "Property Name",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "property_name",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8623898,
+    "width" : 256,
+    "cachedContents" : {
+      "largest" : "Zapata Apts.",
+      "non_null" : "598",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Park Douglas",
+        "count" : "17"
+      }, {
+        "item" : "Nelson Mandela Apts.",
+        "count" : "13"
+      }, {
+        "item" : "Lakefront Phase II",
+        "count" : "13"
+      }, {
+        "item" : "Tierra Linda Apts.",
+        "count" : "12"
+      }, {
+        "item" : "Rosa Parks Apts.",
+        "count" : "8"
+      }, {
+        "item" : "Harold Washington Unity Coop",
+        "count" : "6"
+      }, {
+        "item" : "Cornerstone Apts.",
+        "count" : "5"
+      }, {
+        "item" : "65th Street Apts.",
+        "count" : "5"
+      }, {
+        "item" : "Zapata Apts.",
+        "count" : "4"
+      }, {
+        "item" : "Park Boulevard IIA",
+        "count" : "4"
+      }, {
+        "item" : "Park Boulevard IIB",
+        "count" : "4"
+      }, {
+        "item" : "St. Edmund's Oasis",
+        "count" : "4"
+      }, {
+        "item" : "Hazel Winthrop Apts.",
+        "count" : "4"
+      }, {
+        "item" : "Resurrection Homes",
+        "count" : "3"
+      }, {
+        "item" : "Rebecca Walker Complex",
+        "count" : "3"
+      }, {
+        "item" : "La Estancia",
+        "count" : "3"
+      }, {
+        "item" : "Uptown Preservation Apts.",
+        "count" : "3"
+      }, {
+        "item" : "Low-Line Commons",
+        "count" : "2"
+      }, {
+        "item" : "Dorchester Art + Housing Collaborative",
+        "count" : "2"
+      }, {
+        "item" : "Hilliard Homes Phase II",
+        "count" : "2"
+      } ],
+      "smallest" : "1000M",
+      "not_null" : "428",
+      "count" : "598",
+      "cardinality" : "491"
+    },
+    "format" : { }
+  }, {
+    "id" : 365696351,
+    "name" : "Address",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "address",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8623899,
+    "width" : 184,
+    "cachedContents" : {
+      "largest" : "967 W. 19th St.",
+      "non_null" : "598",
+      "null" : "0",
+      "top" : [ {
+        "item" : "5801 N. Pulaski Road",
+        "count" : "3"
+      }, {
+        "item" : "2014 S. Racine Ave.",
+        "count" : "2"
+      }, {
+        "item" : "2822 W. Jackson Blvd.",
+        "count" : "2"
+      }, {
+        "item" : "1129 S. Sacramento Ave.",
+        "count" : "2"
+      }, {
+        "item" : "2626 W. 63rd St.",
+        "count" : "2"
+      }, {
+        "item" : "3541 W. North Ave.",
+        "count" : "2"
+      }, {
+        "item" : "1450 E. 70th St.",
+        "count" : "2"
+      }, {
+        "item" : "30 W. Cermak Road",
+        "count" : "2"
+      }, {
+        "item" : "1122 W. Chicago Ave.",
+        "count" : "2"
+      }, {
+        "item" : "400 E. 41st St.",
+        "count" : "2"
+      }, {
+        "item" : "15 S. Homan Ave.",
+        "count" : "1"
+      }, {
+        "item" : "148 N. Mayfield Ave.",
+        "count" : "1"
+      }, {
+        "item" : "2425 W. Adams St.",
+        "count" : "1"
+      }, {
+        "item" : "300 N. Michigan Ave.",
+        "count" : "1"
+      }, {
+        "item" : "1614 S. Damen Ave.",
+        "count" : "1"
+      }, {
+        "item" : "3246 W. 47th St.",
+        "count" : "1"
+      }, {
+        "item" : "8200 S. Ellis Ave.",
+        "count" : "1"
+      }, {
+        "item" : "1255 S. Fairfield Ave.",
+        "count" : "1"
+      }, {
+        "item" : "2733 W. Belden Ave.",
+        "count" : "1"
+      }, {
+        "item" : "4814-58 N. Kedzie Ave.",
+        "count" : "1"
+      } ],
+      "smallest" : "1000 S. Michigan Ave.",
+      "not_null" : "428",
+      "count" : "598",
+      "cardinality" : "587"
+    },
+    "format" : { }
+  }, {
+    "id" : 365696352,
+    "name" : "Zip Code",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "zip_code",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8623900,
+    "width" : 108,
+    "cachedContents" : {
+      "largest" : "66007",
+      "non_null" : "598",
+      "null" : "0",
+      "top" : [ {
+        "item" : "60647",
+        "count" : "56"
+      }, {
+        "item" : "60653",
+        "count" : "45"
+      }, {
+        "item" : "60640",
+        "count" : "39"
+      }, {
+        "item" : "60608",
+        "count" : "38"
+      }, {
+        "item" : "60624",
+        "count" : "36"
+      }, {
+        "item" : "60637",
+        "count" : "31"
+      }, {
+        "item" : "60612",
+        "count" : "29"
+      }, {
+        "item" : "60622",
+        "count" : "24"
+      }, {
+        "item" : "60607",
+        "count" : "19"
+      }, {
+        "item" : "60615",
+        "count" : "18"
+      }, {
+        "item" : "60609",
+        "count" : "17"
+      }, {
+        "item" : "60657",
+        "count" : "17"
+      }, {
+        "item" : "60610",
+        "count" : "16"
+      }, {
+        "item" : "60623",
+        "count" : "12"
+      }, {
+        "item" : "60616",
+        "count" : "12"
+      }, {
+        "item" : "60613",
+        "count" : "12"
+      }, {
+        "item" : "60621",
+        "count" : "11"
+      }, {
+        "item" : "60628",
+        "count" : "11"
+      }, {
+        "item" : "60644",
+        "count" : "11"
+      }, {
+        "item" : "60626",
+        "count" : "10"
+      } ],
+      "smallest" : "60601",
+      "not_null" : "428",
+      "count" : "598",
+      "cardinality" : "54"
+    },
+    "format" : { }
+  }, {
+    "id" : 365696353,
+    "name" : "Phone Number",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "phone_number",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8623901,
+    "width" : 128,
+    "cachedContents" : {
+      "largest" : "888-339-2315",
+      "non_null" : "598",
+      "null" : "0",
+      "top" : [ {
+        "item" : "773-227-6332",
+        "count" : "37"
+      }, {
+        "item" : "773-893-4800",
+        "count" : "18"
+      }, {
+        "item" : "773-276-5338",
+        "count" : "16"
+      }, {
+        "item" : "773-548-8795",
+        "count" : "13"
+      }, {
+        "item" : "312-666-1323",
+        "count" : "12"
+      }, {
+        "item" : "773-548-8792",
+        "count" : "10"
+      }, {
+        "item" : "773-493-2411",
+        "count" : "7"
+      }, {
+        "item" : "773-924-2100",
+        "count" : "6"
+      }, {
+        "item" : "312-577-5555",
+        "count" : "5"
+      }, {
+        "item" : "773-762-3389",
+        "count" : "5"
+      }, {
+        "item" : "773-381-7400",
+        "count" : "5"
+      }, {
+        "item" : "773-684-2056",
+        "count" : "5"
+      }, {
+        "item" : "312-248-8355",
+        "count" : "4"
+      }, {
+        "item" : "312-600-4501",
+        "count" : "4"
+      }, {
+        "item" : "773-334-5003",
+        "count" : "4"
+      }, {
+        "item" : "773-722-7320",
+        "count" : "4"
+      }, {
+        "item" : "773-286-5400",
+        "count" : "3"
+      }, {
+        "item" : "773-572-5272",
+        "count" : "3"
+      }, {
+        "item" : "773-975-7234",
+        "count" : "3"
+      }, {
+        "item" : "773-261-1550",
+        "count" : "3"
+      } ],
+      "smallest" : "217-253-2040",
+      "not_null" : "428",
+      "count" : "598",
+      "cardinality" : "410"
+    },
+    "format" : { }
+  }, {
+    "id" : 365696354,
+    "name" : "Management Company",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "management_company",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 8623902,
+    "width" : 238,
+    "cachedContents" : {
+      "largest" : "ZRS Management",
+      "non_null" : "598",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Bickerdike Apts.",
+        "count" : "34"
+      }, {
+        "item" : "Urban Property Advisors, LLC",
+        "count" : "30"
+      }, {
+        "item" : "Interstate Realty Management Co.",
+        "count" : "30"
+      }, {
+        "item" : "Senior Lifestyle Corp.",
+        "count" : "19"
+      }, {
+        "item" : "The Resurrection Project",
+        "count" : "18"
+      }, {
+        "item" : "LUCHA",
+        "count" : "17"
+      }, {
+        "item" : "Preservation Housing Management LLC",
+        "count" : "12"
+      }, {
+        "item" : "Hispanic Housing Dev. Corp.",
+        "count" : "11"
+      }, {
+        "item" : "Mercy Housing",
+        "count" : "10"
+      }, {
+        "item" : "Realty & Mortgage Co.",
+        "count" : "10"
+      }, {
+        "item" : "Interfaith Housing Corp.",
+        "count" : "9"
+      }, {
+        "item" : "Holsten Real Estate Dev. Corp.",
+        "count" : "9"
+      }, {
+        "item" : "St. Edmund's Redevelopment Corp.",
+        "count" : "8"
+      }, {
+        "item" : "The FLATS",
+        "count" : "8"
+      }, {
+        "item" : "33 Realty",
+        "count" : "7"
+      }, {
+        "item" : "Leasing & Management Co. Inc.",
+        "count" : "7"
+      }, {
+        "item" : "Holsten Management Corp.",
+        "count" : "7"
+      }, {
+        "item" : "The Community Builders Inc.",
+        "count" : "7"
+      }, {
+        "item" : "Lawndale Christian Residential Svcs.",
+        "count" : "6"
+      }, {
+        "item" : "Metroplex, Inc.",
+        "count" : "6"
+      } ],
+      "smallest" : "1645 W LeMoyne",
+      "not_null" : "428",
+      "count" : "598",
+      "cardinality" : "236"
+    },
+    "format" : { }
+  }, {
+    "id" : 365696355,
+    "name" : "Units",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "units",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 8623903,
+    "width" : 73,
+    "cachedContents" : {
+      "largest" : "534",
+      "non_null" : "597",
+      "average" : "58.55526992287918",
+      "null" : "1",
+      "top" : [ {
+        "item" : "6",
+        "count" : "42"
+      }, {
+        "item" : "3",
+        "count" : "33"
+      }, {
+        "item" : "2",
+        "count" : "30"
+      }, {
+        "item" : "1",
+        "count" : "21"
+      }, {
+        "item" : "5",
+        "count" : "19"
+      }, {
+        "item" : "12",
+        "count" : "16"
+      }, {
+        "item" : "4",
+        "count" : "16"
+      }, {
+        "item" : "7",
+        "count" : "12"
+      }, {
+        "item" : "10",
+        "count" : "11"
+      }, {
+        "item" : "60",
+        "count" : "11"
+      }, {
+        "item" : "8",
+        "count" : "11"
+      }, {
+        "item" : "32",
+        "count" : "10"
+      }, {
+        "item" : "52",
+        "count" : "9"
+      }, {
+        "item" : "16",
+        "count" : "8"
+      }, {
+        "item" : "24",
+        "count" : "8"
+      }, {
+        "item" : "54",
+        "count" : "7"
+      }, {
+        "item" : "84",
+        "count" : "6"
+      }, {
+        "item" : "15",
+        "count" : "6"
+      }, {
+        "item" : "18",
+        "count" : "6"
+      }, {
+        "item" : "80",
+        "count" : "6"
+      } ],
+      "smallest" : "1",
+      "not_null" : "428",
+      "count" : "598",
+      "sum" : "22778",
+      "cardinality" : "148"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right",
+      "aggregate" : "sum"
+    }
+  }, {
+    "id" : 365696356,
+    "name" : "X Coordinate",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "x_coordinate",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 8649688,
+    "width" : 149,
+    "cachedContents" : {
+      "largest" : "1201038.059",
+      "non_null" : "598",
+      "average" : "1166306.058478673",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1148723.501",
+        "count" : "3"
+      }, {
+        "item" : "1150056.063",
+        "count" : "2"
+      }, {
+        "item" : "1187273.42",
+        "count" : "2"
+      }, {
+        "item" : "1152271.525",
+        "count" : "2"
+      }, {
+        "item" : "1177122.368",
+        "count" : "2"
+      }, {
+        "item" : "1168646.297",
+        "count" : "2"
+      }, {
+        "item" : "1157527.975",
+        "count" : "2"
+      }, {
+        "item" : "1156574.009",
+        "count" : "2"
+      }, {
+        "item" : "1167071.996",
+        "count" : "2"
+      }, {
+        "item" : "1179638.248",
+        "count" : "2"
+      }, {
+        "item" : "1165843.898",
+        "count" : "2"
+      }, {
+        "item" : "1167546.298",
+        "count" : "2"
+      }, {
+        "item" : "1159807.028",
+        "count" : "2"
+      }, {
+        "item" : "1168610.474",
+        "count" : "2"
+      }, {
+        "item" : "1176346.441",
+        "count" : "2"
+      }, {
+        "item" : "1169060.056",
+        "count" : "1"
+      }, {
+        "item" : "1154370.985",
+        "count" : "1"
+      }, {
+        "item" : "1169778.211",
+        "count" : "1"
+      }, {
+        "item" : "1143845.624",
+        "count" : "1"
+      }, {
+        "item" : "1183149.455",
+        "count" : "1"
+      } ],
+      "smallest" : "1126979.172373469",
+      "not_null" : "388",
+      "count" : "598",
+      "sum" : "453693056.7482039609",
+      "cardinality" : "582"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 365696357,
+    "name" : "Y Coordinate",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "y_coordinate",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 8649689,
+    "width" : 144,
+    "cachedContents" : {
+      "largest" : "1949531.171",
+      "non_null" : "598",
+      "average" : "1890834.902732602",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1938044.237",
+        "count" : "3"
+      }, {
+        "item" : "1898606.336",
+        "count" : "2"
+      }, {
+        "item" : "1890143.367",
+        "count" : "2"
+      }, {
+        "item" : "1890365.991",
+        "count" : "2"
+      }, {
+        "item" : "1929651.057",
+        "count" : "2"
+      }, {
+        "item" : "1877940.683",
+        "count" : "2"
+      }, {
+        "item" : "1889816.861",
+        "count" : "2"
+      }, {
+        "item" : "1890463.503",
+        "count" : "2"
+      }, {
+        "item" : "1910359.241",
+        "count" : "2"
+      }, {
+        "item" : "1894894.51",
+        "count" : "2"
+      }, {
+        "item" : "1946058.513",
+        "count" : "2"
+      }, {
+        "item" : "1862817.69",
+        "count" : "2"
+      }, {
+        "item" : "1905551.686",
+        "count" : "2"
+      }, {
+        "item" : "1858913.338",
+        "count" : "2"
+      }, {
+        "item" : "1934240.17",
+        "count" : "2"
+      }, {
+        "item" : "1903210.835",
+        "count" : "1"
+      }, {
+        "item" : "1871959.196",
+        "count" : "1"
+      }, {
+        "item" : "1911006.556",
+        "count" : "1"
+      }, {
+        "item" : "1898292.938",
+        "count" : "1"
+      }, {
+        "item" : "1927249.554",
+        "count" : "1"
+      } ],
+      "smallest" : "1178188.164",
+      "not_null" : "388",
+      "count" : "598",
+      "sum" : "735534777.1629821159",
+      "cardinality" : "582"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 365696358,
+    "name" : "Latitude",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "latitude",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 8649706,
+    "width" : 127,
+    "cachedContents" : {
+      "largest" : "42.01714971",
+      "non_null" : "598",
+      "average" : "41.85601561335887",
+      "null" : "0",
+      "top" : [ {
+        "item" : "41.98593151",
+        "count" : "3"
+      }, {
+        "item" : "41.90989234",
+        "count" : "2"
+      }, {
+        "item" : "41.85301339",
+        "count" : "2"
+      }, {
+        "item" : "41.85389182",
+        "count" : "2"
+      }, {
+        "item" : "41.8203495",
+        "count" : "2"
+      }, {
+        "item" : "41.96252489",
+        "count" : "2"
+      }, {
+        "item" : "41.97510735",
+        "count" : "2"
+      }, {
+        "item" : "41.85533972",
+        "count" : "2"
+      }, {
+        "item" : "41.85469028",
+        "count" : "2"
+      }, {
+        "item" : "41.89636176",
+        "count" : "2"
+      }, {
+        "item" : "41.8868758",
+        "count" : "2"
+      }, {
+        "item" : "41.76795883",
+        "count" : "2"
+      }, {
+        "item" : "41.77928099",
+        "count" : "2"
+      }, {
+        "item" : "42.00757377",
+        "count" : "2"
+      }, {
+        "item" : "41.87753589",
+        "count" : "2"
+      }, {
+        "item" : "41.90378958",
+        "count" : "2"
+      }, {
+        "item" : "41.86736961",
+        "count" : "2"
+      }, {
+        "item" : "41.9645923",
+        "count" : "1"
+      }, {
+        "item" : "41.82180819",
+        "count" : "1"
+      }, {
+        "item" : "41.91332565",
+        "count" : "1"
+      } ],
+      "smallest" : "41.64845741",
+      "not_null" : "388",
+      "count" : "598",
+      "sum" : "16281.9900735966",
+      "cardinality" : "580"
+    },
+    "format" : { }
+  }, {
+    "id" : 365696359,
+    "name" : "Longitude",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "longitude",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 8649707,
+    "width" : 134,
+    "cachedContents" : {
+      "largest" : "-87.54012317",
+      "non_null" : "598",
+      "average" : "-87.66508757567609",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-87.72836921",
+        "count" : "3"
+      }, {
+        "item" : "-87.66517114",
+        "count" : "2"
+      }, {
+        "item" : "-87.70066623",
+        "count" : "2"
+      }, {
+        "item" : "-87.61651411",
+        "count" : "2"
+      }, {
+        "item" : "-87.65924996",
+        "count" : "2"
+      }, {
+        "item" : "-87.63982077",
+        "count" : "2"
+      }, {
+        "item" : "-87.58910953",
+        "count" : "2"
+      }, {
+        "item" : "-87.71605298",
+        "count" : "2"
+      }, {
+        "item" : "-87.65616995",
+        "count" : "2"
+      }, {
+        "item" : "-87.62823221",
+        "count" : "2"
+      }, {
+        "item" : "-87.62537446",
+        "count" : "2"
+      }, {
+        "item" : "-87.69706305",
+        "count" : "2"
+      }, {
+        "item" : "-87.62468519",
+        "count" : "2"
+      }, {
+        "item" : "-87.66112652",
+        "count" : "2"
+      }, {
+        "item" : "-87.68967949",
+        "count" : "2"
+      }, {
+        "item" : "-87.72471008",
+        "count" : "2"
+      }, {
+        "item" : "-87.65647821",
+        "count" : "2"
+      }, {
+        "item" : "-87.6204233",
+        "count" : "1"
+      }, {
+        "item" : "-87.65179619",
+        "count" : "1"
+      }, {
+        "item" : "-87.69350059",
+        "count" : "1"
+      } ],
+      "smallest" : "-87.80825276",
+      "not_null" : "388",
+      "count" : "598",
+      "sum" : "-34101.7190669380",
+      "cardinality" : "580"
+    },
+    "format" : { }
+  }, {
+    "id" : 365696360,
+    "name" : "Location",
+    "dataTypeName" : "location",
+    "description" : "",
+    "fieldName" : "location",
+    "position" : 14,
+    "renderTypeName" : "location",
+    "tableColumnId" : 8623904,
+    "width" : 196,
+    "format" : {
+      "view" : "coords",
+      "align" : "left"
+    }
+  }, {
+    "id" : 254525923,
+    "name" : "Historical Wards 2003-2015",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_awaf_s7ux",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 36145400,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_awaf-s7ux",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 254525924,
+    "name" : "Wards",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_43wa_7qmu",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 36145401,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_43wa-7qmu",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 254525925,
+    "name" : "Community Areas",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_vrxf_vc4k",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 36145402,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_vrxf-vc4k",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 254525926,
+    "name" : "Zip Codes",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_6mkv_f3dw",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 36145403,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_6mkv-f3dw",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 254525927,
+    "name" : "Census Tracts",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_bdys_3d7i",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 36145404,
+    "computationStrategy" : {
+      "source_columns" : [ "location" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_bdys-3d7i",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfSubject" : "0",
+    "custom_fields" : {
+      "Metadata" : {
+        "Time Period" : "Current as of March 2013",
+        "Frequency" : "Data are updated as needed",
+        "Data Owner" : "Department of Housing"
+      }
+    },
+    "rowLabel" : "Affordable Rental Housing Development",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "scy9-9wg4",
+    "displayName" : "cocadmin",
+    "profileImageUrlLarge" : "/api/users/scy9-9wg4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/scy9-9wg4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/scy9-9wg4/profile_images/TINY",
+    "screenName" : "cocadmin",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "scy9-9wg4",
+    "displayName" : "cocadmin",
+    "profileImageUrlLarge" : "/api/users/scy9-9wg4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/scy9-9wg4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/scy9-9wg4/profile_images/TINY",
+    "screenName" : "cocadmin",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "housing" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

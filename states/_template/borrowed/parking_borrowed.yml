@@ -1,0 +1,51 @@
+economics:
+  large:
+    rent_over_breakeven: 0.7669607
+    cost_per_unit: 243704.2789861
+    per_space: 17945.6517948
+    lot_sqft_per_unit: 1361.25
+    land_per_sqft: 25.7747024
+  small:
+    rent_over_breakeven: 0.6558092
+    cost_per_unit: 229429.270929
+    per_space: 16203.4811489
+    lot_sqft_per_unit: 2000.0
+    land_per_sqft: 20.4953974
+required_default:
+  one: 2
+  small: 1.75
+  large: 1.75
+parking_responds:
+  one: 0
+  small: 1
+  large: 1
+parking_limited_share:
+  one: 0
+  small: 0.5
+  large: 0.5
+demolition_share:
+  one: 0.24
+  small: 0.24
+  large: 0.006
+space_uses_land:
+  one: 0
+  small: 1
+  large: 1
+space:
+  surface_build_cost: 8000
+  garage_build_cost: 35000
+  house_space_cost: 8000
+  sqft: 330
+  value_share: 0.5
+density_gain_min_hh_per_sqmi: 2000
+construction_elasticity: 2
+soft_cost_share: 0.18
+demand_elasticity: 0.8
+density_ramp:
+- 0.0333
+- 0.3467
+- 0.5017
+- 0.8389
+- 1.0
+
+spaces_per_renter_vehicle: 1.25  # CMAP suburban rentals outside Illinois state coverage

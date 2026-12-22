@@ -1,0 +1,31 @@
+{
+  "dataset_id": "ydr8-5enu",
+  "downloaded_at_utc": "2026-10-28T17:06:39.145057+00:00",
+  "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json",
+  "keyword_where": "(lower(permit_type) like '%adu%' OR lower(permit_type) like '%additional dwelling%' OR lower(permit_type) like '%accessory dwelling%' OR lower(permit_type) like '%coach house%' OR lower(permit_type) like '%backyard house%' OR lower(permit_type) like '%carriage house%' OR lower(permit_type) like '%coach-house%' OR lower(permit_type) like '%coachhouse%' OR lower(permit_type) like '%basement apartment%' OR lower(permit_type) like '%basement unit%' OR lower(permit_type) like '%garden unit%' OR lower(permit_type) like '%basement dwelling%' OR lower(permit_type) like '%garden apartment%' OR lower(permit_type) like '%attic apartment%' OR lower(permit_type) like '%attic unit%' OR lower(permit_type) like '%attic dwelling%' OR lower(permit_type) like '%a.d.u%' OR lower(work_type) like '%adu%' OR lower(work_type) like '%additional dwelling%' OR lower(work_type) like '%accessory dwelling%' OR lower(work_type) like '%coach house%' OR lower(work_type) like '%backyard house%' OR lower(work_type) like '%carriage house%' OR lower(work_type) like '%coach-house%' OR lower(work_type) like '%coachhouse%' OR lower(work_type) like '%basement apartment%' OR lower(work_type) like '%basement unit%' OR lower(work_type) like '%garden unit%' OR lower(work_type) like '%basement dwelling%' OR lower(work_type) like '%garden apartment%' OR lower(work_type) like '%attic apartment%' OR lower(work_type) like '%attic unit%' OR lower(work_type) like '%attic dwelling%' OR lower(work_type) like '%a.d.u%' OR lower(work_description) like '%adu%' OR lower(work_description) like '%additional dwelling%' OR lower(work_description) like '%accessory dwelling%' OR lower(work_description) like '%coach house%' OR lower(work_description) like '%backyard house%' OR lower(work_description) like '%carriage house%' OR lower(work_description) like '%coach-house%' OR lower(work_description) like '%coachhouse%' OR lower(work_description) like '%basement apartment%' OR lower(work_description) like '%basement unit%' OR lower(work_description) like '%garden unit%' OR lower(work_description) like '%basement dwelling%' OR lower(work_description) like '%garden apartment%' OR lower(work_description) like '%attic apartment%' OR lower(work_description) like '%attic unit%' OR lower(work_description) like '%attic dwelling%' OR lower(work_description) like '%a.d.u%' OR lower(work_description) like '%a.%d.%u%')",
+  "selected_fields": {
+    "permit_": "PERMIT#",
+    "application_start_date": "APPLICATION_START_DATE",
+    "issue_date": "ISSUE_DATE",
+    "street_number": "STREET_NUMBER",
+    "street_direction": "STREET_DIRECTION",
+    "street_name": "STREET_NAME",
+    "permit_type": "PERMIT_TYPE",
+    "work_type": "WORK_TYPE",
+    "work_description": "WORK_DESCRIPTION",
+    "ward": "WARD",
+    "permit_status": "PERMIT_STATUS",
+    "permit_milestone": "PERMIT_MILESTONE",
+    "subtotal_paid": "SUBTOTAL_PAID",
+    "subtotal_unpaid": "SUBTOTAL_UNPAID",
+    "pin_list": "PIN_LIST",
+    "latitude": "LATITUDE",
+    "longitude": "LONGITUDE"
+  },
+  "keyword_records": 4713,
+  "additional_parent_records": 46,
+  "unavailable_parent_numbers": [],
+  "total_records": 4759,
+  "latest_issue_date": "2026-10-27T00:00:00.000",
+  "sha256": "37da7ec860011c6bef8998bee20f9a2bf91431b8ec77fc3342211db038bf4f64"
+}

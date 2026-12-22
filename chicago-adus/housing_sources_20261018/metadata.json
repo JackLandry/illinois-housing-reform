@@ -1,0 +1,1088 @@
+{
+  "downloaded_at_utc": "2026-10-18T19:31:19.386455+00:00",
+  "tax_year": 2026,
+  "applications_path": "processed_20261018/applications_clean.csv",
+  "applications_sha256": "2c63fe1d512358eb0a24b541e51fffb37cc3cb321baf5fe56d1635c4e3f98109",
+  "application_records": 1591,
+  "nonblank_normalized_addresses": 1424,
+  "match_scope": "Street-prefix retrieval in Chicago, followed by exact normalized base-address matching; no nearest-parcel assignments",
+  "sources": {
+    "addresses": {
+      "dataset_id": "3723-97qp",
+      "name": "Assessor - Parcel Addresses",
+      "selected_fields": [
+        "pin",
+        "pin10",
+        "year",
+        "prop_address_full",
+        "prop_address_city_name"
+      ],
+      "rows_updated_at_utc": "2026-10-15T11:55:56+00:00",
+      "source_url": "https://datacatalog.cookcountyil.gov/d/3723-97qp",
+      "columns": [
+        {
+          "fieldName": "pin",
+          "description": "Parcel Identification Number (PIN)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "pin10",
+          "description": "Parcel Identification Number (10-digit)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "year",
+          "description": "Tax year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "prop_address_full",
+          "description": "Property street address",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "prop_address_city_name",
+          "description": "Property city",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "prop_address_state",
+          "description": "Property state",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "prop_address_zipcode_1",
+          "description": "Property zip code",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "mail_address_name",
+          "description": "Taxpayer mailing name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "mail_address_full",
+          "description": "Taxpayer mailing street address",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "mail_address_city_name",
+          "description": "Taxpayer mailing city",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "mail_address_state",
+          "description": "Taxpayer mailing state",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "mail_address_zipcode_1",
+          "description": "Taxpayer mailing zip code",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "owner_address_name",
+          "description": "Owner mailing name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "owner_address_full",
+          "description": "Owner mailing street address",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "owner_address_city_name",
+          "description": "Owner mailing city",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "owner_address_state",
+          "description": "Owner mailing state",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "owner_address_zipcode_1",
+          "description": "Owner mailing zip code",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "row_id",
+          "description": "Unique row key for API",
+          "dataTypeName": "text"
+        }
+      ],
+      "latest_tax_year": 2026,
+      "queries": [
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1 W 55TH%' OR prop_address_full like '10 N THROOP%' OR prop_address_full like '1002 N WOOD%' OR prop_address_full like '1011 N MOZART%' OR prop_address_full like '1018 N DAMEN%' OR prop_address_full like '1022 W WOLFRAM%' OR prop_address_full like '1023 W GEORGE%' OR prop_address_full like '1027 N MASSASOIT%' OR prop_address_full like '1030 W OAKDALE%' OR prop_address_full like '10344 S AV% F%' OR prop_address_full like '1035 W BYRON%' OR prop_address_full like '1038 N HOYNE%' OR prop_address_full like '1038 N WINCHESTER%' OR prop_address_full like '1040 N MARSHFIELD%' OR prop_address_full like '1046 N WOOD%' OR prop_address_full like '1049 N WOLCOTT%' OR prop_address_full like '1064 N MARSHFIELD%' OR prop_address_full like '1079 N PAULINA%' OR prop_address_full like '10800 S DR MARTIN LUTHER KING JR%' OR prop_address_full like '1101 W CORNELIA%' OR prop_address_full like '11020 S PROSPECT%' OR prop_address_full like '1104 W 78TH%' OR prop_address_full like '1105 W WELLINGTON%' OR prop_address_full like '111 S MASON%' OR prop_address_full like '1110 W NEWPORT%' OR prop_address_full like '1111 N SPAULDING%' OR prop_address_full like '1112 N MONITOR%' OR prop_address_full like '1113 W WELLINGTON%' OR prop_address_full like '1114 N HOYNE%' OR prop_address_full like '1114 N WOLCOTT%' OR prop_address_full like '1119 N HOYNE%' OR prop_address_full like '1120 N OAKLEY%' OR prop_address_full like '1120 W GEORGE%' OR prop_address_full like '1123 N HOYNE%' OR prop_address_full like '1123 W ADDISON%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1124 W ADDISON%' OR prop_address_full like '1127 N SACRAMENTO%' OR prop_address_full like '1129 N DAMEN%' OR prop_address_full like '1129 W WELLINGTON%' OR prop_address_full like '1132 N LAWNDALE%' OR prop_address_full like '1132 S SACRAMENTO%' OR prop_address_full like '1134 W DRUMMOND%' OR prop_address_full like '1140 N WINCHESTER%' OR prop_address_full like '1167 W 18TH%' OR prop_address_full like '1201 W CORNELIA%' OR prop_address_full like '1210 W ADDISON%' OR prop_address_full like '1219 W WINNEMAC%' OR prop_address_full like '1220 S CHRISTIANA%' OR prop_address_full like '1221 W NEWPORT%' OR prop_address_full like '1222 S KOLIN%' OR prop_address_full like '1224 W ROSCOE%' OR prop_address_full like '1230 W NEWPORT%' OR prop_address_full like '1232 S SAWYER%' OR prop_address_full like '1234 N WOOD%' OR prop_address_full like '1234 W GRANVILLE%' OR prop_address_full like '1235 W GRANVILLE%' OR prop_address_full like '1238 N ARTESIAN%' OR prop_address_full like '1238 N STATE%' OR prop_address_full like '1242 N HOYNE%' OR prop_address_full like '1242 S SAWYER%' OR prop_address_full like '1242 W NELSON%' OR prop_address_full like '1242 W WINNEMAC%' OR prop_address_full like '1243 W WELLINGTON%' OR prop_address_full like '1244 W ROSCOE%' OR prop_address_full like '1245 W BARRY%' OR prop_address_full like '1247 N DAMEN%' OR prop_address_full like '1248 W ADDISON%' OR prop_address_full like '1251 N HOYNE%' OR prop_address_full like '1252 W CHICAGO%' OR prop_address_full like '1254 W WELLINGTON%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1260 W WINNEMAC%' OR prop_address_full like '12644 S MANISTEE%' OR prop_address_full like '1300 W HOOD%' OR prop_address_full like '1301 W BARRY%' OR prop_address_full like '1301 W NELSON%' OR prop_address_full like '13012 S AV% N%' OR prop_address_full like '1306 S INDEPENDENCE%' OR prop_address_full like '1309 S KOMENSKY%' OR prop_address_full like '1310 W ERIE%' OR prop_address_full like '1311 N LAWNDALE%' OR prop_address_full like '13145 S AV% M%' OR prop_address_full like '1316 S KOLIN%' OR prop_address_full like '1318 W ARGYLE%' OR prop_address_full like '1323 N OAKLEY%' OR prop_address_full like '1323 W BARRY%' OR prop_address_full like '1328 W FARWELL%' OR prop_address_full like '1328 W NELSON%' OR prop_address_full like '1330 S KOMENSKY%' OR prop_address_full like '1330 W WELLINGTON%' OR prop_address_full like '1331 N OAKLEY%' OR prop_address_full like '1331 W EDDY%' OR prop_address_full like '1332 N WICKER PARK%' OR prop_address_full like '1332 W EDDY%' OR prop_address_full like '13333 S BALTIMORE%' OR prop_address_full like '1336 W BRYN MAWR%' OR prop_address_full like '1338 W HOLLYWOOD%' OR prop_address_full like '1340 W NEWPORT%' OR prop_address_full like '1341 N OAKLEY%' OR prop_address_full like '1342 W BARRY%' OR prop_address_full like '1342 W WELLINGTON%' OR prop_address_full like '1344 W HOOD%' OR prop_address_full like '1346 N OAKLEY%' OR prop_address_full like '1348 W BRYN MAWR%' OR prop_address_full like '1351 N MAPLEWOOD%' OR prop_address_full like '1351 N WOLCOTT%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1400 W OLIVE%' OR prop_address_full like '1401 N OAKLEY%' OR prop_address_full like '1406 W HOLLYWOOD%' OR prop_address_full like '1407 S TRIPP%' OR prop_address_full like '1408 N BELL%' OR prop_address_full like '1408 W 17TH%' OR prop_address_full like '1408 W CUYLER%' OR prop_address_full like '1413 W BELLE PLAINE%' OR prop_address_full like '1414 N MAPLEWOOD%' OR prop_address_full like '1414 W SCHOOL%' OR prop_address_full like '1415 N CALIFORNIA%' OR prop_address_full like '1417 W EDGEWATER%' OR prop_address_full like '1417 W SUNNYSIDE%' OR prop_address_full like '1418 N CAMPBELL%' OR prop_address_full like '1419 W BALMORAL%' OR prop_address_full like '1420 N CAMPBELL%' OR prop_address_full like '1420 W WINNEMAC%' OR prop_address_full like '1422 N CAMPBELL%' OR prop_address_full like '1422 W SCHOOL%' OR prop_address_full like '1424 N HOYNE%' OR prop_address_full like '1425 N CAMPBELL%' OR prop_address_full like '1426 W WINNEMAC%' OR prop_address_full like '1427 W BELMONT%' OR prop_address_full like '1429 W ARDMORE%' OR prop_address_full like '1430 S KOLIN%' OR prop_address_full like '1430 W RASCHER%' OR prop_address_full like '1431 W WINONA%' OR prop_address_full like '1432 S HARDING%' OR prop_address_full like '1432 W HIGHLAND%' OR prop_address_full like '1434 N ELK GROVE%' OR prop_address_full like '1434 W RASCHER%' OR prop_address_full like '1436 W ROSEMONT%' OR prop_address_full like '1438 N MAPLEWOOD%' OR prop_address_full like '1441 N BELL%' OR prop_address_full like '1442 W OLIVE%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1443 W BERTEAU%' OR prop_address_full like '1443 W HOOD%' OR prop_address_full like '1444 W DIVERSEY%' OR prop_address_full like '1446 N CAMPBELL%' OR prop_address_full like '1446 W ARGYLE%' OR prop_address_full like '1446 W BALMORAL%' OR prop_address_full like '1448 W BYRON%' OR prop_address_full like '1448 W DIVERSEY%' OR prop_address_full like '1449 W RASCHER%' OR prop_address_full like '1450 N CAMPBELL%' OR prop_address_full like '1451 W WARNER%' OR prop_address_full like '1453 N TALMAN%' OR prop_address_full like '1455 W HENDERSON%' OR prop_address_full like '1456 N CAMPBELL%' OR prop_address_full like '1460 W IRVING PARK%' OR prop_address_full like '1463 W GREGORY%' OR prop_address_full like '1465 W SUMMERDALE%' OR prop_address_full like '1469 W CARMEN%' OR prop_address_full like '1500 S LAWNDALE%' OR prop_address_full like '1503 W ESTES%' OR prop_address_full like '1505 S KOLIN%' OR prop_address_full like '1505 S SPAULDING%' OR prop_address_full like '1506 N ROCKWELL%' OR prop_address_full like '1507 W BRYN MAWR%' OR prop_address_full like '1508 N HARDING%' OR prop_address_full like '1508 S KILDARE%' OR prop_address_full like '1509 N ROCKWELL%' OR prop_address_full like '1511 W HOLLYWOOD%' OR prop_address_full like '1511 W TAYLOR%' OR prop_address_full like '1512 W JUNEWAY%' OR prop_address_full like '1512 W NORWOOD%' OR prop_address_full like '1514 W FRY%' OR prop_address_full like '1515 W ROSEMONT%' OR prop_address_full like '1519 S TRIPP%' OR prop_address_full like '1519 W HENDERSON%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1521 W VICTORIA%' OR prop_address_full like '1523 W MORSE%' OR prop_address_full like '1524 W HOLLYWOOD%' OR prop_address_full like '1525 E 72ND%' OR prop_address_full like '1525 W HOLLYWOOD%' OR prop_address_full like '1527 N WESTERN%' OR prop_address_full like '1528 W 19TH%' OR prop_address_full like '1528 W BALMORAL%' OR prop_address_full like '1530 N HOYNE%' OR prop_address_full like '1531 S KENNETH%' OR prop_address_full like '1531 S KOLIN%' OR prop_address_full like '1535 S HAMLIN%' OR prop_address_full like '1537 W JUNEWAY%' OR prop_address_full like '1539 N CAMPBELL%' OR prop_address_full like '1540 S SAWYER%' OR prop_address_full like '1540 W ROSEMONT%' OR prop_address_full like '1543 N CLAREMONT%' OR prop_address_full like '1544 W HIGHLAND%' OR prop_address_full like '1551 S DRAKE%' OR prop_address_full like '1563 E 93RD%' OR prop_address_full like '1564 N HOYNE%' OR prop_address_full like '1600 S % LOUIS%' OR prop_address_full like '1620 N FAIRFIELD%' OR prop_address_full like '1620 N ROCKWELL%' OR prop_address_full like '1623 W GRACE%' OR prop_address_full like '1624 W WINONA%' OR prop_address_full like '1628 W 38TH%' OR prop_address_full like '1628 W BLACKHAWK%' OR prop_address_full like '1630 W PIERCE%' OR prop_address_full like '1630 W THORNDALE%' OR prop_address_full like '1631 N ALBANY%' OR prop_address_full like '1631 N RICHMOND%' OR prop_address_full like '1631 S % LOUIS%' OR prop_address_full like '1632 N FRANCISCO%' OR prop_address_full like '1633 N FRANCISCO%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1633 N KEDVALE%' OR prop_address_full like '1633 N TALMAN%' OR prop_address_full like '1634 W PIERCE%' OR prop_address_full like '1635 N FAIRFIELD%' OR prop_address_full like '1636 N TALMAN%' OR prop_address_full like '1637 N RICHMOND%' OR prop_address_full like '1637 S HAMLIN%' OR prop_address_full like '1637 S JEFFERSON%' OR prop_address_full like '1637 W HURON%' OR prop_address_full like '1637 W OHIO%' OR prop_address_full like '1638 N KEDZIE%' OR prop_address_full like '1638 W SUMMERDALE%' OR prop_address_full like '1643 W CARMEN%' OR prop_address_full like '1644 N WINCHESTER%' OR prop_address_full like '1646 N BELL%' OR prop_address_full like '1647 N MOZART%' OR prop_address_full like '1648 N ROCKWELL%' OR prop_address_full like '1650 W 78TH%' OR prop_address_full like '1653 S SPRINGFIELD%' OR prop_address_full like '1655 W SUPERIOR%' OR prop_address_full like '1656 W BYRON%' OR prop_address_full like '1656 W SUMMERDALE%' OR prop_address_full like '1657 W HOLLYWOOD%' OR prop_address_full like '1657 W WINONA%' OR prop_address_full like '1659 N HUMBOLDT%' OR prop_address_full like '1659 W HURON%' OR prop_address_full like '1661 N OAKLEY%' OR prop_address_full like '1662 W HOLLYWOOD%' OR prop_address_full like '1701 N FRANCISCO%' OR prop_address_full like '1707 W HURON%' OR prop_address_full like '1709 N MAPLEWOOD%' OR prop_address_full like '1709 W HURON%' OR prop_address_full like '1711 W HENDERSON%' OR prop_address_full like '1713 N SCHOOL%' OR prop_address_full like '1714 N KEDZIE%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1714 W AINSLIE%' OR prop_address_full like '1715 N LAWNDALE%' OR prop_address_full like '1719 W ESTES%' OR prop_address_full like '1720 N BURLING%' OR prop_address_full like '1721 W 18TH%' OR prop_address_full like '1724 W RASCHER%' OR prop_address_full like '1724 W SUPERIOR%' OR prop_address_full like '1726 W CATALPA%' OR prop_address_full like '1729 W CRYSTAL%' OR prop_address_full like '1731 N TALMAN%' OR prop_address_full like '1732 N CAMPBELL%' OR prop_address_full like '1736 W CARMEN%' OR prop_address_full like '1736 W FARRAGUT%' OR prop_address_full like '1737 N ROCKWELL%' OR prop_address_full like '1738 W GREGORY%' OR prop_address_full like '1743 W 77TH%' OR prop_address_full like '1750 W BYRON%' OR prop_address_full like '1751 W SUPERIOR%' OR prop_address_full like '1754 W SCHOOL%' OR prop_address_full like '1755 W WINNEMAC%' OR prop_address_full like '1764 W WINNEMAC%' OR prop_address_full like '1771 W CULLOM%' OR prop_address_full like '1805 W SUPERIOR%' OR prop_address_full like '1808 N HONORE%' OR prop_address_full like '1808 W CERMAK%' OR prop_address_full like '1809 S LAFLIN%' OR prop_address_full like '1810 N RICHMOND%' OR prop_address_full like '1811 N WHIPPLE%' OR prop_address_full like '1812 W THOMAS%' OR prop_address_full like '1814 N TALMAN%' OR prop_address_full like '1815 S AVERS%' OR prop_address_full like '1819 N NAGLE%' OR prop_address_full like '1820 W EDDY%' OR prop_address_full like '1821 N MOZART%' OR prop_address_full like '1821 W HADDON%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1823 N NARRAGANSETT%' OR prop_address_full like '1823 W THOMAS%' OR prop_address_full like '1825 W SUPERIOR%' OR prop_address_full like '1827 W BARRY%' OR prop_address_full like '1829 S HAMLIN%' OR prop_address_full like '1830 W PATTERSON%' OR prop_address_full like '1832 W ADDISON%' OR prop_address_full like '1835 N SAWYER%' OR prop_address_full like '1835 W BERTEAU%' OR prop_address_full like '1836 W BYRON%' OR prop_address_full like '1837 N ALBANY%' OR prop_address_full like '1837 N KARLOV%' OR prop_address_full like '1838 N ROCKWELL%' OR prop_address_full like '1840 N HARDING%' OR prop_address_full like '1840 N MOZART%' OR prop_address_full like '1840 N RICHMOND%' OR prop_address_full like '1840 W AUGUSTA%' OR prop_address_full like '1840 W CUYLER%' OR prop_address_full like '1844 W BELLE PLAINE%' OR prop_address_full like '1848 N WHIPPLE%' OR prop_address_full like '1851 N ORCHARD%' OR prop_address_full like '1851 W DICKENS%' OR prop_address_full like '1853 N WHIPPLE%' OR prop_address_full like '1857 N WHIPPLE%' OR prop_address_full like '1859 N WASHTENAW%' OR prop_address_full like '1859 W DICKENS%' OR prop_address_full like '1861 S HARDING%' OR prop_address_full like '1901 N MOZART%' OR prop_address_full like '1901 W GRANVILLE%' OR prop_address_full like '1904 N HARDING%' OR prop_address_full like '1904 W LARCHMONT%' OR prop_address_full like '1904 W SCHOOL%' OR prop_address_full like '1908 N FRANCISCO%' OR prop_address_full like '1908 N KILDARE%' OR prop_address_full like '1908 W ERIE%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1909 N SHEFFIELD%' OR prop_address_full like '1910 W SCHOOL%' OR prop_address_full like '1911 N FRANCISCO%' OR prop_address_full like '1914 N WASHTENAW%' OR prop_address_full like '1914 W FARRAGUT%' OR prop_address_full like '1915 N KEDZIE%' OR prop_address_full like '1915 W SCHOOL%' OR prop_address_full like '1916 N ROCKWELL%' OR prop_address_full like '1916 W BRADLEY%' OR prop_address_full like '1917 S RIDGEWAY%' OR prop_address_full like '1917 W WELLINGTON%' OR prop_address_full like '1918 N HUMBOLDT%' OR prop_address_full like '1918 W ADDISON%' OR prop_address_full like '1918 W MELROSE%' OR prop_address_full like '1919 N KEDZIE%' OR prop_address_full like '1920 N ROCKWELL%' OR prop_address_full like '1922 N HUMBOLDT%' OR prop_address_full like '1923 N HAMLIN%' OR prop_address_full like '1923 W BRADLEY%' OR prop_address_full like '1925 N KEYSTONE%' OR prop_address_full like '1925 W HURON%' OR prop_address_full like '1926 W SUPERIOR%' OR prop_address_full like '1927 N NORMANDY%' OR prop_address_full like '1933 N KEYSTONE%' OR prop_address_full like '1933 W BELLE PLAINE%' OR prop_address_full like '1934 N HUDSON%' OR prop_address_full like '1935 N KEDZIE%' OR prop_address_full like '1936 W BELLE PLAINE%' OR prop_address_full like '1938 N HOYNE%' OR prop_address_full like '1938 W EDDY%' OR prop_address_full like '1939 W POTOMAC%' OR prop_address_full like '1940 W SCHOOL%' OR prop_address_full like '1941 N HARDING%' OR prop_address_full like '1941 N MONTICELLO%' OR prop_address_full like '1943 W BALMORAL%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '1952 N HOWE%' OR prop_address_full like '1953 W BALMORAL%' OR prop_address_full like '1956 W FLETCHER%' OR prop_address_full like '1961 W SCHILLER%' OR prop_address_full like '2008 W ADDISON%' OR prop_address_full like '2010 W WILSON%' OR prop_address_full like '2014 W BERTEAU%' OR prop_address_full like '2014 W FOSTER%' OR prop_address_full like '2015 W SCHOOL%' OR prop_address_full like '2016 W SUPERIOR%' OR prop_address_full like '2020 W SUPERIOR%' OR prop_address_full like '2023 N ALBANY%' OR prop_address_full like '2023 N RACINE%' OR prop_address_full like '2023 W POTOMAC%' OR prop_address_full like '2025 N RACINE%' OR prop_address_full like '2027 W FARRAGUT%' OR prop_address_full like '2029 W CORTLAND%' OR prop_address_full like '2035 W EVERGREEN%' OR prop_address_full like '2035 W LELAND%' OR prop_address_full like '2035 W MONTROSE%' OR prop_address_full like '2035 W SCHOOL%' OR prop_address_full like '2036 W MELROSE%' OR prop_address_full like '2037 W HADDON%' OR prop_address_full like '2038 N HONORE%' OR prop_address_full like '2039 W POTOMAC%' OR prop_address_full like '2042 W WALTON%' OR prop_address_full like '2046 W AUGUSTA%' OR prop_address_full like '2051 W BERWYN%' OR prop_address_full like '2053 W MONTROSE%' OR prop_address_full like '2056 W BERWYN%' OR prop_address_full like '2056 W SUMMERDALE%' OR prop_address_full like '2057 N SHEFFIELD%' OR prop_address_full like '2058 W HUTCHINSON%' OR prop_address_full like '2059 W 19TH%' OR prop_address_full like '2101 W EVERGREEN%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2109 W EASTWOOD%' OR prop_address_full like '2110 N WESTERN%' OR prop_address_full like '2111 W AUGUSTA%' OR prop_address_full like '2114 W AUGUSTA%' OR prop_address_full like '2115 W 19TH%' OR prop_address_full like '2115 W ARTHUR%' OR prop_address_full like '2115 W BERTEAU%' OR prop_address_full like '2119 W BARRY%' OR prop_address_full like '2119 W POTOMAC%' OR prop_address_full like '2120 S FAIRFIELD%' OR prop_address_full like '2121 W THOMAS%' OR prop_address_full like '2122 W SCHILLER%' OR prop_address_full like '2126 W CUYLER%' OR prop_address_full like '2126 W POTOMAC%' OR prop_address_full like '2127 W LE MOYNE%' OR prop_address_full like '2128 N DAMEN%' OR prop_address_full like '2128 W EASTWOOD%' OR prop_address_full like '2128 W LELAND%' OR prop_address_full like '2130 W BERTEAU%' OR prop_address_full like '2131 W HADDON%' OR prop_address_full like '2133 W EVERGREEN%' OR prop_address_full like '2134 N KEELER%' OR prop_address_full like '2134 S MARSHALL%' OR prop_address_full like '2140 N DAYTON%' OR prop_address_full like '2140 W BERTEAU%' OR prop_address_full like '2143 W BERTEAU%' OR prop_address_full like '2146 W PIERCE%' OR prop_address_full like '2147 W DICKENS%' OR prop_address_full like '2150 N KIMBALL%' OR prop_address_full like '2154 W FOSTER%' OR prop_address_full like '2154 W POTOMAC%' OR prop_address_full like '2155 W POTOMAC%' OR prop_address_full like '2156 W ERIE%' OR prop_address_full like '2156 W PIERCE%' OR prop_address_full like '2157 N ROCKWELL%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2159 W EVERGREEN%' OR prop_address_full like '2171 W WILSON%' OR prop_address_full like '2175 N MAPLEWOOD%' OR prop_address_full like '2202 N CENTRAL PARK%' OR prop_address_full like '2203 N TALMAN%' OR prop_address_full like '2203 W GIDDINGS%' OR prop_address_full like '2204 N KEDZIE%' OR prop_address_full like '2205 W TOUHY%' OR prop_address_full like '2206 W WAVELAND%' OR prop_address_full like '2208 N TALMAN%' OR prop_address_full like '2210 N KARLOV%' OR prop_address_full like '2211 W WALTON%' OR prop_address_full like '2212 W HOMER%' OR prop_address_full like '2213 W LELAND%' OR prop_address_full like '2214 N MAPLEWOOD%' OR prop_address_full like '2215 S KILDARE%' OR prop_address_full like '2215 W RICE%' OR prop_address_full like '2216 W CULLOM%' OR prop_address_full like '2218 W LELAND%' OR prop_address_full like '2218 W MONROE%' OR prop_address_full like '2219 W FOSTER%' OR prop_address_full like '2219 W LAWRENCE%' OR prop_address_full like '2220 S RIDGEWAY%' OR prop_address_full like '2221 W WARREN%' OR prop_address_full like '2221 W WINNEMAC%' OR prop_address_full like '2222 N FREMONT%' OR prop_address_full like '2223 W 18TH%' OR prop_address_full like '2223 W ADDISON%' OR prop_address_full like '2225 N WAYNE%' OR prop_address_full like '2225 W BERWYN%' OR prop_address_full like '2226 N LOWELL%' OR prop_address_full like '2229 W LELAND%' OR prop_address_full like '2230 N LEAMINGTON%' OR prop_address_full like '2233 N SPAULDING%' OR prop_address_full like '2234 W LELAND%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2235 N KIMBALL%' OR prop_address_full like '2236 W OAKDALE%' OR prop_address_full like '2237 N BISSELL%' OR prop_address_full like '2240 S KEDZIE%' OR prop_address_full like '2241 S CENTRAL PARK%' OR prop_address_full like '2241 W AUGUSTA%' OR prop_address_full like '2242 N SPAULDING%' OR prop_address_full like '2244 S KEELER%' OR prop_address_full like '2245 W BARRY%' OR prop_address_full like '2246 W GIDDINGS%' OR prop_address_full like '2247 S HOMAN%' OR prop_address_full like '2249 W IOWA%' OR prop_address_full like '2250 W AINSLIE%' OR prop_address_full like '2250 W BERWYN%' OR prop_address_full like '2250 W GIDDINGS%' OR prop_address_full like '2252 W WINNEMAC%' OR prop_address_full like '2253 S TRUMBULL%' OR prop_address_full like '2254 N AVERS%' OR prop_address_full like '2254 N SAWYER%' OR prop_address_full like '2254 W FARRAGUT%' OR prop_address_full like '2257 N SAWYER%' OR prop_address_full like '2266 W LELAND%' OR prop_address_full like '230 N SACRAMENTO%' OR prop_address_full like '2305 W WAVELAND%' OR prop_address_full like '2306 S KOLIN%' OR prop_address_full like '2309 N CAMPBELL%' OR prop_address_full like '2309 W 79TH%' OR prop_address_full like '2314 N HAMLIN%' OR prop_address_full like '2314 W GIDDINGS%' OR prop_address_full like '2315 N SPRINGFIELD%' OR prop_address_full like '2316 S LEAVITT%' OR prop_address_full like '2316 W AUGUSTA%' OR prop_address_full like '2317 S CENTRAL PARK%' OR prop_address_full like '2317 W IOWA%' OR prop_address_full like '2318 S HOMAN%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2319 W DICKENS%' OR prop_address_full like '2321 N KOSTNER%' OR prop_address_full like '2321 N RIDGEWAY%' OR prop_address_full like '2322 N SPAULDING%' OR prop_address_full like '2325 N SACRAMENTO%' OR prop_address_full like '2325 W RICE%' OR prop_address_full like '2328 N LAWNDALE%' OR prop_address_full like '2328 W THOMAS%' OR prop_address_full like '2331 N CAMPBELL%' OR prop_address_full like '2333 W MONTANA%' OR prop_address_full like '2334 N HAMLIN%' OR prop_address_full like '2337 N HARDING%' OR prop_address_full like '2337 N SAWYER%' OR prop_address_full like '2338 N HARDING%' OR prop_address_full like '2339 N CAMPBELL%' OR prop_address_full like '2347 W THOMAS%' OR prop_address_full like '235 N MAYFIELD%' OR prop_address_full like '2401 N KEDZIE%' OR prop_address_full like '2406 W GRENSHAW%' OR prop_address_full like '2407 N KEDZIE%' OR prop_address_full like '2412 W BELDEN%' OR prop_address_full like '2413 W BELDEN%' OR prop_address_full like '2414 W MEDILL%' OR prop_address_full like '2415 W CORTLAND%' OR prop_address_full like '2416 N CALIFORNIA%' OR prop_address_full like '2419 N MOZART%' OR prop_address_full like '2420 S DRAKE%' OR prop_address_full like '2421 S DRAKE%' OR prop_address_full like '2423 W MCLEAN%' OR prop_address_full like '2427 S SPRINGFIELD%' OR prop_address_full like '2428 S SPRINGFIELD%' OR prop_address_full like '2428 W BERENICE%' OR prop_address_full like '2429 W BYRON%' OR prop_address_full like '2429 W CORTLAND%' OR prop_address_full like '2429 W DAKIN%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2432 W CORTLAND%' OR prop_address_full like '2435 N DRAKE%' OR prop_address_full like '2436 N ORCHARD%' OR prop_address_full like '2439 N CENTRAL PARK%' OR prop_address_full like '2440 N MOZART%' OR prop_address_full like '2441 W CORTLAND%' OR prop_address_full like '2442 E WILSON%' OR prop_address_full like '2442 W WILSON%' OR prop_address_full like '2443 S KEELER%' OR prop_address_full like '2444 S KEELER%' OR prop_address_full like '2451 N ALBANY%' OR prop_address_full like '2451 N SAWYER%' OR prop_address_full like '2452 N FRANCISCO%' OR prop_address_full like '2457 N MOZART%' OR prop_address_full like '2458 W BELLE PLAINE%' OR prop_address_full like '2458 W WINONA%' OR prop_address_full like '2459 W BERTEAU%' OR prop_address_full like '2476 W HUTCHINSON%' OR prop_address_full like '2500 N SAWYER%' OR prop_address_full like '2500 S SPRINGFIELD%' OR prop_address_full like '2500 W GUNNISON%' OR prop_address_full like '2501 N CENTRAL PARK%' OR prop_address_full like '2501 N RICHMOND%' OR prop_address_full like '2501 N SACRAMENTO%' OR prop_address_full like '2505 N MOZART%' OR prop_address_full like '2505 S HARDING%' OR prop_address_full like '2506 W CULLOM%' OR prop_address_full like '2507 W CATALPA%' OR prop_address_full like '2507 W HUTCHINSON%' OR prop_address_full like '2508 N SAWYER%' OR prop_address_full like '2509 N TALMAN%' OR prop_address_full like '2511 W AINSLIE%' OR prop_address_full like '2511 W EASTWOOD%' OR prop_address_full like '2512 N MOZART%' OR prop_address_full like '2513 N SPAULDING%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2515 W CHARLESTON%' OR prop_address_full like '2516 W LYNDALE%' OR prop_address_full like '2518 N SPAULDING%' OR prop_address_full like '2519 W CHARLESTON%' OR prop_address_full like '2520 N MOZART%' OR prop_address_full like '2522 W CHARLESTON%' OR prop_address_full like '2524 N KIMBALL%' OR prop_address_full like '2525 W BELDEN%' OR prop_address_full like '2525 W HUTCHINSON%' OR prop_address_full like '2525 W LELAND%' OR prop_address_full like '2527 N NORDICA%' OR prop_address_full like '2527 W AINSLIE%' OR prop_address_full like '2527 W ARGYLE%' OR prop_address_full like '2527 W GUNNISON%' OR prop_address_full like '2527 W LYNDALE%' OR prop_address_full like '2527 W PALMER%' OR prop_address_full like '2527 W SHAKESPEARE%' OR prop_address_full like '2530 N ROCKWELL%' OR prop_address_full like '2535 W GLENLAKE%' OR prop_address_full like '2536 W HURON%' OR prop_address_full like '2540 W ARGYLE%' OR prop_address_full like '2541 W ARGYLE%' OR prop_address_full like '2542 E 73RD%' OR prop_address_full like '2542 W CULLOM%' OR prop_address_full like '2543 W HOMER%' OR prop_address_full like '2544 S LOWE%' OR prop_address_full like '2545 N MONTICELLO%' OR prop_address_full like '2547 W HOMER%' OR prop_address_full like '2549 W LOGAN%' OR prop_address_full like '2604 N WAYNE%' OR prop_address_full like '2611 W JACKSON%' OR prop_address_full like '2612 W ARMITAGE%' OR prop_address_full like '2613 W CORTLAND%' OR prop_address_full like '2619 N KIMBALL%' OR prop_address_full like '2620 N ALBANY%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2620 N MOZART%' OR prop_address_full like '2621 W HOMER%' OR prop_address_full like '2625 S KARLOV%' OR prop_address_full like '2628 W AGATITE%' OR prop_address_full like '2629 W WINNEMAC%' OR prop_address_full like '2630 W WINNEMAC%' OR prop_address_full like '2631 W RICE%' OR prop_address_full like '2637 W WINONA%' OR prop_address_full like '2638 N ALBANY%' OR prop_address_full like '2639 N MOZART%' OR prop_address_full like '2641 W WINNEMAC%' OR prop_address_full like '2642 W FARRAGUT%' OR prop_address_full like '2643 W 43RD%' OR prop_address_full like '2644 W WELLINGTON%' OR prop_address_full like '2646 N SAWYER%' OR prop_address_full like '2649 N ALBANY%' OR prop_address_full like '2650 N SAWYER%' OR prop_address_full like '2650 S KEDVALE%' OR prop_address_full like '2650 S KILDARE%' OR prop_address_full like '2652 W 22ND%' OR prop_address_full like '2655 N MOZART%' OR prop_address_full like '2659 N CENTRAL PARK%' OR prop_address_full like '2701 N FRANCISCO%' OR prop_address_full like '2701 N SACRAMENTO%' OR prop_address_full like '2701 N WHIPPLE%' OR prop_address_full like '2703 W ARDMORE%' OR prop_address_full like '2704 W ARGYLE%' OR prop_address_full like '2706 N FRANCISCO%' OR prop_address_full like '2707 N CENTRAL PARK%' OR prop_address_full like '2709 N SACRAMENTO%' OR prop_address_full like '2712 N MOZART%' OR prop_address_full like '2713 N DRAKE%' OR prop_address_full like '2713 W BERWYN%' OR prop_address_full like '2714 N KIMBALL%' OR prop_address_full like '2714 W % HELEN%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2714 W AINSLIE%' OR prop_address_full like '2714 W GLADYS%' OR prop_address_full like '2715 W ADAMS%' OR prop_address_full like '2719 W % GEORGES%' OR prop_address_full like '2720 W CERMAK%' OR prop_address_full like '2721 N MONTICELLO%' OR prop_address_full like '2724 N ARTESIAN%' OR prop_address_full like '2725 N % LOUIS%' OR prop_address_full like '2725 N DRAKE%' OR prop_address_full like '2725 N FRANCISCO%' OR prop_address_full like '2726 W ADAMS%' OR prop_address_full like '2727 W BERWYN%' OR prop_address_full like '2731 W % GEORGES%' OR prop_address_full like '2734 W GREGORY%' OR prop_address_full like '2735 W WASHINGTON%' OR prop_address_full like '2737 W CORTEZ%' OR prop_address_full like '2739 N ARTESIAN%' OR prop_address_full like '2740 N FRANCISCO%' OR prop_address_full like '2740 W CATALPA%' OR prop_address_full like '2740 W WARREN%' OR prop_address_full like '2745 S PRINCETON%' OR prop_address_full like '2745 W WASHINGTON%' OR prop_address_full like '2748 N TROY%' OR prop_address_full like '2749 N TROY%' OR prop_address_full like '2750 W FRANCIS%' OR prop_address_full like '2759 S LAWNDALE%' OR prop_address_full like '2806 S RIDGEWAY%' OR prop_address_full like '2814 N DAWSON%' OR prop_address_full like '2818 W FLETCHER%' OR prop_address_full like '2826 N SAWYER%' OR prop_address_full like '2827 S % LOUIS%' OR prop_address_full like '2830 S CENTRAL PARK%' OR prop_address_full like '2833 N WHIPPLE%' OR prop_address_full like '2838 N SAWYER%' OR prop_address_full like '2840 W MCLEAN%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2843 N MILDRED%' OR prop_address_full like '2843 W FLETCHER%' OR prop_address_full like '2845 W FLETCHER%' OR prop_address_full like '2846 W 39TH%' OR prop_address_full like '2847 W WARREN%' OR prop_address_full like '2849 W 25TH%' OR prop_address_full like '2853 W SHAKESPEARE%' OR prop_address_full like '2854 W DICKENS%' OR prop_address_full like '2855 N TROY%' OR prop_address_full like '2857 W 39TH%' OR prop_address_full like '2858 W 23RD%' OR prop_address_full like '2865 W MCLEAN%' OR prop_address_full like '2868 W MCLEAN%' OR prop_address_full like '2901 W WILCOX%' OR prop_address_full like '2903 W BELDEN%' OR prop_address_full like '2906 N HARDING%' OR prop_address_full like '2907 W WASHINGTON%' OR prop_address_full like '2908 N WOODARD%' OR prop_address_full like '2910 N MOODY%' OR prop_address_full like '2917 W 24TH%' OR prop_address_full like '2917 W MCLEAN%' OR prop_address_full like '2920 W ALTGELD%' OR prop_address_full like '2920 W PALMER%' OR prop_address_full like '2921 N SPAULDING%' OR prop_address_full like '2923 N WISNER%' OR prop_address_full like '2924 W NELSON%' OR prop_address_full like '2925 W BELDEN%' OR prop_address_full like '2927 N SACRAMENTO%' OR prop_address_full like '2930 N ALBANY%' OR prop_address_full like '2930 N ALLEN%' OR prop_address_full like '2932 N HOYNE%' OR prop_address_full like '2935 N KEDZIE%' OR prop_address_full like '2935 W WALNUT%' OR prop_address_full like '2943 N GRESHAM%' OR prop_address_full like '2944 N DAWSON%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '2944 N SACRAMENTO%' OR prop_address_full like '2945 N RIDGEWAY%' OR prop_address_full like '2947 W CORTLAND%' OR prop_address_full like '2951 N DAWSON%' OR prop_address_full like '2952 W BELDEN%' OR prop_address_full like '2954 W JACKSON%' OR prop_address_full like '2955 W WILCOX%' OR prop_address_full like '2956 W JACKSON%' OR prop_address_full like '2958 W NELSON%' OR prop_address_full like '3000 N RACINE%' OR prop_address_full like '3000 S KARLOV%' OR prop_address_full like '3001 N SAWYER%' OR prop_address_full like '3008 N CLYBOURN%' OR prop_address_full like '3008 W GEORGE%' OR prop_address_full like '3009 N WHIPPLE%' OR prop_address_full like '3010 N ALBANY%' OR prop_address_full like '3010 N CHRISTIANA%' OR prop_address_full like '3012 N CHRISTIANA%' OR prop_address_full like '3014 N RACINE%' OR prop_address_full like '3016 W 40TH%' OR prop_address_full like '3017 W BELDEN%' OR prop_address_full like '3017 W GEORGE%' OR prop_address_full like '3018 N WHIPPLE%' OR prop_address_full like '3019 W FULLERTON%' OR prop_address_full like '3020 W MEDILL%' OR prop_address_full like '3021 N DAVLIN%' OR prop_address_full like '3025 N SOUTHPORT%' OR prop_address_full like '3035 W WASHINGTON%' OR prop_address_full like '3036 N GRESHAM%' OR prop_address_full like '3039 N GRESHAM%' OR prop_address_full like '3040 N DRAKE%' OR prop_address_full like '3040 W MEDILL%' OR prop_address_full like '3040 W THORNDALE%' OR prop_address_full like '3041 W FULLERTON%' OR prop_address_full like '3043 E 97TH%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '3043 W CORTLAND%' OR prop_address_full like '3043 W LYNDALE%' OR prop_address_full like '3044 N AVERS%' OR prop_address_full like '3051 W LELAND%' OR prop_address_full like '3053 N SAWYER%' OR prop_address_full like '3057 N TROY%' OR prop_address_full like '3078 N HAUSSEN%' OR prop_address_full like '3078 W PALMER%' OR prop_address_full like '310 E 50TH%' OR prop_address_full like '3104 N DAVLIN%' OR prop_address_full like '3105 W DIVERSEY%' OR prop_address_full like '3106 W FULLERTON%' OR prop_address_full like '3107 N NEVA%' OR prop_address_full like '3107 W BELDEN%' OR prop_address_full like '3108 W LEXINGTON%' OR prop_address_full like '3109 W LEXINGTON%' OR prop_address_full like '3114 N SAWYER%' OR prop_address_full like '3115 N % LOUIS%' OR prop_address_full like '3116 N CLIFTON%' OR prop_address_full like '3116 W LOGAN%' OR prop_address_full like '3117 N RACINE%' OR prop_address_full like '3119 N RACINE%' OR prop_address_full like '3119 W MOFFAT%' OR prop_address_full like '3120 N SEMINARY%' OR prop_address_full like '3125 N BERNARD%' OR prop_address_full like '3127 N MONTICELLO%' OR prop_address_full like '3130 N KIMBALL%' OR prop_address_full like '3132 N BERNARD%' OR prop_address_full like '3134 W 15TH%' OR prop_address_full like '3139 N FRANCISCO%' OR prop_address_full like '3144 N RIDGEWAY%' OR prop_address_full like '3144 W DIVERSEY%' OR prop_address_full like '3145 N CLIFTON%' OR prop_address_full like '3147 N KIMBALL%' OR prop_address_full like '3148 S GILES%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '315 N LOTUS%' OR prop_address_full like '3156 N CENTRAL PARK%' OR prop_address_full like '3159 W WASHINGTON%' OR prop_address_full like '321 W 60TH%' OR prop_address_full like '3213 W DIVERSEY%' OR prop_address_full like '3214 W PALMER%' OR prop_address_full like '3216 S RIDGEWAY%' OR prop_address_full like '322 S CALIFORNIA%' OR prop_address_full like '3220 W LEXINGTON%' OR prop_address_full like '3223 N SHEFFIELD%' OR prop_address_full like '3228 W HIRSCH%' OR prop_address_full like '3232 W CRYSTAL%' OR prop_address_full like '3234 W WASHINGTON%' OR prop_address_full like '3237 S OAKLEY%' OR prop_address_full like '324 N MENARD%' OR prop_address_full like '3243 E 136TH%' OR prop_address_full like '3244 W DIVERSEY%' OR prop_address_full like '3246 S HAMLIN%' OR prop_address_full like '3247 N CENTRAL PARK%' OR prop_address_full like '3248 W WARNER%' OR prop_address_full like '3250 W BELLE PLAINE%' OR prop_address_full like '3250 W PALMER%' OR prop_address_full like '3251 W EASTWOOD%' OR prop_address_full like '3253 N TROY%' OR prop_address_full like '3254 N DRAKE%' OR prop_address_full like '3254 N KENNETH%' OR prop_address_full like '3256 N LAKEWOOD%' OR prop_address_full like '3256 N SEMINARY%' OR prop_address_full like '3256 W WILSON%' OR prop_address_full like '3266 W PALMER%' OR prop_address_full like '3270 W WRIGHTWOOD%' OR prop_address_full like '33 S MAYFIELD%' OR prop_address_full like '3300 N RACINE%' OR prop_address_full like '3301 N CLAREMONT%' OR prop_address_full like '3310 W EASTWOOD%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '3312 N DRAKE%' OR prop_address_full like '3318 N TROY%' OR prop_address_full like '3318 W CULLOM%' OR prop_address_full like '3318 W WILSON%' OR prop_address_full like '3329 W CUYLER%' OR prop_address_full like '333 S LEAVITT%' OR prop_address_full like '3339 W ADAMS%' OR prop_address_full like '3340 N LAKEWOOD%' OR prop_address_full like '3342 W CRYSTAL%' OR prop_address_full like '3343 N SHEFFIELD%' OR prop_address_full like '3346 E 91ST%' OR prop_address_full like '3348 W POLK%' OR prop_address_full like '3355 N SPRINGFIELD%' OR prop_address_full like '3355 W HURON%' OR prop_address_full like '340 S HOMAN%' OR prop_address_full like '3401 N TROY%' OR prop_address_full like '3406 N KEELER%' OR prop_address_full like '3408 N ALBANY%' OR prop_address_full like '3409 W FULTON%' OR prop_address_full like '3410 N RIDGEWAY%' OR prop_address_full like '3411 N KEDZIE%' OR prop_address_full like '3412 W 13TH%' OR prop_address_full like '3419 N GREENVIEW%' OR prop_address_full like '3421 N AVERS%' OR prop_address_full like '3422 N DAMEN%' OR prop_address_full like '3422 W MELROSE%' OR prop_address_full like '3422 W SCHUBERT%' OR prop_address_full like '3423 W LYNDALE%' OR prop_address_full like '3425 N LEAVITT%' OR prop_address_full like '3426 N JANSSEN%' OR prop_address_full like '3430 N BELL%' OR prop_address_full like '3430 W FLOURNOY%' OR prop_address_full like '3431 S BELL%' OR prop_address_full like '3432 W PALMER%' OR prop_address_full like '3434 W SCHUBERT%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '3444 N HALSTED%' OR prop_address_full like '3445 N OAKLEY%' OR prop_address_full like '3446 N OAKLEY%' OR prop_address_full like '3449 W LE MOYNE%' OR prop_address_full like '3450 N TROY%' OR prop_address_full like '3456 N CLAREMONT%' OR prop_address_full like '350 W 60TH%' OR prop_address_full like '3500 N OAKLEY%' OR prop_address_full like '3507 W LYNDALE%' OR prop_address_full like '3508 W MEDILL%' OR prop_address_full like '3509 N SHEFFIELD%' OR prop_address_full like '3511 N LEAVITT%' OR prop_address_full like '3515 N SHEFFIELD%' OR prop_address_full like '3521 N SEELEY%' OR prop_address_full like '3521 N WILTON%' OR prop_address_full like '3521 W BELDEN%' OR prop_address_full like '3522 N LEAVITT%' OR prop_address_full like '3523 N CLAREMONT%' OR prop_address_full like '3523 N OAKLEY%' OR prop_address_full like '3524 W 78TH%' OR prop_address_full like '3526 N HALSTED%' OR prop_address_full like '3528 W BELDEN%' OR prop_address_full like '3530 N SEELEY%' OR prop_address_full like '3530 W DICKENS%' OR prop_address_full like '3531 N HAMILTON%' OR prop_address_full like '3535 N HAMILTON%' OR prop_address_full like '3537 W WOLFRAM%' OR prop_address_full like '3538 W 24TH%' OR prop_address_full like '3542 S SEELEY%' OR prop_address_full like '3543 N CLAREMONT%' OR prop_address_full like '3546 W LYNDALE%' OR prop_address_full like '3548 W WRIGHTWOOD%' OR prop_address_full like '3605 N BELL%' OR prop_address_full like '3614 W IRVING PARK%' OR prop_address_full like '3619 N LAKEWOOD%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '3623 N ASHLAND%' OR prop_address_full like '3623 N DRAKE%' OR prop_address_full like '3624 N RACINE%' OR prop_address_full like '3626 W GRENSHAW%' OR prop_address_full like '3626 W POLK%' OR prop_address_full like '3630 N KIMBALL%' OR prop_address_full like '3636 W PALMER%' OR prop_address_full like '3640 N MARSHFIELD%' OR prop_address_full like '3641 N KEDVALE%' OR prop_address_full like '3641 N WILTON%' OR prop_address_full like '3643 W CORTLAND%' OR prop_address_full like '3644 N ALBANY%' OR prop_address_full like '3646 N % LOUIS%' OR prop_address_full like '3646 N MAGNOLIA%' OR prop_address_full like '3647 N SAWYER%' OR prop_address_full like '3649 W MONTROSE%' OR prop_address_full like '3650 W GRENSHAW%' OR prop_address_full like '3651 N ARTESIAN%' OR prop_address_full like '3651 N DAMEN%' OR prop_address_full like '3651 W PALMER%' OR prop_address_full like '3652 S INDIANA%' OR prop_address_full like '3653 N LEAVITT%' OR prop_address_full like '3656 S INDIANA%' OR prop_address_full like '3657 N BERNARD%' OR prop_address_full like '3701 N SPAULDING%' OR prop_address_full like '3707 W MCLEAN%' OR prop_address_full like '3708 N SAWYER%' OR prop_address_full like '3720 N RACINE%' OR prop_address_full like '3724 N BOSWORTH%' OR prop_address_full like '3724 W SUNNYSIDE%' OR prop_address_full like '3726 N RACINE%' OR prop_address_full like '3727 W SUNNYSIDE%' OR prop_address_full like '3734 W LYNDALE%' OR prop_address_full like '3736 W DIVERSEY%' OR prop_address_full like '3737 N SAWYER%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '3740 N KOSTNER%' OR prop_address_full like '3742 W DIVERSEY%' OR prop_address_full like '3744 N RACINE%' OR prop_address_full like '3748 N MAGNOLIA%' OR prop_address_full like '3748 N RACINE%' OR prop_address_full like '3751 N LAKEWOOD%' OR prop_address_full like '3751 N MARSHFIELD%' OR prop_address_full like '3754 N % LOUIS%' OR prop_address_full like '3755 N GREENVIEW%' OR prop_address_full like '3755 W DIVERSEY%' OR prop_address_full like '3759 N JANSSEN%' OR prop_address_full like '3801 W LELAND%' OR prop_address_full like '3806 S CALUMET%' OR prop_address_full like '3810 N HERMITAGE%' OR prop_address_full like '3810 N KENMORE%' OR prop_address_full like '3812 N HERMITAGE%' OR prop_address_full like '3812 N WAYNE%' OR prop_address_full like '3814 N JANSSEN%' OR prop_address_full like '3815 W 18TH%' OR prop_address_full like '3818 N DAMEN%' OR prop_address_full like '3820 W GRENSHAW%' OR prop_address_full like '3821 W FLOURNOY%' OR prop_address_full like '3823 N SPAULDING%' OR prop_address_full like '3828 N CLAREMONT%' OR prop_address_full like '3831 N SACRAMENTO%' OR prop_address_full like '3833 N OAKLEY%' OR prop_address_full like '3834 N KIMBALL%' OR prop_address_full like '3837 N CLAREMONT%' OR prop_address_full like '3839 S WINCHESTER%' OR prop_address_full like '3839 W FLOURNOY%' OR prop_address_full like '3844 N HERMITAGE%' OR prop_address_full like '3845 N KENMORE%' OR prop_address_full like '3852 W CORNELIA%' OR prop_address_full like '3853 N DAMEN%' OR prop_address_full like '3853 N JANSSEN%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '3858 W W END%' OR prop_address_full like '3914 W ALTGELD%' OR prop_address_full like '3917 N SPAULDING%' OR prop_address_full like '3919 N BERNARD%' OR prop_address_full like '3921 N % LOUIS%' OR prop_address_full like '3929 W GRENSHAW%' OR prop_address_full like '3933 N HERMITAGE%' OR prop_address_full like '3934 W LELAND%' OR prop_address_full like '3935 N SEELEY%' OR prop_address_full like '3939 N KENNETH%' OR prop_address_full like '3939 N TROY%' OR prop_address_full like '3940 N % LOUIS%' OR prop_address_full like '4015 N PAULINA%' OR prop_address_full like '4018 N PAULINA%' OR prop_address_full like '4020 N HERMITAGE%' OR prop_address_full like '4026 N WHIPPLE%' OR prop_address_full like '4027 N PAULINA%' OR prop_address_full like '4028 S DR MARTIN LUTHER KING JR%' OR prop_address_full like '4029 W 25TH%' OR prop_address_full like '4033 N BROADWAY%' OR prop_address_full like '4033 S VINCENNES%' OR prop_address_full like '4040 W LEXINGTON%' OR prop_address_full like '4042 N BERNARD%' OR prop_address_full like '4043 N TROY%' OR prop_address_full like '4043 W CULLERTON%' OR prop_address_full like '4044 W 21ST%' OR prop_address_full like '4049 N BROADWAY%' OR prop_address_full like '4052 S RICHMOND%' OR prop_address_full like '4057 N OAKLEY%' OR prop_address_full like '4101 N MONTICELLO%' OR prop_address_full like '4106 N OAKLEY%' OR prop_address_full like '4113 N ASHLAND%' OR prop_address_full like '4113 N DAMEN%' OR prop_address_full like '4122 W 79TH%' OR prop_address_full like '4125 N CAMPBELL%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '4126 W 24TH%' OR prop_address_full like '4129 N % LOUIS%' OR prop_address_full like '4137 N BERNARD%' OR prop_address_full like '4140 N DAMEN%' OR prop_address_full like '4149 W GRENSHAW%' OR prop_address_full like '4150 W BELDEN%' OR prop_address_full like '4155 W FIFTH%' OR prop_address_full like '4156 W FIFTH%' OR prop_address_full like '4157 N CLAREMONT%' OR prop_address_full like '4212 N KIMBALL%' OR prop_address_full like '4216 N DAMEN%' OR prop_address_full like '4221 N SAWYER%' OR prop_address_full like '4224 W GRENSHAW%' OR prop_address_full like '4235 N LEAVITT%' OR prop_address_full like '4240 N MONTICELLO%' OR prop_address_full like '4243 N DAMEN%' OR prop_address_full like '4245 N BELL%' OR prop_address_full like '4247 N DAMEN%' OR prop_address_full like '4249 N MONTICELLO%' OR prop_address_full like '4254 N DAMEN%' OR prop_address_full like '4259 N LAWNDALE%' OR prop_address_full like '427 W 61ST%' OR prop_address_full like '4300 N KIMBALL%' OR prop_address_full like '4302 W MONROE%' OR prop_address_full like '4304 N CENTRAL PARK%' OR prop_address_full like '4310 N KEYSTONE%' OR prop_address_full like '4315 N OAKLEY%' OR prop_address_full like '4318 N LEAVITT%' OR prop_address_full like '4320 N WINCHESTER%' OR prop_address_full like '4322 N LEAVITT%' OR prop_address_full like '4329 N ASHLAND%' OR prop_address_full like '4330 N MOZART%' OR prop_address_full like '4334 N WINCHESTER%' OR prop_address_full like '4338 N KIMBALL%' OR prop_address_full like '4350 S ROCKWELL%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '4378 W 25TH%' OR prop_address_full like '4400 N SEELEY%' OR prop_address_full like '4407 N DAMEN%' OR prop_address_full like '4414 N WOLCOTT%' OR prop_address_full like '4415 N CENTRAL PARK%' OR prop_address_full like '4415 N DRAKE%' OR prop_address_full like '4419 N DRAKE%' OR prop_address_full like '4419 S ELLIS%' OR prop_address_full like '4425 N % LOUIS%' OR prop_address_full like '4425 N WINCHESTER%' OR prop_address_full like '4426 N % LOUIS%' OR prop_address_full like '4427 N HAMILTON%' OR prop_address_full like '4431 N RACINE%' OR prop_address_full like '4434 W DEMING%' OR prop_address_full like '4436 N % LOUIS%' OR prop_address_full like '4442 N MAPLEWOOD%' OR prop_address_full like '4447 N SPRINGFIELD%' OR prop_address_full like '4450 S UNIVERSITY%' OR prop_address_full like '4454 N SAWYER%' OR prop_address_full like '4461 S ELLIS%' OR prop_address_full like '4505 S INDIANA%' OR prop_address_full like '4510 N ARTESIAN%' OR prop_address_full like '4514 N HERMITAGE%' OR prop_address_full like '4514 N LEAVITT%' OR prop_address_full like '4514 S WESTERN%' OR prop_address_full like '4516 N CHRISTIANA%' OR prop_address_full like '4518 N CENTRAL PARK%' OR prop_address_full like '4520 N DOVER%' OR prop_address_full like '4523 W DEMING%' OR prop_address_full like '4524 N CENTRAL PARK%' OR prop_address_full like '4529 S FRANCISCO%' OR prop_address_full like '4536 W CORNELIA%' OR prop_address_full like '4613 N DAMEN%' OR prop_address_full like '4622 S WOODLAWN%' OR prop_address_full like '4624 S TALMAN%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '4626 N ASHLAND%' OR prop_address_full like '4637 S HALSTED%' OR prop_address_full like '4638 W WAVELAND%' OR prop_address_full like '4641 N SPRINGFIELD%' OR prop_address_full like '4648 N PAULINA%' OR prop_address_full like '4656 N PAULINA%' OR prop_address_full like '4706 N % LOUIS%' OR prop_address_full like '4707 N TALMAN%' OR prop_address_full like '4709 N CAMPBELL%' OR prop_address_full like '4710 N CAMPBELL%' OR prop_address_full like '4714 W BYRON%' OR prop_address_full like '4716 W BYRON%' OR prop_address_full like '4722 N CAMPBELL%' OR prop_address_full like '4725 N DRAKE%' OR prop_address_full like '4726 N ARTESIAN%' OR prop_address_full like '4731 N % LOUIS%' OR prop_address_full like '4733 N WASHTENAW%' OR prop_address_full like '4734 N CENTRAL PARK%' OR prop_address_full like '4736 W ADDISON%' OR prop_address_full like '4738 N HERMITAGE%' OR prop_address_full like '4739 S WABASH%' OR prop_address_full like '4813 S PRAIRIE%' OR prop_address_full like '4814 S DR MARTIN LUTHER KING JR%' OR prop_address_full like '4818 N MAGNOLIA%' OR prop_address_full like '4825 N OAKLEY%' OR prop_address_full like '4826 N WOLCOTT%' OR prop_address_full like '4834 N MAGNOLIA%' OR prop_address_full like '4841 N ASHLAND%' OR prop_address_full like '4842 N CLAREMONT%' OR prop_address_full like '4842 N HOYNE%' OR prop_address_full like '4850 N MAGNOLIA%' OR prop_address_full like '4852 N WASHTENAW%' OR prop_address_full like '4856 N WINCHESTER%' OR prop_address_full like '4856 W DIVERSEY%' OR prop_address_full like '4873 N WINTHROP%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '4884 N HERMITAGE%' OR prop_address_full like '4890 N HERMITAGE%' OR prop_address_full like '4908 N ROCKWELL%' OR prop_address_full like '4912 N HOYNE%' OR prop_address_full like '4914 N ROCKWELL%' OR prop_address_full like '4918 N CHRISTIANA%' OR prop_address_full like '4919 N TALMAN%' OR prop_address_full like '4923 N KEDZIE%' OR prop_address_full like '4927 N KEDZIE%' OR prop_address_full like '4928 N FRANCISCO%' OR prop_address_full like '4928 N MOZART%' OR prop_address_full like '4934 W VAN BUREN%' OR prop_address_full like '4940 N CALIFORNIA%' OR prop_address_full like '4942 W HARRISON%' OR prop_address_full like '4944 S MICHIGAN%' OR prop_address_full like '4946 N HOYNE%' OR prop_address_full like '4949 N OAKLEY%' OR prop_address_full like '4949 S WABASH%' OR prop_address_full like '4951 W MEDILL%' OR prop_address_full like '5005 W CHICAGO%' OR prop_address_full like '5007 N DAMEN%' OR prop_address_full like '5014 N ROCKWELL%' OR prop_address_full like '5016 N ALBANY%' OR prop_address_full like '5017 N HERMITAGE%' OR prop_address_full like '5028 N MOZART%' OR prop_address_full like '5030 W ROSCOE%' OR prop_address_full like '5039 W WAVELAND%' OR prop_address_full like '5043 N TROY%' OR prop_address_full like '5049 N TROY%' OR prop_address_full like '5051 N OAKLEY%' OR prop_address_full like '506 W ENGLEWOOD%' OR prop_address_full like '5108 W ALTGELD%' OR prop_address_full like '511 W 62ND%' OR prop_address_full like '5120 N WOLCOTT%' OR prop_address_full like '5140 S WOODLAWN%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '5147 S PRAIRIE%' OR prop_address_full like '5150 S CALUMET%' OR prop_address_full like '519 N MAY%' OR prop_address_full like '5200 N WINTHROP%' OR prop_address_full like '5201 N LAKEWOOD%' OR prop_address_full like '5207 N MAGNOLIA%' OR prop_address_full like '5257 N MAGNOLIA%' OR prop_address_full like '529 N WOOD%' OR prop_address_full like '5300 N MAGNOLIA%' OR prop_address_full like '5304 N ASHLAND%' OR prop_address_full like '5321 W JACKSON%' OR prop_address_full like '5332 S WOODLAWN%' OR prop_address_full like '5335 N MAGNOLIA%' OR prop_address_full like '5339 N GLENWOOD%' OR prop_address_full like '5353 N WAYNE%' OR prop_address_full like '5359 N GLENWOOD%' OR prop_address_full like '5401 N WINTHROP%' OR prop_address_full like '541 N LAWNDALE%' OR prop_address_full like '5411 N CAMPBELL%' OR prop_address_full like '5414 N PAULINA%' OR prop_address_full like '5415 N WAYNE%' OR prop_address_full like '5417 N ASHLAND%' OR prop_address_full like '5418 N ARTESIAN%' OR prop_address_full like '5426 W JACKSON%' OR prop_address_full like '5430 N WINTHROP%' OR prop_address_full like '5432 N CAMPBELL%' OR prop_address_full like '5433 N CAMPBELL%' OR prop_address_full like '5438 N PAULINA%' OR prop_address_full like '5439 N CAMPBELL%' OR prop_address_full like '544 W 87TH%' OR prop_address_full like '5455 N GLENWOOD%' OR prop_address_full like '547 E 60TH%' OR prop_address_full like '5507 W ADAMS%' OR prop_address_full like '5513 N GLENWOOD%' OR prop_address_full like '5517 N GLENWOOD%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '5519 W CONGRESS%' OR prop_address_full like '5522 N GLENWOOD%' OR prop_address_full like '5530 N ARTESIAN%' OR prop_address_full like '5548 N WAYNE%' OR prop_address_full like '5554 W EDMUNDS%' OR prop_address_full like '5600 S MICHIGAN%' OR prop_address_full like '5625 N MOZART%' OR prop_address_full like '5627 N WAYNE%' OR prop_address_full like '5639 N ARTESIAN%' OR prop_address_full like '5651 W GOODMAN%' OR prop_address_full like '5679 N RIDGE%' OR prop_address_full like '5706 N WASHTENAW%' OR prop_address_full like '5710 N HERMITAGE%' OR prop_address_full like '5716 S HARPER%' OR prop_address_full like '5731 N WASHTENAW%' OR prop_address_full like '5733 W SUPERIOR%' OR prop_address_full like '5737 N TALMAN%' OR prop_address_full like '5737 N WASHTENAW%' OR prop_address_full like '5741 N WASHTENAW%' OR prop_address_full like '5748 N WASHTENAW%' OR prop_address_full like '5800 N MAPLEWOOD%' OR prop_address_full like '5801 N RICHMOND%' OR prop_address_full like '5801 N WASHTENAW%' OR prop_address_full like '5803 N RIDGE%' OR prop_address_full like '5812 S MICHIGAN%' OR prop_address_full like '5820 W RICE%' OR prop_address_full like '5821 N PAULINA%' OR prop_address_full like '5830 N GLENWOOD%' OR prop_address_full like '5842 N ARTESIAN%' OR prop_address_full like '5849 N VIRGINIA%' OR prop_address_full like '5851 N VIRGINIA%' OR prop_address_full like '5852 N ARTESIAN%' OR prop_address_full like '5915 N ARTESIAN%' OR prop_address_full like '5916 N MAPLEWOOD%' OR prop_address_full like '5927 N VIRGINIA%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '5937 N FAIRFIELD%' OR prop_address_full like '5940 N VIRGINIA%' OR prop_address_full like '5963 W WALTON%' OR prop_address_full like '6019 N TALMAN%' OR prop_address_full like '6029 N CAMPBELL%' OR prop_address_full like '6034 N MAPLEWOOD%' OR prop_address_full like '6046 N PAULINA%' OR prop_address_full like '6049 N CLAREMONT%' OR prop_address_full like '6110 N WASHTENAW%' OR prop_address_full like '6118 S CHAMPLAIN%' OR prop_address_full like '6121 S INDIANA%' OR prop_address_full like '6122 N MOZART%' OR prop_address_full like '6128 S INDIANA%' OR prop_address_full like '6135 S VERNON%' OR prop_address_full like '6140 N CAMPBELL%' OR prop_address_full like '6141 N CAMPBELL%' OR prop_address_full like '6148 N TALMAN%' OR prop_address_full like '6204 S INDIANA%' OR prop_address_full like '6209 S MICHIGAN%' OR prop_address_full like '6218 S RHODES%' OR prop_address_full like '6233 S LANGLEY%' OR prop_address_full like '6242 N LAKEWOOD%' OR prop_address_full like '6312 N GLENWOOD%' OR prop_address_full like '6314 N LAKEWOOD%' OR prop_address_full like '6319 N WAYNE%' OR prop_address_full like '6331 N WAYNE%' OR prop_address_full like '634 E 44TH%' OR prop_address_full like '6341 N WAYNE%' OR prop_address_full like '6348 S LANGLEY%' OR prop_address_full like '6353 S LANGLEY%' OR prop_address_full like '6355 N PAULINA%' OR prop_address_full like '636 E 67TH%' OR prop_address_full like '636 N % LOUIS%' OR prop_address_full like '6405 S GREENWOOD%' OR prop_address_full like '6411 S % LAWRENCE%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '6411 S MARYLAND%' OR prop_address_full like '6412 S DREXEL%' OR prop_address_full like '6417 S KENWOOD%' OR prop_address_full like '6418 N LAKEWOOD%' OR prop_address_full like '6431 S RHODES%' OR prop_address_full like '6432 S MINERVA%' OR prop_address_full like '6438 S EBERHART%' OR prop_address_full like '6438 S INGLESIDE%' OR prop_address_full like '6441 N MAGNOLIA%' OR prop_address_full like '6444 N MAGNOLIA%' OR prop_address_full like '6501 S RHODES%' OR prop_address_full like '6505 N BELL%' OR prop_address_full like '6506 S % LAWRENCE%' OR prop_address_full like '6508 S DREXEL%' OR prop_address_full like '6511 S RHODES%' OR prop_address_full like '6520 S EBERHART%' OR prop_address_full like '6550 S % LAWRENCE%' OR prop_address_full like '656 W GORDON%' OR prop_address_full like '656 W MARQUETTE%' OR prop_address_full like '6600 S EVANS%' OR prop_address_full like '6618 S RHODES%' OR prop_address_full like '6620 S MARQUETTE%' OR prop_address_full like '6627 S LANGLEY%' OR prop_address_full like '6629 S HARVARD%' OR prop_address_full like '6632 S RHODES%' OR prop_address_full like '6657 S LOWE%' OR prop_address_full like '6715 S CHAMPLAIN%' OR prop_address_full like '6744 S % LAWRENCE%' OR prop_address_full like '6746 S RACINE%' OR prop_address_full like '6820 S HARPER%' OR prop_address_full like '6824 S LAFAYETTE%' OR prop_address_full like '6827 S LANGLEY%' OR prop_address_full like '6841 W ADDISON%' OR prop_address_full like '6914 N SHERIDAN%' OR prop_address_full like '6915 N ROCKWELL%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '6923 S EUCLID%' OR prop_address_full like '7000 S LAFLIN%' OR prop_address_full like '7026 W DIVERSEY%' OR prop_address_full like '7027 S WENTWORTH%' OR prop_address_full like '7104 S LOOMIS%' OR prop_address_full like '7127 S CONSTANCE%' OR prop_address_full like '7206 S CHAMPLAIN%' OR prop_address_full like '721 W 87TH%' OR prop_address_full like '7217 S HONORE%' OR prop_address_full like '7220 S CONSTANCE%' OR prop_address_full like '7227 S CONSTANCE%' OR prop_address_full like '7232 S ABERDEEN%' OR prop_address_full like '7237 S EMERALD%' OR prop_address_full like '7238 S DR MARTIN LUTHER KING JR%' OR prop_address_full like '7248 S CARPENTER%' OR prop_address_full like '7316 N DAMEN%' OR prop_address_full like '7326 S CLAREMONT%' OR prop_address_full like '733 W 19TH%' OR prop_address_full like '7332 S HARVARD%' OR prop_address_full like '7341 S UNION%' OR prop_address_full like '7342 S SANGAMON%' OR prop_address_full like '7350 S CALIFORNIA%' OR prop_address_full like '7359 W EMERALD%' OR prop_address_full like '7407 W BELMONT%' OR prop_address_full like '7408 S MARYLAND%' OR prop_address_full like '7416 S GREEN%' OR prop_address_full like '7420 S HARVARD%' OR prop_address_full like '7425 S PARNELL%' OR prop_address_full like '7444 S HARVARD%' OR prop_address_full like '7447 S % LAWRENCE%' OR prop_address_full like '745 S KOLMAR%' OR prop_address_full like '746 N TRUMBULL%' OR prop_address_full like '751 N ELIZABETH%' OR prop_address_full like '7526 S LANGLEY%' OR prop_address_full like '7527 N SEELEY%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '7545 S YATES%' OR prop_address_full like '7550 N CLAREMONT%' OR prop_address_full like '7550 S HARVARD%' OR prop_address_full like '7607 S EVANS%' OR prop_address_full like '7609 S MORGAN%' OR prop_address_full like '7615 S MORGAN%' OR prop_address_full like '7635 S ADA%' OR prop_address_full like '7635 S LOOMIS%' OR prop_address_full like '7642 S DAMEN%' OR prop_address_full like '7651 S EMERALD%' OR prop_address_full like '7652 S CORNELL%' OR prop_address_full like '7654 S ABERDEEN%' OR prop_address_full like '7700 S PEORIA%' OR prop_address_full like '7704 S EMERALD%' OR prop_address_full like '7704 S THROOP%' OR prop_address_full like '7704 S UNION%' OR prop_address_full like '7741 S TROY%' OR prop_address_full like '7751 S KOLMAR%' OR prop_address_full like '7810 S WINCHESTER%' OR prop_address_full like '7814 S KEELER%' OR prop_address_full like '7818 S MARQUETTE%' OR prop_address_full like '7823 S MAY%' OR prop_address_full like '7828 S SANGAMON%' OR prop_address_full like '7829 S BISHOP%' OR prop_address_full like '7844 S EMERALD%' OR prop_address_full like '7844 S PEORIA%' OR prop_address_full like '7920 S SANGAMON%' OR prop_address_full like '7926 S PEORIA%' OR prop_address_full like '7930 S LOWE%' OR prop_address_full like '7935 S WOOD%' OR prop_address_full like '7936 S SANGAMON%' OR prop_address_full like '7942 S HARVARD%' OR prop_address_full like '7942 S MAPLEWOOD%' OR prop_address_full like '7942 S PAULINA%' OR prop_address_full like '7945 S EBERHART%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '7945 S PRAIRIE%' OR prop_address_full like '7951 S CARPENTER%' OR prop_address_full like '7959 S LAFLIN%' OR prop_address_full like '8019 S EBERHART%' OR prop_address_full like '8019 S STATE%' OR prop_address_full like '8033 S MORGAN%' OR prop_address_full like '8044 S HERMITAGE%' OR prop_address_full like '8106 S FAIRFIELD%' OR prop_address_full like '8114 S THROOP%' OR prop_address_full like '8123 S GREEN%' OR prop_address_full like '8123 S MORGAN%' OR prop_address_full like '8129 S GREEN%' OR prop_address_full like '8130 S JUSTINE%' OR prop_address_full like '8136 S ADA%' OR prop_address_full like '814 N HERMITAGE%' OR prop_address_full like '8143 S EVANS%' OR prop_address_full like '8147 S SPAULDING%' OR prop_address_full like '816 W AGATITE%' OR prop_address_full like '818 N OAKLEY%' OR prop_address_full like '8200 S PAULINA%' OR prop_address_full like '821 W MONTROSE%' OR prop_address_full like '8220 S EBERHART%' OR prop_address_full like '824 E 48TH%' OR prop_address_full like '824 N OAKLEY%' OR prop_address_full like '8253 S PEORIA%' OR prop_address_full like '827 S LAFLIN%' OR prop_address_full like '8308 S ELIZABETH%' OR prop_address_full like '831 W WOLFRAM%' OR prop_address_full like '8316 S MAY%' OR prop_address_full like '8320 S CARPENTER%' OR prop_address_full like '834 N HOYNE%' OR prop_address_full like '835 N WOLCOTT%' OR prop_address_full like '8353 S PEORIA%' OR prop_address_full like '838 N HERMITAGE%' OR prop_address_full like '839 N WINCHESTER%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '8401 S WOLCOTT%' OR prop_address_full like '841 N DAMEN%' OR prop_address_full like '8429 S BRANDON%' OR prop_address_full like '845 N LAWNDALE%' OR prop_address_full like '845 W LELAND%' OR prop_address_full like '847 W ADDISON%' OR prop_address_full like '847 W AINSLIE%' OR prop_address_full like '849 N DAMEN%' OR prop_address_full like '849 N WINCHESTER%' OR prop_address_full like '849 W LILL%' OR prop_address_full like '852 N HERMITAGE%' OR prop_address_full like '852 N WOLCOTT%' OR prop_address_full like '8557 S BURLEY%' OR prop_address_full like '8557 S LOOMIS%' OR prop_address_full like '858 W LAWRENCE%' OR prop_address_full like '859 N HOYNE%' OR prop_address_full like '8609 S KOLIN%' OR prop_address_full like '8613 S MARSHFIELD%' OR prop_address_full like '8631 S WINCHESTER%' OR prop_address_full like '8705 S SAGINAW%' OR prop_address_full like '8720 S BISHOP%' OR prop_address_full like '8755 S HOUSTON%' OR prop_address_full like '8802 S PARNELL%' OR prop_address_full like '8827 S LOWE%' OR prop_address_full like '8942 S HOUSTON%' OR prop_address_full like '901 W WRIGHTWOOD%' OR prop_address_full like '9017 S ADA%' OR prop_address_full like '903 W ADDISON%' OR prop_address_full like '904 W BARRY%' OR prop_address_full like '905 W CARMEN%' OR prop_address_full like '907 W FLETCHER%' OR prop_address_full like '908 W ADDISON%' OR prop_address_full like '9130 S LAFLIN%' OR prop_address_full like '915 W GEORGE%' OR prop_address_full like '919 N WINCHESTER%')",
+        "year=2026 AND prop_address_city_name='CHICAGO' AND (prop_address_full like '920 N PAULINA%' OR prop_address_full like '9210 S ELIZABETH%' OR prop_address_full like '9215 S ADA%' OR prop_address_full like '9225 S LOWE%' OR prop_address_full like '923 W 85TH%' OR prop_address_full like '9240 S PERRY%' OR prop_address_full like '925 W WINONA%' OR prop_address_full like '9257 S CALUMET%' OR prop_address_full like '929 W SUNNYSIDE%' OR prop_address_full like '935 W WINONA%' OR prop_address_full like '937 N HOYNE%' OR prop_address_full like '938 W ARGYLE%' OR prop_address_full like '9400 S HALSTED%' OR prop_address_full like '943 N FAIRFIELD%' OR prop_address_full like '943 N LEAVITT%' OR prop_address_full like '944 N WOOD%' OR prop_address_full like '948 N CAMPBELL%' OR prop_address_full like '948 N WOLCOTT%' OR prop_address_full like '949 N WINCHESTER%' OR prop_address_full like '956 N WINCHESTER%' OR prop_address_full like '9730 S AV% J%' OR prop_address_full like '9834 S MICHIGAN%')",
+        "year=2026 AND pin10 in ('1325317019','1325324013','1334204026','1335217026','1336218008','1408101003','1408315017','1417416016','1418210019','1419423022','1420126029','1429115042','1429226016','1611407023')"
+      ],
+      "row_count": 1432,
+      "sha256": "b76dc379a4594811586e950783d6ee16c498be1cb6d89261629e4fd0bdb4bdfa"
+    },
+    "parcels": {
+      "dataset_id": "nj4t-kc8j",
+      "name": "Assessor - Parcel Universe",
+      "selected_fields": [
+        "pin",
+        "pin10",
+        "year",
+        "class",
+        "lat",
+        "lon",
+        "cook_municipality_name"
+      ],
+      "rows_updated_at_utc": "2026-10-15T15:02:43+00:00",
+      "source_url": "https://datacatalog.cookcountyil.gov/d/nj4t-kc8j",
+      "columns": [
+        {
+          "fieldName": "pin",
+          "description": "Parcel Identification Number (PIN)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "pin10",
+          "description": "Parcel Identification Number (10-digit)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "year",
+          "description": "Tax year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "class",
+          "description": "Property class",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "triad_name",
+          "description": "Triad name. Reassessment of property in Cook County is done within a triennial cycle, meaning it occurs every three years. The Cook County Assessor's Office alternates reassessments between triads: the north and west suburbs, the south and west suburbs and the City of Chicago.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "triad_code",
+          "description": "Triad code. Reassessment of property in Cook County is done within a triennial cycle, meaning it occurs every three years. The Cook County Assessor's Office alternates reassessments between triads: the north and west suburbs, the south and west suburbs and the City of Chicago.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "township_name",
+          "description": "Township name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "township_code",
+          "description": "Township code",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "nbhd_code",
+          "description": "Assessor neighborhood code, first two digits are township, last three are neighborhood",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_code",
+          "description": "Tax district code, as seen on individual property tax bills (Not currently up-to-date)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "zip_code",
+          "description": "Property zip code",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "lon",
+          "description": "Parcel centroid longitude",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "lat",
+          "description": "Parcel centroid latitude",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "x_3435",
+          "description": "Parcel centroid X coordinate (CRS 3435)",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "y_3435",
+          "description": "Parcel centroid Y coordinate (CRS 3435)",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "census_block_group_geoid",
+          "description": "Census block group GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_block_geoid",
+          "description": "Census block GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_congressional_district_geoid",
+          "description": "Census congressional district GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_congressional_district_num",
+          "description": "Census congressional district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_county_subdivision_geoid",
+          "description": "Census county subdivision GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_place_geoid",
+          "description": "Census place GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_puma_geoid",
+          "description": "Census PUMA GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_school_district_elementary_geoid",
+          "description": "Census school district (elementary) GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_school_district_secondary_geoid",
+          "description": "Census school district (secondary) GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_school_district_unified_geoid",
+          "description": "Census school district (unified) GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_state_representative_geoid",
+          "description": "Census state representative GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_state_representative_num",
+          "description": "Census state representative number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_state_senate_geoid",
+          "description": "Census state senate GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_state_senate_num",
+          "description": "Census state senate number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_tract_geoid",
+          "description": "Census tract GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_zcta_geoid",
+          "description": "Census ZCTA GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_data_year",
+          "description": "Census data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "census_acs5_congressional_district_geoid",
+          "description": "Census ACS5 congressional district GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_congressional_district_num",
+          "description": "Census ACS5 congressional district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_county_subdivision_geoid",
+          "description": "Census ACS5 county subdivision GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_place_geoid",
+          "description": "Census ACS5 place GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_puma_geoid",
+          "description": "Census ACS5 PUMA GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_school_district_elementary_geoid",
+          "description": "Census ACS5 school district (elementary) GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_school_district_secondary_geoid",
+          "description": "Census ACS5 school district (secondary) GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_school_district_unified_geoid",
+          "description": "Census ACS5 school district (unified) GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_state_representative_geoid",
+          "description": "Census ACS5 state representative GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_state_representative_num",
+          "description": "Census ACS5 state representative number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_state_senate_geoid",
+          "description": "Census ACS5 state senate GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_state_senate_num",
+          "description": "Census ACS5 state senate number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_tract_geoid",
+          "description": "Census ACS5 tract GEOID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "census_acs5_data_year",
+          "description": "Census ACS5 data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "cook_board_of_review_district_num",
+          "description": "Board of Review district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "cook_board_of_review_district_data_year",
+          "description": "Board of Review district data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "cook_commissioner_district_num",
+          "description": "Commissioner district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "cook_commissioner_district_data_year",
+          "description": "Commissioner district data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "cook_judicial_district_num",
+          "description": "Judicial district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "cook_judicial_district_data_year",
+          "description": "Judicial district data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "cook_municipality_num",
+          "description": "Municipality number per Cook County spatial records",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "cook_municipality_name",
+          "description": "Municipality name per Cook County spatial records",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "cook_municipality_data_year",
+          "description": "Municipality data year per Cook County spatial records",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "ward_num",
+          "description": "Ward number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "ward_chicago_data_year",
+          "description": "Chicago ward data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "ward_evanston_data_year",
+          "description": "Evanston ward data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "chicago_community_area_num",
+          "description": "Chicago community area number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "chicago_community_area_name",
+          "description": "Chicago community area name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "chicago_community_area_data_year",
+          "description": "Chicago community area data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "chicago_industrial_corridor_num",
+          "description": "Chicago industrial corridor number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "chicago_industrial_corridor_name",
+          "description": "Chicago industrial corridor name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "chicago_industrial_corridor_data_year",
+          "description": "Chicago industrial corridor data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "chicago_police_district_num",
+          "description": "Chicago police district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "chicago_police_district_data_year",
+          "description": "Chicago police district data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "econ_coordinated_care_area_num",
+          "description": "Coordinated Care Area number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "econ_coordinated_care_area_data_year",
+          "description": "Coordinated Care Area data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "econ_enterprise_zone_num",
+          "description": "Enterprise Zone number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "econ_enterprise_zone_data_year",
+          "description": "Enterprise Zone data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "econ_industrial_growth_zone_num",
+          "description": "Industrial Growth Zone number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "econ_industrial_growth_zone_data_year",
+          "description": "Industrial Growth Zone data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "econ_qualified_opportunity_zone_num",
+          "description": "Qualified Opportunity Zone number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "econ_qualified_opportunity_zone_data_year",
+          "description": "Qualified Opportunity Zone data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "econ_central_business_district_num",
+          "description": "Chicago central business district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "econ_central_business_district_data_year",
+          "description": "Chicago central business district data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "env_flood_fema_sfha",
+          "description": "FEMA Special Flood Hazard Area (SFHA) indicator",
+          "dataTypeName": "checkbox"
+        },
+        {
+          "fieldName": "env_flood_fema_data_year",
+          "description": "FEMA Special Flood Hazard Area (SFHA) data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "env_flood_fs_factor",
+          "description": "First Street Flood Factor",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "env_flood_fs_risk_direction",
+          "description": "First Street flood risk direction",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "env_flood_fs_data_year",
+          "description": "First Street data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "env_ohare_noise_contour_no_buffer_bool",
+          "description": "O'Hare noise contour indicator (no buffer). Indicates whether or not a parcel's centroid is within O'Hare's 65 DNL noise contour",
+          "dataTypeName": "checkbox"
+        },
+        {
+          "fieldName": "env_ohare_noise_contour_half_mile_buffer_bool",
+          "description": "O'Hare noise contour indicator (1/2 mile buffer). Indicates whether or not a parcel's centroid is within O'Hare's 65 DNL noise contour, buffered by 1/2 mile",
+          "dataTypeName": "checkbox"
+        },
+        {
+          "fieldName": "env_ohare_noise_contour_data_year",
+          "description": "O'Hare noise contour data year. The \"omp\" value corresponds to the projected noise contour upon completion of the O'Hare Modernization Project",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "env_airport_noise_dnl",
+          "description": "Airport continuous noise surface estimated DNL",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "env_airport_noise_data_year",
+          "description": "Airport continuous noise surface estimated data year",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "school_elementary_district_geoid",
+          "description": "School district (elementary) GEOID, derived from Cook County and City of Chicago shapefiles. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "school_elementary_district_name",
+          "description": "School district (elementary) name, derived from Cook County and City of Chicago shapefiles. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "school_secondary_district_geoid",
+          "description": "School district (secondary) GEOID, derived from Cook County and City of Chicago shapefiles. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "school_secondary_district_name",
+          "description": "School district (secondary) name, derived from Cook County and City of Chicago shapefiles. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "school_unified_district_geoid",
+          "description": "School district (unified) GEOID, derived from Cook County and City of Chicago shapefiles. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "school_unified_district_name",
+          "description": "School district (unified) name, derived from Cook County and City of Chicago shapefiles. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "school_school_year",
+          "description": "School year",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "school_data_year",
+          "description": "School data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "tax_municipality_num",
+          "description": "Municipality number per Cook County tax records",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_municipality_name",
+          "description": "Municipality name per Cook County tax records",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_school_elementary_district_num",
+          "description": "School district (elementary) number, derived from tax district. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_school_elementary_district_name",
+          "description": "School district (elementary) name, derived from tax district. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_school_secondary_district_num",
+          "description": "School district (secondary) number, derived from tax district. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_school_secondary_district_name",
+          "description": "School district (secondary) name, derived from tax district. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_school_unified_district_num",
+          "description": "School district (unified) number, derived from tax district. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_school_unified_district_name",
+          "description": "School district (unified) name, derived from tax district. Chicago Public Schools are associated with attendance areas where suburban schools are associated with districts.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_community_college_district_num",
+          "description": "Community college district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_community_college_district_name",
+          "description": "Community college district name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_fire_protection_district_num",
+          "description": "Fire protection district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_fire_protection_district_name",
+          "description": "Fire protection district name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_library_district_num",
+          "description": "Library district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_library_district_name",
+          "description": "Library district name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_park_district_num",
+          "description": "Park district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_park_district_name",
+          "description": "Park district name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_sanitation_district_num",
+          "description": "Sanitation district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_sanitation_district_name",
+          "description": "Sanitation district name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_special_service_area_num",
+          "description": "Special Service Area number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_special_service_area_name",
+          "description": "Special Service Area name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_tif_district_num",
+          "description": "TIF district number",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_tif_district_name",
+          "description": "TIF district name",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tax_data_year",
+          "description": "Data year for municipality, school, community college, fire, library, park, sanitary, special service area, and tax increment financing tax districts.",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "access_cmap_walk_id",
+          "description": "CMAP walkability grid ID. From CMAP's ON TO 2050 spatial data files",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "access_cmap_walk_nta_score",
+          "description": "CMAP walkability score (no transit). From CMAP's ON TO 2050 spatial data files",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "access_cmap_walk_total_score",
+          "description": "CMAP walkability total score. From CMAP's ON TO 2050 spatial data files",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "access_cmap_walk_data_year",
+          "description": "CMAP walkability data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "misc_subdivision_id",
+          "description": "Subdivision ID",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "misc_subdivision_data_year",
+          "description": "Subdivision data year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "row_id",
+          "description": "Unique row key for API",
+          "dataTypeName": "text"
+        }
+      ],
+      "latest_tax_year": 2026,
+      "queries": [
+        "year=2026 AND pin in ('10362210010000','11291010110000','11291020050000','11303000300000','11303100110000','11303170220000','11311010130000','11312070090000','11313070010000','11313170040000','11321040310000','11321150080000','11321180070000','11321190150000','11323290370000','11323300290000','11323310090000','12252030290000','13011200240000','13012170330000','13012180190000','13012210240000','13012220050000','13012270110000','13012280210000','13012280270000','13012300070000','13013010240000','13013030200000','13013030300000','13013100020000','13013100030000','13013190140000','13013280110000','13014010110000','13014040300000','13014070150000','13014100190000','13014120360000','13014140210000','13014140240000','13014170170000','13014170210000','13014170340000','13014180080000','13014180090000','13014180110000','13014190070000','13014320060000','13084210210000','13114200210000','13122000320000','13122040450000','13122080260000','13122160230000','13122160290000','13122170140000','13122170290000','13122170350000','13122170360000','13122270400000','13122270410000','13122280350000','13123040040000','13123040060000','13123040330000','13123070270000','13123170070000','13123180170000','13123190180000','13124010230000','13124020170000','13124080360000','13124090070000','13124090110000','13124090200000','13124100280000','13124120560000','13124120580000','13124140250000','13124140270000','13124140341001','13124140341002','13124150130000','13124150180000','13124160330000','13124190160000','13124190210000','13124190510000','13124250100000','13131080010000','13131080020000','13132020120000','13132030180000','13132050300000','13132050340000','13132060230000','13132060310000','13132100120000','13132130160000')",
+        "year=2026 AND pin in ('13132140180000','13132240320000','13132280110000','13132310180000','13133060230000','13133250050000','13133260220000','13134030360000','13134030480000','13134060250000','13134070120000','13134070180000','13134130010000','13134140010000','13134140170000','13141000340000','13141060220000','13141090070000','13141100200000','13141180840000','13141200230000','13141200250000','13141230050000','13141250090000','13142010130000','13142010310000','13142020110000','13142040360000','13142110300000','13142120020000','13142120150000','13142170260000','13142210060000','13142220130000','13142220140000','13142220210000','13142230120000','13142270170000','13143060040000','13143070380000','13143150010000','13143150270000','13143160040000','13143250200000','13143330240000','13144030270000','13144030420000','13144050330000','13144110410000','13144150120000','13144180110000','13144190080000','13144210200000','13144230180000','13144260420000','13144290090000','13154040480000','13212250040000','13214060510000','13221040060000','13221150220000','13221190110000','13221230300000','13222230050000','13223220170000','13224120360000','13232010320000','13232020170000','13232030160000','13232060170000','13232120260000','13232150130000','13232180220000','13232240190000','13232240360000','13232250080000','13232270130000','13232270250000','13232290270000','13232290280000','13232340050000','13233060200000','13233120130000','13233130350000','13233190020000','13234060190000','13234060400000','13234060490000','13234080620000','13241010060000','13241120110000','13241250210000','13242030120000','13242040100000','13242040240000','13242090030000','13243060360000','13243060430000','13243070290000','13243070330000')",
+        "year=2026 AND pin in ('13243100360000','13243180010000','13251040370000','13251040400000','13251080170000','13251090370000','13251100060000','13251100070000','13251130020000','13251130450000','13251140570000','13251150150000','13251150340000','13251190070000','13251200250000','13251220250000','13251220440000','13251230130000','13251290360000','13251300020000','13251320030000','13251320140000','13252110160000','13253000230000','13253010040000','13253010220000','13253030200000','13253040180000','13253040420000','13253050040000','13253050430000','13253060110000','13253060190000','13253060440000','13253060590000','13253070210000','13253070260000','13253090140000','13253090220000','13253090290000','13253100010000','13253160220000','13253170190000','13253180250000','13253180280000','13253190200000','13253200480000','13253220130000','13253230240000','13253240010000','13253240130000','13253240300000','13253250150000','13253250400000','13254060350000','13254070080000','13254190200000','13254190320000','13254200030000','13261020410000','13261040150000','13261070170000','13261080360000','13261090390000','13261140120000','13261180380000','13261220010000','13261270230000','13261270240000','13261270260000','13262020220000','13262020310000','13262030150000','13262030290000','13262040050000','13262060350000','13262080320000','13262100390000','13262100400000','13262130020000','13262130480000','13262130490000','13262140500000','13262150140000','13262150390000','13262150880000','13262170320000','13262170410000','13262170760000','13262180090000','13262180610000','13262200150000','13262250230000','13262280240000','13262280290000','13262280420000','13263030020000','13263060410000','13263220110000','13264000210000')",
+        "year=2026 AND pin in ('13264010180000','13264010220000','13264030230000','13264030270000','13264030320000','13264070020000','13264090010000','13264090350000','13264130140000','13264140130000','13264140140000','13264140260000','13264160420000','13264190240000','13264200310000','13264210160000','13264210320000','13264210350000','13264230070000','13264240080000','13264290020000','13273150250000','13273180140000','13282310160000','13284200370000','13291170370000','13301010140000','13301310170000','13303190080000','13314020110000','13314100140000','13323010090000','13332050020000','13332050030000','13332070310000','13342000150000','13342040260000','13342090310000','13342140370000','13342200300000','13344010340000','13344070100000','13344070140000','13344140070000','13344280080000','13351000160000','13351010100000','13351020170000','13351030250000','13351030310000','13351050140000','13351050260000','13351090220000','13351110240000','13351130380000','13351140400000','13351200040000','13351270220000','13352010220000','13352040140000','13352060190000','13352080060000','13352090260000','13352100060000','13352130130000','13352140060000','13352140090000','13352150130000','13352150340000','13352160080000','13352160140000','13352160260000','13352160320000','13352170010000','13352170260000','13352200120000','13352220150000','13353000370000','13353010080000','13353030170000','13353060110000','13353070240000','13353130070000','13353200190000','13354110090000','13354170340000','13354230230000','13361010030000','13361010100000','13361010230000','13361010360000','13361020070000','13361050410000','13361060170000','13361060370000','13361070120000','13361070190000','13361080250000','13361080520000','13361090500000')",
+        "year=2026 AND pin in ('13361150130000','13361180060000','13361180170000','13361210130000','13361210230000','13361230090000','13361240020000','13362020280000','13362050050000','13362050130000','13362090050000','13362090180000','13362120120000','13362120240000','13362130120000','13362160120000','13362180080000','13362210100000','13362210400000','13362220020000','13362220120000','13362230250000','13362230380000','13362240350000','13362250130000','13362250150000','13362270520000','13362290420000','13362310060000','13362320180000','13363000160000','13363010040000','13363010060000','13363030260000','13363030280000','13363050380000','13363060170000','13363070230000','13363090130000','13363100110000','13363100260000','13363100280000','13363110170000','13363110410000','13363110420000','13363120040000','13363120210000','13363120330000','13363140250000','13363150150000','13363220170000','13363260110000','13363280030000','13363290120000','13363290140000','13363290310000','13363300110000','13363310080000','13364010140000','13364060160000','13364060230000','13364060240000','13364070060000','13364070080000','13364080370000','13364110010000','13364110410000','13364120060000','13364120350000','13364140080000','13364140130000','13364140190000','13364200520000','13364200530000','13364210060000','13364220190000','13364220300000','13364250320000','13364260100000','13364270240000','13364280100000','13364280200000','13364280280000','14051000250000','14051010230000','14051020260000','14051030260000','14051030380000','14051050030000','14051050060000','14051050090000','14051050250000','14051080130000','14051130180000','14051140310000','14051180160000','14051180260000','14051190040000','14051210060000','14051230330000')",
+        "year=2026 AND pin in ('14053120040000','14053120080000','14053120170000','14053160120000','14053210310000','14053210370000','14053210630000','14053220060000','14053230230000','14053260050000','14053260090000','14053260480000','14053260600000','14053270340000','14053270370000','14053310230000','14061150040000','14062040090000','14062130030000','14062210210000','14064030130000','14064060090000','14064070550000','14064090310000','14064100080000','14071060170000','14071090140000','14071110140000','14071130140000','14071130260000','14071170130000','14071190020000','14071200100000','14071200230000','14072040230000','14072060230000','14072060330000','14072080340000','14072100080000','14072100110000','14072140180000','14072140390000','14072210200000','14072230170000','14073020511001','14073020511002','14073020511003','14073060020000','14073060220000','14073080130000','14073120020000','14073120320000','14073150240000','14073150360000','14073180200000','14073200130000','14073230351001','14073230351002','14073230351003','14073230351004','14073230351005','14073230351006','14073230351007','14074010130000','14074040450000','14074080270000','14074080450000','14074080460000','14074090280000','14074090420000','14074100040000','14074130190000','14074140040000','14074140260000','14074190100000','14074200240000','14074210170000','14074210180000','14081010030000','14081020100000','14081020480000','14081030150000','14081030160000','14081030240000','14081070140000','14081070170000','14081080350000','14081090130000','14081100020000','14081110150000','14081160200000','14081170110000','14081180070000','14081190030000','14081200310000','14081210060000','14081270160000','14081280010000','14081280160000','14082040260000')",
+        "year=2026 AND pin in ('14082050140000','14082100190000','14083040180000','14083080420000','14083080460000','14083100390000','14083110310000','14083110400000','14083150170000','14083170250000','14083170290000','14083170340000','14084070060000','14084070080000','14084080100000','14084150570000','14084150580000','14084150590000','14084150600000','14084150610000','14084150620000','14084150630000','14084170150000','14084190280000','14163030230000','14171140260000','14171210040000','14172130030000','14172240050000','14173000080000','14173080150000','14173090120000','14173100130000','14173130200000','14173130390000','14173140240000','14174070190000','14174160160000','14181010160000','14181020140000','14181020210000','14181020220000','14181060310000','14181060320000','14181060430000','14181060480000','14181080130000','14181110160000','14181110210000','14181130140000','14181140010000','14181190080000','14181240410000','14181250030000','14181330100000','14181330320000','14182030170000','14182060120000','14182100190000','14182110130000','14182150210000','14182180100000','14182190100000','14183020180000','14183030250000','14183030400000','14183030410000','14183060030000','14183060100000','14183110110000','14183120120000','14183130430000','14183140310000','14183140350000','14183160020000','14183160460000','14183190070000','14183190180000','14183200350000','14183240010000','14183260380000','14184000260000','14184060040000','14184060050000','14184080030000','14184120070000','14184160040000','14184160260000','14184170200000','14184180140000','14184190200000','14184200100000','14184210260000','14184220080000','14184220100000','14191070040000','14191080280000','14191090080000','14191100090000','14191150290000')",
+        "year=2026 AND pin in ('14191190400000','14191250160000','14191270310000','14191280380000','14191310420000','14192000290000','14192040160000','14192050270000','14192060140000','14192070411001','14192070411002','14192070411003','14192070411004','14192070411005','14192070411006','14192090030000','14192130390000','14192130400000','14192170350000','14192180170000','14192240010000','14192250421001','14192250421002','14192250421003','14192250421004','14192250421005','14192250421006','14192250421007','14192260090000','14192270310000','14192280160000','14192310230000','14193010090000','14193010160000','14193010380000','14193020170000','14193030310000','14193040200000','14193050130000','14193050140000','14193060330000','14193070190000','14193080140000','14193090230000','14193100060000','14193100290000','14193120140000','14193150330000','14193170540000','14193270160000','14193270240000','14193270280000','14194000300000','14194020250000','14194190290000','14194190400000','14194190420000','14194230170000','14194230220000','14194270220000','14194270320000','14201060320000','14201070030000','14201080320000','14201110270000','14201130020000','14201140010000','14201170050000','14201170270000','14201180290000','14201180310000','14201180390000','14201180470000','14201190150000','14201250130000','14201250180000','14201260250000','14201260290000','14201260320000','14202100350000','14202110020000','14202250240000','14202290040000','14202290350000','14203040150000','14203050080000','14203100130000','14203100240000','14203120220000','14203140200000','14203140290000','14203150130000','14203150240000','14203150310000','14203180350000','14203200170000','14203210020000','14203210330000','14203210360000','14203230350000')",
+        "year=2026 AND pin in ('14203260360000','14204000110000','14204040130000','14204040160000','14204050130000','14204050240000','14204060040000','14204070510000','14204070521001','14204070521002','14204070521003','14204080120000','14204080590000','14204100490000','14204180090000','14204180100000','14204220240000','14204250060000','14204250070000','14283120650000','14291010120000','14291060210000','14291100210000','14291100290000','14291100360000','14291110040000','14291110230000','14291140010000','14291140250000','14291140300000','14291140350000','14291150210000','14291150230000','14291150420000','14291190060000','14291290270000','14291290290000','14292000140000','14292000150000','14292000320000','14292010080000','14292010270000','14292060150000','14292060410000','14292150170000','14292150210000','14292150240000','14292160230000','14292190320000','14292240050000','14292240250000','14292250060000','14292260160000','14292300090000','14293070490000','14294080230000','14294160791001','14294160791002','14294160791003','14294160791004','14294200100000','14301080520000','14301090420000','14301110020000','14301140240000','14301190330000','14302000200000','14302090110000','14302170210000','14303150100000','14311270430000','14311320210000','14311340100000','14312150010000','14312150040000','14312150270000','14313020380000','14313040400000','14313150170000','14313280110000','14313280320000','14314100260000','14314240250000','14321110110000','14322100110000','14322100250000','14322190280000','14322210480000','14322210490000','14322250020000','14324070250000','14333020560000','14333060330000','14333130340000','16012030400000','16012040250000','16012060500000','16012080430000','16012110020000','16012120330000')",
+        "year=2026 AND pin in ('16012120420000','16012130250000','16012130370000','16012130380000','16012130390000','16012130490000','16012130581001','16012130581002','16012130581003','16012130581004','16012130581005','16012130581006','16012140140000','16012190040000','16012280250000','16013010120000','16013120110000','16014120140000','16014170120000','16014190210000','16014270110000','16021000380000','16021000391004','16021000391005','16021000391006','16021210430000','16022090040000','16022150280000','16022250270000','16022260260000','16023050290000','16023310060000','16024100150000','16054020310000','16054130110000','16054180020000','16054250190000','16082050280000','16084020220000','16084080040000','16092020210000','16093020120000','16111240100000','16112020450000','16112090390000','16112120010000','16114070230000','16114130430000','16122060440000','16123130260000','16123140080000','16123240440000','16123250090000','16123260170000','16123310080000','16124210040000','16124210090000','16124210320000','16131100040000','16131100290000','16131160510000','16131160520000','16131240210000','16132080390000','16132120160000','16132160410000','16132170200000','16133040390000','16133080250000','16133270300000','16134260480000','16142100080000','16142180240000','16143060090000','16143060170000','16143120330000','16143240350000','16143250270000','16143250370000','16143260120000','16144010270000','16144070330000','16144100180000','16152000370000','16152000380000','16153160060000','16154050270000','16154100030000','16154120230000','16154220300000','16154270050000','16161060230000','16161100290000','16161130220000','16161200180000','16162190420000','16162210380000','16172010180000','16172020170000','16221170120000')",
+        "year=2026 AND pin in ('16222000300000','16222080220000','16222140340000','16222150040000','16222160260000','16222180020000','16222240020000','16222240110000','16222240210000','16222260070000','16224200070000','16224200240000','16224240210000','16231100230000','16231140310000','16231260100000','16231270200000','16232030600000','16232040270000','16232060310000','16232060350000','16232230190000','16232280020000','16232280370000','16233020070000','16233040120000','16233090210000','16233110050000','16233120120000','16233220080000','16234010430000','16234020110000','16241040160000','16241050220000','16244210230000','16244220370000','16244220390000','16251060360000','16251120370000','16251190060000','16251260050000','16251280050000','16252010160000','16261040450000','16261110290000','16261120090000','16261190020000','16261190160000','16262000130000','16262030160000','16262040220000','16262070370000','16262080050000','16262080420000','16262110290000','16262160290000','16262170070000','16263140230000','16263200250000','16263230330000','16264180110000','16272010610000','16272030100000','16272030210000','16272030500000','16272170140000','16272210120000','16272220010000','16272250140000','16272300030000','16272360030000','16274010380000','16274040420000','16274060140000','16274290200000','16351110360000','16351120260000','17042240300000','17053220280000','17053290260000','17061000150000','17061010120000','17061040090000','17061040110000','17061040270000','17061060280000','17061100240000','17061100450000','17061110080000','17061120210000','17061120320000','17061120370000','17061150060000','17061160070000','17061160110000','17061160140000','17061200010000','17061200100000','17061200220000','17061200330000')",
+        "year=2026 AND pin in ('17061200450000','17061210110000','17061260020000','17061260160000','17061260420000','17061270020000','17061270120000','17061270180000','17062040230000','17062040250000','17062090040000','17062150010000','17062170020000','17062170110000','17062210300000','17062250040000','17062250140000','17062290370000','17062340130000','17063040250000','17063040320000','17063060140000','17063060410000','17063070020000','17063070030000','17063070140000','17063080060000','17063100190000','17063100420000','17063120270000','17063140130000','17063150200000','17063150320000','17063170070000','17063180060000','17063180480000','17063190190000','17063190220000','17063210150000','17063240170000','17063250030000','17063260330000','17063270010000','17063280130000','17063280170000','17063280180000','17063290160000','17064000170000','17064000300000','17064010380000','17064040030000','17064040120000','17064110040000','17064110250000','17064130300000','17064150040000','17064150400000','17064160020000','17064160280000','17064160450000','17064190130000','17064210220000','17064220050000','17064220170000','17064220280000','17064240320000','17064260190000','17064290260000','17064330050000','17064330080000','17064340050000','17064340080000','17064340240000','17064350090000','17064370080000','17064370170000','17071070170000','17071070180000','17071110250000','17072000360000','17072020340000','17072050210000','17072060040000','17072070020000','17072080140000','17072080420000','17072100210000','17072100220000','17072110010000','17072110090000','17072200080000','17072230100000','17073290150000','17081060510000','17081141040000','17082290270000','17082290280000','17082380110000','17083360300000','17173170620000')",
+        "year=2026 AND pin in ('17173240210000','17181010400000','17181230130000','17193070140000','17193120170000','17193130010000','17194100170000','17194120160000','17194270450000','17203090300000','17203100040000','17204070150000','17213060610000','17213130090000','17281310350000','17284130180000','17301090430000','17311050040000','17311200020000','17313060320000','17314230150000','17314250140000','17314300310000','17341040340000','17343080240000','17343260250000','19011030270000','19011050390000','19011070010000','19011090370000','19011180350000','19013230100000','19013230110000','19014020070000','19014030430000','19014200920000','19014240290000','19251230860000','19253180180000','19264070280000','19264140280000','19273200630000','19274030650000','19342061170000','19344250120000','19352190140000','19362040280000','19362160280000','20023070100000','20023070310000','20023070320000','20023090230000','20023180450000','20023180630000','20032100130000','20033150030000','20034040420000','20043260160000','20101010090000','20101100060000','20101130180000','20101130330000','20101160180000','20103050090000','20103050220000','20111000370000','20113050150000','20113190180000','20142220390000','20151080250000','20151200250000','20153140160000','20153140300000','20153140340000','20153140450000','20153150030000','20154040040000','20154090110000','20154120200000','20154180200000','20154220080000','20163170100000','20163200080000','20163220140000','20163220290000','20164020170000','20164070050000','20164090130000','20203070240000','20203250180000','20211250400000','20211260170000','20212150250000','20214080260000','20214230040000','20222050340000','20222060180000','20222090300000','20222110110000','20222120040000')",
+        "year=2026 AND pin in ('20222170290000','20222190010000','20222190050000','20222190420000','20222190470000','20222250260000','20222260220000','20222260280000','20222290380000','20222300090000','20222300160000','20224020380000','20224040030000','20224120120000','20231030290000','20231040680000','20231090090000','20231100290000','20231130170000','20232130840000','20234070170000','20243220050000','20251070080000','20251170030000','20251190070000','20253080320000','20261230140000','20262110060000','20272120290000','20272280180000','20274050280000','20274150030000','20281090130000','20281150110000','20281230070000','20282160240000','20282230240000','20282230310000','20283080140000','20283140170000','20283150160000','20283210290000','20284000230000','20292090490000','20292100370000','20292200380000','20292290240000','20293080020000','20293090020000','20293150200000','20293190090000','20294090360000','20294120030000','20294120050000','20294170380000','20294210150000','20294250070000','20294280220000','20294290250000','20301160360000','20302110070000','20303060360000','20304240430000','20304280220000','20311040220000','20312040110000','20312050290000','20312120320000','20312290160000','20314090670000','20314240590000','20314300050000','20321020200000','20321160280000','20321200280000','20321210210000','20322030180000','20322040220000','20322040270000','20322050200000','20322120100000','20322190070000','20322220070000','20322220090000','20322290160000','20323050240000','20323190200000','20324000240000','20324020270000','20324060180000','20324210390000','20331020310000','20332000290000','20333180250000','20341040210000','20341060560000','20342020150000','20342100050000','20342230130000','20342250190000')",
+        "year=2026 AND pin in ('21301060310000','21303000140000','21303300180000','21322040120000','21322090220000','25024180060000','25033130230000','25041010020000','25041110110000','25041120450000','25043110520000','25044050380000','25051020210000','25051290050000','25053010330000','25053130040000','25053140240000','25054260350000','25101200430000','26051100340000','26053230280000','26061050020000','26062040230000','26062170350000','26064270210000','26083170400000','26303020360000','26303020740000','26312250130000','26314180250000','26321000290000','26321050160000')"
+      ],
+      "row_count": 1432,
+      "sha256": "d5d432f87ec54faa2215ba285ff8ff9efdb5df3cfcd6f824b31d8792133c83b7"
+    },
+    "buildings": {
+      "dataset_id": "x54s-btds",
+      "name": "Assessor - Single and Multi-Family Improvement Characteristics",
+      "selected_fields": [
+        "pin",
+        "year",
+        "card",
+        "class",
+        "pin_is_multicard",
+        "pin_num_cards",
+        "char_use",
+        "char_type_resd",
+        "char_apts",
+        "char_ncu",
+        "char_yrblt",
+        "char_bldg_sf",
+        "tieback_key_pin"
+      ],
+      "rows_updated_at_utc": "2026-10-15T15:41:40+00:00",
+      "source_url": "https://datacatalog.cookcountyil.gov/d/x54s-btds",
+      "columns": [
+        {
+          "fieldName": "pin",
+          "description": "Parcel Identification Number (PIN)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "year",
+          "description": "Tax year",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "card",
+          "description": "Card number. Each card is an improvement/building on the parcel",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "class",
+          "description": "Property class",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "township_code",
+          "description": "Township code",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tieback_key_pin",
+          "description": "Tieback key PIN. Prorated properties (whose value is split across multiple PINs) have a \"main\" or key PIN",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "tieback_proration_rate",
+          "description": "Tieback proration rate. Prorated properties (whose value is split across multiple PINs) pay taxes on the proportion of value on their PIN. In other words, assessed value is multiplied by proration rate to determine taxable assessed value",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "card_proration_rate",
+          "description": "Card proration rate. Prorated parcels (whose value is split across multiple cards) pay taxes on the proportion of value on their card. In other words, assessed value is multiplied by proration rate to determine taxable assessed value. Cards are divisions within parcels, such as one of multiple buildings on a single parcel. ",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "cdu",
+          "description": "Condition, Desirability, and Utility code. Not well maintained.",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "pin_is_multicard",
+          "description": "Multicard PIN. Indicates whether the parcel contains more than one building (ADU, coach house, etc.)",
+          "dataTypeName": "checkbox"
+        },
+        {
+          "fieldName": "pin_num_cards",
+          "description": "Number of cards on this parcel. Each card is an improvement/building",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "pin_is_multiland",
+          "description": "Multiland PIN. Indicates whether parcel has more than one landline",
+          "dataTypeName": "checkbox"
+        },
+        {
+          "fieldName": "pin_num_landlines",
+          "description": "Number of landlines on a parcel. The sum of all landline square footage should be equal to the total square footage of the parcel. Each landline can correspond to a different land price/rate",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_yrblt",
+          "description": "Year built",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_bldg_sf",
+          "description": "Building square feet. Square footage of the building, as measured from the exterior",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_land_sf",
+          "description": "Land square feet. Square footage of the land (not just the building) of the property. Note that a single PIN can have multiple landlines, meaning it can be associated with more than one land price/rate",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_beds",
+          "description": "Number of bedrooms",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_rooms",
+          "description": "Rooms. Number of total rooms in the building (excluding baths). Not to be confused with bedrooms",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_fbath",
+          "description": "Full baths. Defined as having a bath or shower. If this value is missing, the default value is set to 1",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_hbath",
+          "description": "Half baths. Defined as bathrooms without a shower or bathtub",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_frpl",
+          "description": "Fireplaces. Counted as the number of flues one can see from the outside of the building",
+          "dataTypeName": "number"
+        },
+        {
+          "fieldName": "char_type_resd",
+          "description": "Type of residence",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_cnst_qlty",
+          "description": "Construction quality",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_apts",
+          "description": "Apartments. Number of apartments for class 211 and 212 properties",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_attic_fnsh",
+          "description": "Attic finish",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_gar1_att",
+          "description": "Garage 1 attached",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_gar1_area",
+          "description": "Is Garage 1 physically included within the building area? If yes, the garage area is subtracted from the building square feet calculation by the field agent",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_gar1_size",
+          "description": "Garage 1 size",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_gar1_cnst",
+          "description": "Garage 1 exterior wall material",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_attic_type",
+          "description": "Attic type",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_bsmt",
+          "description": "Basement type",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_ext_wall",
+          "description": "Exterior wall material",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_heat",
+          "description": "Central heating",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_repair_cnd",
+          "description": "Repair condition",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_bsmt_fin",
+          "description": "Basement finish",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_roof_cnst",
+          "description": "Roof material",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_use",
+          "description": "Single vs. multi-family use",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_site",
+          "description": "Site desirability",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_ncu",
+          "description": "Number of commercial units on the parcel (the vast majority are for properties with class 212)",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_renovation",
+          "description": "Renovation",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_porch",
+          "description": "Porch",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_air",
+          "description": "Central air conditioning",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "char_tp_plan",
+          "description": "Design plan",
+          "dataTypeName": "text"
+        },
+        {
+          "fieldName": "row_id",
+          "description": "Unique row key for API",
+          "dataTypeName": "text"
+        }
+      ],
+      "latest_tax_year": 2026,
+      "queries": [
+        "year=2026 AND pin in ('10362210010000','11291010110000','11291020050000','11303000300000','11303100110000','11303170220000','11311010130000','11312070090000','11313070010000','11313170040000','11321040310000','11321150080000','11321180070000','11321190150000','11323290370000','11323300290000','11323310090000','12252030290000','13011200240000','13012170330000','13012180190000','13012210240000','13012220050000','13012270110000','13012280210000','13012280270000','13012300070000','13013010240000','13013030200000','13013030300000','13013100020000','13013100030000','13013190140000','13013280110000','13014010110000','13014040300000','13014070150000','13014100190000','13014120360000','13014140210000','13014140240000','13014170170000','13014170210000','13014170340000','13014180080000','13014180090000','13014180110000','13014190070000','13014320060000','13084210210000','13114200210000','13122000320000','13122040450000','13122080260000','13122160230000','13122160290000','13122170140000','13122170290000','13122170350000','13122170360000','13122270400000','13122270410000','13122280350000','13123040040000','13123040060000','13123040330000','13123070270000','13123170070000','13123180170000','13123190180000','13124010230000','13124020170000','13124080360000','13124090070000','13124090110000','13124090200000','13124100280000','13124120560000','13124120580000','13124140250000','13124140270000','13124140341001','13124140341002','13124150130000','13124150180000','13124160330000','13124190160000','13124190210000','13124190510000','13124250100000','13131080010000','13131080020000','13132020120000','13132030180000','13132050300000','13132050340000','13132060230000','13132060310000','13132100120000','13132130160000')",
+        "year=2026 AND pin in ('13132140180000','13132240320000','13132280110000','13132310180000','13133060230000','13133250050000','13133260220000','13134030360000','13134030480000','13134060250000','13134070120000','13134070180000','13134130010000','13134140010000','13134140170000','13141000340000','13141060220000','13141090070000','13141100200000','13141180840000','13141200230000','13141200250000','13141230050000','13141250090000','13142010130000','13142010310000','13142020110000','13142040360000','13142110300000','13142120020000','13142120150000','13142170260000','13142210060000','13142220130000','13142220140000','13142220210000','13142230120000','13142270170000','13143060040000','13143070380000','13143150010000','13143150270000','13143160040000','13143250200000','13143330240000','13144030270000','13144030420000','13144050330000','13144110410000','13144150120000','13144180110000','13144190080000','13144210200000','13144230180000','13144260420000','13144290090000','13154040480000','13212250040000','13214060510000','13221040060000','13221150220000','13221190110000','13221230300000','13222230050000','13223220170000','13224120360000','13232010320000','13232020170000','13232030160000','13232060170000','13232120260000','13232150130000','13232180220000','13232240190000','13232240360000','13232250080000','13232270130000','13232270250000','13232290270000','13232290280000','13232340050000','13233060200000','13233120130000','13233130350000','13233190020000','13234060190000','13234060400000','13234060490000','13234080620000','13241010060000','13241120110000','13241250210000','13242030120000','13242040100000','13242040240000','13242090030000','13243060360000','13243060430000','13243070290000','13243070330000')",
+        "year=2026 AND pin in ('13243100360000','13243180010000','13251040370000','13251040400000','13251080170000','13251090370000','13251100060000','13251100070000','13251130020000','13251130450000','13251140570000','13251150150000','13251150340000','13251190070000','13251200250000','13251220250000','13251220440000','13251230130000','13251290360000','13251300020000','13251320030000','13251320140000','13252110160000','13253000230000','13253010040000','13253010220000','13253030200000','13253040180000','13253040420000','13253050040000','13253050430000','13253060110000','13253060190000','13253060440000','13253060590000','13253070210000','13253070260000','13253090140000','13253090220000','13253090290000','13253100010000','13253160220000','13253170190000','13253180250000','13253180280000','13253190200000','13253200480000','13253220130000','13253230240000','13253240010000','13253240130000','13253240300000','13253250150000','13253250400000','13254060350000','13254070080000','13254190200000','13254190320000','13254200030000','13261020410000','13261040150000','13261070170000','13261080360000','13261090390000','13261140120000','13261180380000','13261220010000','13261270230000','13261270240000','13261270260000','13262020220000','13262020310000','13262030150000','13262030290000','13262040050000','13262060350000','13262080320000','13262100390000','13262100400000','13262130020000','13262130480000','13262130490000','13262140500000','13262150140000','13262150390000','13262150880000','13262170320000','13262170410000','13262170760000','13262180090000','13262180610000','13262200150000','13262250230000','13262280240000','13262280290000','13262280420000','13263030020000','13263060410000','13263220110000','13264000210000')",
+        "year=2026 AND pin in ('13264010180000','13264010220000','13264030230000','13264030270000','13264030320000','13264070020000','13264090010000','13264090350000','13264130140000','13264140130000','13264140140000','13264140260000','13264160420000','13264190240000','13264200310000','13264210160000','13264210320000','13264210350000','13264230070000','13264240080000','13264290020000','13273150250000','13273180140000','13282310160000','13284200370000','13291170370000','13301010140000','13301310170000','13303190080000','13314020110000','13314100140000','13323010090000','13332050020000','13332050030000','13332070310000','13342000150000','13342040260000','13342090310000','13342140370000','13342200300000','13344010340000','13344070100000','13344070140000','13344140070000','13344280080000','13351000160000','13351010100000','13351020170000','13351030250000','13351030310000','13351050140000','13351050260000','13351090220000','13351110240000','13351130380000','13351140400000','13351200040000','13351270220000','13352010220000','13352040140000','13352060190000','13352080060000','13352090260000','13352100060000','13352130130000','13352140060000','13352140090000','13352150130000','13352150340000','13352160080000','13352160140000','13352160260000','13352160320000','13352170010000','13352170260000','13352200120000','13352220150000','13353000370000','13353010080000','13353030170000','13353060110000','13353070240000','13353130070000','13353200190000','13354110090000','13354170340000','13354230230000','13361010030000','13361010100000','13361010230000','13361010360000','13361020070000','13361050410000','13361060170000','13361060370000','13361070120000','13361070190000','13361080250000','13361080520000','13361090500000')",
+        "year=2026 AND pin in ('13361150130000','13361180060000','13361180170000','13361210130000','13361210230000','13361230090000','13361240020000','13362020280000','13362050050000','13362050130000','13362090050000','13362090180000','13362120120000','13362120240000','13362130120000','13362160120000','13362180080000','13362210100000','13362210400000','13362220020000','13362220120000','13362230250000','13362230380000','13362240350000','13362250130000','13362250150000','13362270520000','13362290420000','13362310060000','13362320180000','13363000160000','13363010040000','13363010060000','13363030260000','13363030280000','13363050380000','13363060170000','13363070230000','13363090130000','13363100110000','13363100260000','13363100280000','13363110170000','13363110410000','13363110420000','13363120040000','13363120210000','13363120330000','13363140250000','13363150150000','13363220170000','13363260110000','13363280030000','13363290120000','13363290140000','13363290310000','13363300110000','13363310080000','13364010140000','13364060160000','13364060230000','13364060240000','13364070060000','13364070080000','13364080370000','13364110010000','13364110410000','13364120060000','13364120350000','13364140080000','13364140130000','13364140190000','13364200520000','13364200530000','13364210060000','13364220190000','13364220300000','13364250320000','13364260100000','13364270240000','13364280100000','13364280200000','13364280280000','14051000250000','14051010230000','14051020260000','14051030260000','14051030380000','14051050030000','14051050060000','14051050090000','14051050250000','14051080130000','14051130180000','14051140310000','14051180160000','14051180260000','14051190040000','14051210060000','14051230330000')",
+        "year=2026 AND pin in ('14053120040000','14053120080000','14053120170000','14053160120000','14053210310000','14053210370000','14053210630000','14053220060000','14053230230000','14053260050000','14053260090000','14053260480000','14053260600000','14053270340000','14053270370000','14053310230000','14061150040000','14062040090000','14062130030000','14062210210000','14064030130000','14064060090000','14064070550000','14064090310000','14064100080000','14071060170000','14071090140000','14071110140000','14071130140000','14071130260000','14071170130000','14071190020000','14071200100000','14071200230000','14072040230000','14072060230000','14072060330000','14072080340000','14072100080000','14072100110000','14072140180000','14072140390000','14072210200000','14072230170000','14073020511001','14073020511002','14073020511003','14073060020000','14073060220000','14073080130000','14073120020000','14073120320000','14073150240000','14073150360000','14073180200000','14073200130000','14073230351001','14073230351002','14073230351003','14073230351004','14073230351005','14073230351006','14073230351007','14074010130000','14074040450000','14074080270000','14074080450000','14074080460000','14074090280000','14074090420000','14074100040000','14074130190000','14074140040000','14074140260000','14074190100000','14074200240000','14074210170000','14074210180000','14081010030000','14081020100000','14081020480000','14081030150000','14081030160000','14081030240000','14081070140000','14081070170000','14081080350000','14081090130000','14081100020000','14081110150000','14081160200000','14081170110000','14081180070000','14081190030000','14081200310000','14081210060000','14081270160000','14081280010000','14081280160000','14082040260000')",
+        "year=2026 AND pin in ('14082050140000','14082100190000','14083040180000','14083080420000','14083080460000','14083100390000','14083110310000','14083110400000','14083150170000','14083170250000','14083170290000','14083170340000','14084070060000','14084070080000','14084080100000','14084150570000','14084150580000','14084150590000','14084150600000','14084150610000','14084150620000','14084150630000','14084170150000','14084190280000','14163030230000','14171140260000','14171210040000','14172130030000','14172240050000','14173000080000','14173080150000','14173090120000','14173100130000','14173130200000','14173130390000','14173140240000','14174070190000','14174160160000','14181010160000','14181020140000','14181020210000','14181020220000','14181060310000','14181060320000','14181060430000','14181060480000','14181080130000','14181110160000','14181110210000','14181130140000','14181140010000','14181190080000','14181240410000','14181250030000','14181330100000','14181330320000','14182030170000','14182060120000','14182100190000','14182110130000','14182150210000','14182180100000','14182190100000','14183020180000','14183030250000','14183030400000','14183030410000','14183060030000','14183060100000','14183110110000','14183120120000','14183130430000','14183140310000','14183140350000','14183160020000','14183160460000','14183190070000','14183190180000','14183200350000','14183240010000','14183260380000','14184000260000','14184060040000','14184060050000','14184080030000','14184120070000','14184160040000','14184160260000','14184170200000','14184180140000','14184190200000','14184200100000','14184210260000','14184220080000','14184220100000','14191070040000','14191080280000','14191090080000','14191100090000','14191150290000')",
+        "year=2026 AND pin in ('14191190400000','14191250160000','14191270310000','14191280380000','14191310420000','14192000290000','14192040160000','14192050270000','14192060140000','14192070411001','14192070411002','14192070411003','14192070411004','14192070411005','14192070411006','14192090030000','14192130390000','14192130400000','14192170350000','14192180170000','14192240010000','14192250421001','14192250421002','14192250421003','14192250421004','14192250421005','14192250421006','14192250421007','14192260090000','14192270310000','14192280160000','14192310230000','14193010090000','14193010160000','14193010380000','14193020170000','14193030310000','14193040200000','14193050130000','14193050140000','14193060330000','14193070190000','14193080140000','14193090230000','14193100060000','14193100290000','14193120140000','14193150330000','14193170540000','14193270160000','14193270240000','14193270280000','14194000300000','14194020250000','14194190290000','14194190400000','14194190420000','14194230170000','14194230220000','14194270220000','14194270320000','14201060320000','14201070030000','14201080320000','14201110270000','14201130020000','14201140010000','14201170050000','14201170270000','14201180290000','14201180310000','14201180390000','14201180470000','14201190150000','14201250130000','14201250180000','14201260250000','14201260290000','14201260320000','14202100350000','14202110020000','14202250240000','14202290040000','14202290350000','14203040150000','14203050080000','14203100130000','14203100240000','14203120220000','14203140200000','14203140290000','14203150130000','14203150240000','14203150310000','14203180350000','14203200170000','14203210020000','14203210330000','14203210360000','14203230350000')",
+        "year=2026 AND pin in ('14203260360000','14204000110000','14204040130000','14204040160000','14204050130000','14204050240000','14204060040000','14204070510000','14204070521001','14204070521002','14204070521003','14204080120000','14204080590000','14204100490000','14204180090000','14204180100000','14204220240000','14204250060000','14204250070000','14283120650000','14291010120000','14291060210000','14291100210000','14291100290000','14291100360000','14291110040000','14291110230000','14291140010000','14291140250000','14291140300000','14291140350000','14291150210000','14291150230000','14291150420000','14291190060000','14291290270000','14291290290000','14292000140000','14292000150000','14292000320000','14292010080000','14292010270000','14292060150000','14292060410000','14292150170000','14292150210000','14292150240000','14292160230000','14292190320000','14292240050000','14292240250000','14292250060000','14292260160000','14292300090000','14293070490000','14294080230000','14294160791001','14294160791002','14294160791003','14294160791004','14294200100000','14301080520000','14301090420000','14301110020000','14301140240000','14301190330000','14302000200000','14302090110000','14302170210000','14303150100000','14311270430000','14311320210000','14311340100000','14312150010000','14312150040000','14312150270000','14313020380000','14313040400000','14313150170000','14313280110000','14313280320000','14314100260000','14314240250000','14321110110000','14322100110000','14322100250000','14322190280000','14322210480000','14322210490000','14322250020000','14324070250000','14333020560000','14333060330000','14333130340000','16012030400000','16012040250000','16012060500000','16012080430000','16012110020000','16012120330000')",
+        "year=2026 AND pin in ('16012120420000','16012130250000','16012130370000','16012130380000','16012130390000','16012130490000','16012130581001','16012130581002','16012130581003','16012130581004','16012130581005','16012130581006','16012140140000','16012190040000','16012280250000','16013010120000','16013120110000','16014120140000','16014170120000','16014190210000','16014270110000','16021000380000','16021000391004','16021000391005','16021000391006','16021210430000','16022090040000','16022150280000','16022250270000','16022260260000','16023050290000','16023310060000','16024100150000','16054020310000','16054130110000','16054180020000','16054250190000','16082050280000','16084020220000','16084080040000','16092020210000','16093020120000','16111240100000','16112020450000','16112090390000','16112120010000','16114070230000','16114130430000','16122060440000','16123130260000','16123140080000','16123240440000','16123250090000','16123260170000','16123310080000','16124210040000','16124210090000','16124210320000','16131100040000','16131100290000','16131160510000','16131160520000','16131240210000','16132080390000','16132120160000','16132160410000','16132170200000','16133040390000','16133080250000','16133270300000','16134260480000','16142100080000','16142180240000','16143060090000','16143060170000','16143120330000','16143240350000','16143250270000','16143250370000','16143260120000','16144010270000','16144070330000','16144100180000','16152000370000','16152000380000','16153160060000','16154050270000','16154100030000','16154120230000','16154220300000','16154270050000','16161060230000','16161100290000','16161130220000','16161200180000','16162190420000','16162210380000','16172010180000','16172020170000','16221170120000')",
+        "year=2026 AND pin in ('16222000300000','16222080220000','16222140340000','16222150040000','16222160260000','16222180020000','16222240020000','16222240110000','16222240210000','16222260070000','16224200070000','16224200240000','16224240210000','16231100230000','16231140310000','16231260100000','16231270200000','16232030600000','16232040270000','16232060310000','16232060350000','16232230190000','16232280020000','16232280370000','16233020070000','16233040120000','16233090210000','16233110050000','16233120120000','16233220080000','16234010430000','16234020110000','16241040160000','16241050220000','16244210230000','16244220370000','16244220390000','16251060360000','16251120370000','16251190060000','16251260050000','16251280050000','16252010160000','16261040450000','16261110290000','16261120090000','16261190020000','16261190160000','16262000130000','16262030160000','16262040220000','16262070370000','16262080050000','16262080420000','16262110290000','16262160290000','16262170070000','16263140230000','16263200250000','16263230330000','16264180110000','16272010610000','16272030100000','16272030210000','16272030500000','16272170140000','16272210120000','16272220010000','16272250140000','16272300030000','16272360030000','16274010380000','16274040420000','16274060140000','16274290200000','16351110360000','16351120260000','17042240300000','17053220280000','17053290260000','17061000150000','17061010120000','17061040090000','17061040110000','17061040270000','17061060280000','17061100240000','17061100450000','17061110080000','17061120210000','17061120320000','17061120370000','17061150060000','17061160070000','17061160110000','17061160140000','17061200010000','17061200100000','17061200220000','17061200330000')",
+        "year=2026 AND pin in ('17061200450000','17061210110000','17061260020000','17061260160000','17061260420000','17061270020000','17061270120000','17061270180000','17062040230000','17062040250000','17062090040000','17062150010000','17062170020000','17062170110000','17062210300000','17062250040000','17062250140000','17062290370000','17062340130000','17063040250000','17063040320000','17063060140000','17063060410000','17063070020000','17063070030000','17063070140000','17063080060000','17063100190000','17063100420000','17063120270000','17063140130000','17063150200000','17063150320000','17063170070000','17063180060000','17063180480000','17063190190000','17063190220000','17063210150000','17063240170000','17063250030000','17063260330000','17063270010000','17063280130000','17063280170000','17063280180000','17063290160000','17064000170000','17064000300000','17064010380000','17064040030000','17064040120000','17064110040000','17064110250000','17064130300000','17064150040000','17064150400000','17064160020000','17064160280000','17064160450000','17064190130000','17064210220000','17064220050000','17064220170000','17064220280000','17064240320000','17064260190000','17064290260000','17064330050000','17064330080000','17064340050000','17064340080000','17064340240000','17064350090000','17064370080000','17064370170000','17071070170000','17071070180000','17071110250000','17072000360000','17072020340000','17072050210000','17072060040000','17072070020000','17072080140000','17072080420000','17072100210000','17072100220000','17072110010000','17072110090000','17072200080000','17072230100000','17073290150000','17081060510000','17081141040000','17082290270000','17082290280000','17082380110000','17083360300000','17173170620000')",
+        "year=2026 AND pin in ('17173240210000','17181010400000','17181230130000','17193070140000','17193120170000','17193130010000','17194100170000','17194120160000','17194270450000','17203090300000','17203100040000','17204070150000','17213060610000','17213130090000','17281310350000','17284130180000','17301090430000','17311050040000','17311200020000','17313060320000','17314230150000','17314250140000','17314300310000','17341040340000','17343080240000','17343260250000','19011030270000','19011050390000','19011070010000','19011090370000','19011180350000','19013230100000','19013230110000','19014020070000','19014030430000','19014200920000','19014240290000','19251230860000','19253180180000','19264070280000','19264140280000','19273200630000','19274030650000','19342061170000','19344250120000','19352190140000','19362040280000','19362160280000','20023070100000','20023070310000','20023070320000','20023090230000','20023180450000','20023180630000','20032100130000','20033150030000','20034040420000','20043260160000','20101010090000','20101100060000','20101130180000','20101130330000','20101160180000','20103050090000','20103050220000','20111000370000','20113050150000','20113190180000','20142220390000','20151080250000','20151200250000','20153140160000','20153140300000','20153140340000','20153140450000','20153150030000','20154040040000','20154090110000','20154120200000','20154180200000','20154220080000','20163170100000','20163200080000','20163220140000','20163220290000','20164020170000','20164070050000','20164090130000','20203070240000','20203250180000','20211250400000','20211260170000','20212150250000','20214080260000','20214230040000','20222050340000','20222060180000','20222090300000','20222110110000','20222120040000')",
+        "year=2026 AND pin in ('20222170290000','20222190010000','20222190050000','20222190420000','20222190470000','20222250260000','20222260220000','20222260280000','20222290380000','20222300090000','20222300160000','20224020380000','20224040030000','20224120120000','20231030290000','20231040680000','20231090090000','20231100290000','20231130170000','20232130840000','20234070170000','20243220050000','20251070080000','20251170030000','20251190070000','20253080320000','20261230140000','20262110060000','20272120290000','20272280180000','20274050280000','20274150030000','20281090130000','20281150110000','20281230070000','20282160240000','20282230240000','20282230310000','20283080140000','20283140170000','20283150160000','20283210290000','20284000230000','20292090490000','20292100370000','20292200380000','20292290240000','20293080020000','20293090020000','20293150200000','20293190090000','20294090360000','20294120030000','20294120050000','20294170380000','20294210150000','20294250070000','20294280220000','20294290250000','20301160360000','20302110070000','20303060360000','20304240430000','20304280220000','20311040220000','20312040110000','20312050290000','20312120320000','20312290160000','20314090670000','20314240590000','20314300050000','20321020200000','20321160280000','20321200280000','20321210210000','20322030180000','20322040220000','20322040270000','20322050200000','20322120100000','20322190070000','20322220070000','20322220090000','20322290160000','20323050240000','20323190200000','20324000240000','20324020270000','20324060180000','20324210390000','20331020310000','20332000290000','20333180250000','20341040210000','20341060560000','20342020150000','20342100050000','20342230130000','20342250190000')",
+        "year=2026 AND pin in ('21301060310000','21303000140000','21303300180000','21322040120000','21322090220000','25024180060000','25033130230000','25041010020000','25041110110000','25041120450000','25043110520000','25044050380000','25051020210000','25051290050000','25053010330000','25053130040000','25053140240000','25054260350000','25101200430000','26051100340000','26053230280000','26061050020000','26062040230000','26062170350000','26064270210000','26083170400000','26303020360000','26303020740000','26312250130000','26314180250000','26321000290000','26321050160000')"
+      ],
+      "row_count": 1380,
+      "sha256": "7afa135be2ee895d58b29ac1d6ad2ec622d738d38f81a1ec8045f798a34df52b"
+    },
+    "permit_pin_crosswalk": {
+      "source_file": "Building_Permits_ADU_Candidates_20261018.csv",
+      "sha256": "bd8adc864762c7c44bc146eaea551346e211d0de6c46970ac98a4790882b7e3e",
+      "rule": "City permit PIN at an exact normalized application address, used only when no assessor base address matches"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+Building property sites for tax year 2021 
+Reused prepared property sites for 2021 
+Building property sites for tax year 2026 
+Reused prepared property sites for 2026 
+Primary denominators:
+# A tibble: 34 × 5
+   stage     area     housing_group eligible_in_principle owner_occupancy_cond…¹
+   <chr>     <chr>    <chr>                         <int>                  <int>
+ 1 Expansion Outside… Multifamily                    2296                      0
+ 2 Expansion Outside… Single-family                   977                      0
+ 3 Expansion Outside… Multifamily                   14351                      0
+ 4 Expansion Outside… Single-family                  6409                      0
+ 5 Expansion Zone 1   Multifamily                   48148                      0
+ 6 Expansion Zone 1   Single-family                 29692                      0
+ 7 Expansion Zone 10  Multifamily                    6478                      0
+ 8 Expansion Zone 10  Single-family                 10644                  10548
+ 9 Expansion Zone 2   Multifamily                    8273                      0
+10 Expansion Zone 2   Single-family                  5207                   3738
+11 Expansion Zone 3   Multifamily                    3157                      0
+12 Expansion Zone 3   Single-family                  1103                    295
+13 Expansion Zone 4   Multifamily                   10882                      0
+14 Expansion Zone 4   Single-family                 34486                  32954
+15 Expansion Zone 5   Multifamily                    1830                      0
+16 Expansion Zone 5   Single-family                  8240                   8022
+17 Expansion Zone 6   Multifamily                    3286                      0
+18 Expansion Zone 6   Single-family                  6102                      0
+19 Expansion Zone 7   Multifamily                    4337                      0
+20 Expansion Zone 7   Single-family                  3934                      0
+21 Expansion Zone 8   Multifamily                    2897                      0
+22 Expansion Zone 8   Single-family                  2913                   2080
+23 Expansion Zone 9   Multifamily                     340                      0
+24 Expansion Zone 9   Single-family                  1586                   1570
+25 Pilot     North    Multifamily                   13352                      0
+26 Pilot     North    Single-family                  9045                      0
+27 Pilot     Northwe… Multifamily                   10439                      0
+28 Pilot     Northwe… Single-family                  6064                      0
+29 Pilot     South    Multifamily                    7775                   4935
+30 Pilot     South    Single-family                 28778                  28418
+31 Pilot     Southea… Multifamily                    1700                   1246
+32 Pilot     Southea… Single-family                  8158                   8050
+33 Pilot     West     Multifamily                    6286                   5009
+34 Pilot     West     Single-family                  3152                   3132
+# ℹ abbreviated name: ¹​owner_occupancy_condition_applies
+Application numerator coverage:
+# A tibble: 6 × 3
+  stage     match_coverage                            application_records
+  <chr>     <chr>                                                   <int>
+1 Expansion Included in matched numerator                             502
+2 Expansion Linked site outside denominator screening                   2
+3 Expansion No unique property-site link                               48
+4 Pilot     Included in matched numerator                             982
+5 Pilot     Linked site outside denominator screening                   2
+6 Pilot     No unique property-site link                               55
